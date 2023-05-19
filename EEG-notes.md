@@ -1,4 +1,4 @@
-## EEG Research Overview Specs
+## EEG Research Overview
 ### Experiment Duration, Channels, Subjects
 - EEG recording sessions typically last from 15 minutes to a few hours, depending on the type of study. Some studies, such as sleep studies, can last up to 8-10 hours. There's nothing stopping anyone from doing full or multi-day recordings but that is probably not fun for the participants, so seldom done.
 - Typical Channel Count:
