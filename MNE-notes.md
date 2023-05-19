@@ -24,3 +24,20 @@ If you zoom out to see more and more of the dataset, when the data is too large 
 However, in practice, the display of - and interaction (zoom, pan) with - large amounts of data is not good with matplotlib and pretty laggy with PyQtGraph. If we are to address this problem, we would probably have to benchmark and understand the timings of downsampling/data-handling and the plotting, as it could be that any significant performance gains would come from the data-handling aspects, which would likely go beyond the scope of HoloViz+Bokeh. Alternatively, if the data-handling is being done in a performative way and there are significant gains to be had in the plotting, then that would fall within HoloViz+Bokeh scope.
 
 
+## MNE `Data channel` types and how their units are scaled for plotting
+| **Note:** "Data channel" in MNE means data from the brain |
+| --- |
+
+- 'mag': Magnetometers (scaled by 1e+15 to plot in fT)
+- 'grad': Gradiometers (scaled by 1e+13 to plot in fT/cm)
+- 'eeg': EEG (scaled by 1e+06 to plot in µV)
+- 'csd': Current source density (scaled by 1000 to plot in mV/m²)
+- 'seeg': sEEG (scaled by 1000 to plot in mV)
+- 'ecog': ECoG (scaled by 1e+06 to plot in µV)
+- 'dbs': DBS (scaled by 1e+06 to plot in µV)
+- 'hbo': Oxyhemoglobin (scaled by 1e+06 to plot in µM)
+- 'hbr': Deoxyhemoglobin (scaled by 1e+06 to plot in µM)
+- 'fnirs_cw_amplitude': fNIRS (CW amplitude) (scaled by 1 to plot in V)
+- 'fnirs_fd_ac_amplitude': fNIRS (FD AC amplitude) (scaled by 1 to plot in V)
+- 'fnirs_fd_phase': fNIRS (FD phase) (scaled by 1 to plot in rad)
+- 'fnirs_od': fNIRS (OD) (scaled by 1 to plot in V)
