@@ -8,7 +8,7 @@ In MNE-Python, the Raw object is used to represent continuous data. The Raw obje
 
 **On-Disk Format:** The on-disk format can vary depending on the source of the data. For instance, if you load data from a FIF (Functional Image File) file, which is the file format native to the Neuromag MEG system, the on-disk data is in binary format specific to the FIF format. Other file formats, such as EDF, CNT, BrainVision, etc., will have their own specific on-disk binary format. MNE-Python provides specific functions to load each of these file types into a Raw object, e.g., mne.io.read_raw_fif for FIF files.
 
-**In-Memory Format** Once the Raw object is loaded into memory (either partially or fully), the data is represented as a 2D NumPy array. The dimensions of this array are (n_channels, n_times), meaning that each row of the array represents a channel, and each column represents a time point. The values in this array represent the signal recorded at each channel and time point, and the units depend on the type of channel (e.g., for EEG data, the units are in Volts). The data is typically of type float (although the precise float precision can depend on the original data format and how it's loaded).
+**In-Memory Format** Once the Raw object is loaded into memory (either partially or fully), the data is represented as a 2D NumPy array. The dimensions of this array are (n_channels, n_times). The data unit depends on the type of channel (e.g., for EEG channels, the data is in Volts). The data is typically of type float (although the precise float precision can depend on the original data format and how it's loaded).
 
 The Raw object also includes an info attribute which is a dictionary-like object containing metadata about the recording, such as channel names, types, sample rate, and any additional relevant information.
 
@@ -41,3 +41,10 @@ However, in practice, the display of - and interaction (zoom, pan) with - large 
 - 'fnirs_fd_ac_amplitude': fNIRS (FD AC amplitude) (scaled by 1 to plot in V)
 - 'fnirs_fd_phase': fNIRS (FD phase) (scaled by 1 to plot in rad)
 - 'fnirs_od': fNIRS (OD) (scaled by 1 to plot in V)
+
+## What does MNE raw object data look like, loaded and exposed?
+- `raw.get_data()` returns:
+    - `datandarray` numpy ndarray, shape (n_channels, n_times) : Copy of the data in the given range.
+    - `timesndarray` numpy ndarray, shape (n_times,) : Times associated with the data samples. Only returned if return_times=True.
+- `raw.to_data_frame()` provides a pandas df; either in wide format: 1 col per data channel, time col, epoch col, and condition col, or in long format: has channel (name) and chan_type (group) cols so the Voltage data values are combined into a single `value` col.
+    - https://mne.tools/stable/auto_tutorials/epochs/50_epochs_to_data_frame.html#sphx-glr-auto-tutorials-epochs-50-epochs-to-data-frame-py
