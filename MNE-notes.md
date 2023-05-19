@@ -14,7 +14,7 @@ The Raw object also includes an info attribute which is a dictionary-like object
 
 ## How (I think) MNE visualizes data too large for memory
 
-MNE-Python uses matplotlib and PyQtGraph (new-ish) backends for data visualization, depending on the context or user selection. [PyQtGraph](https://www.pyqtgraph.org/) is a graphics and GUI library built on PyQt and numpy. [Here is the repo for the MNE PyQtGraph backend](https://github.com/mne-tools/mne-qt-browser).
+MNE-Python uses matplotlib and PyQtGraph (new-ish) backends for data visualization, depending on the context or user selection. [PyQtGraph](https://www.pyqtgraph.org/) is a graphics and GUI library built on PyQt and numpy. [Here is the source code for the MNE PyQtGraph backend](https://github.com/mne-tools/mne-qt-browser).
 
 When it comes to visualizing large datasets with these libraries, MNE-Python uses a lazy loading feature to load and visualize data. Specifically, when you call a plotting function on a Raw object, MNE-Python will not load the entire data into memory. Instead, it will only load the segment of data that is to be displayed. The details vary slightly depending on the specific plot being generated, but the principle is the same: load only what is necessary.
 
