@@ -12,7 +12,8 @@ In MNE-Python, the Raw object is used to represent continuous data. The Raw obje
 
 The Raw object also includes an info attribute which is a dictionary-like object containing metadata about the recording, such as channel names, types, sample rate, and any additional relevant information.
 
-## How MNE visualizes data too large for memory
+## How (I think) MNE visualizes data too large for memory
+
 MNE-Python uses matplotlib and PyQtGraph (new-ish) backends for data visualization, depending on the context or user selection. [PyQtGraph](https://www.pyqtgraph.org/) is a graphics and GUI library built on PyQt and numpy.
 
 When it comes to visualizing large datasets with these libraries, MNE-Python uses a lazy loading feature to load and visualize data. Specifically, when you call a plotting function on a Raw object, MNE-Python will not load the entire data into memory. Instead, it will only load the segment of data that is to be displayed. The details vary slightly depending on the specific plot being generated, but the principle is the same: load only what is necessary.
@@ -20,6 +21,6 @@ When it comes to visualizing large datasets with these libraries, MNE-Python use
 If you zoom out to see more and more of the dataset, when the data is too large to fit into memory, MNE-Python will downsample the data to a manageable size, and then plot the downsampled data. Downsampling in this case involves reducing the number of data points by taking, for example, every nth data point. This allows you to get a rough idea of the overall shape of the data without having to load the entire data into memory. When you zoom in on a specific part of the plot that fits into memory, MNE-Python will load the corresponding segment of the data at full resolution.
 
 ## Problem
-However, in practice, the display of - and interaction (zoom, pan) with - large amounts of data is not good with matplotlib and pretty laggy with pyqtgraph. If we are to address this problem, we would probably have to benchmark and understand the timings of downsampling/data-handling and the plotting, as it could be that any significant performance gains would come from the data-handling aspects, which would likely go beyond the scope of HoloViz+Bokeh. Alternatively, if the data-handling is being done in a performative way and there are significant gains to be had in the plotting, then that would fall within HoloViz+Bokeh scope.
+However, in practice, the display of - and interaction (zoom, pan) with - large amounts of data is not good with matplotlib and pretty laggy with PyQtGraph. If we are to address this problem, we would probably have to benchmark and understand the timings of downsampling/data-handling and the plotting, as it could be that any significant performance gains would come from the data-handling aspects, which would likely go beyond the scope of HoloViz+Bokeh. Alternatively, if the data-handling is being done in a performative way and there are significant gains to be had in the plotting, then that would fall within HoloViz+Bokeh scope.
 
 
