@@ -2,7 +2,7 @@
 
 These notes are in support of plotting MNE data with HoloViz+Bokeh, and potentially later creating an additional plotting backend.
 
-## Raw Data
+## MNE Raw Data
 
 In MNE-Python, the Raw object is used to represent continuous data. The Raw object essentially consists of a memory-mapped file on disk, with data access and manipulation methods provided by the object's interface.
 
@@ -12,7 +12,7 @@ In MNE-Python, the Raw object is used to represent continuous data. The Raw obje
 
 The Raw object also includes an info attribute which is a dictionary-like object containing metadata about the recording, such as channel names, types, sample rate, and any additional relevant information.
 
-## How MNE visualizes data too large for memory:
+## How MNE visualizes data too large for memory
 MNE-Python uses matplotlib and PyQtGraph (new-ish) backends for data visualization, depending on the context or user selection. [PyQtGraph](https://www.pyqtgraph.org/) is a graphics and GUI library built on PyQt and numpy.
 
 When it comes to visualizing large datasets with these libraries, MNE-Python uses a lazy loading feature to load and visualize data. Specifically, when you call a plotting function on a Raw object, MNE-Python will not load the entire data into memory. Instead, it will only load the segment of data that is to be displayed. The details vary slightly depending on the specific plot being generated, but the principle is the same: load only what is necessary.
