@@ -50,7 +50,7 @@ From [open-ephys](https://open-ephys.github.io/gui-docs/User-Manual/Recording-da
 - *Sampling Rate*: Commonly between 10 to 30 kHz for spike data, and around 1 kHz for local field potentials (LFP).
 - *Frequency Ranges of interest*: From the 30 KHz raw signal.. several signals are often studied:
   - Spikes:
-    - Features waveform snippets at full raw sampling (~30KHz) of action potential (spike) waveforms are used in spike sorting to attribute spikes to specific neurons.
+    - Features waveform snippets at full raw sampling (~30KHz) of action potential (spike) waveforms are used in spike sorting to attribute spikes to specific neurons. Features of the waveform for a given neuron are also helpful in categorizing neuron types.
     - When spikes are sorted into neurons, spike times (peak or center of waveform snippet) are usually saved at 1 kHz (1 ms resolution).
   - LFP:
     - Delta Waves (0.5 - 4 Hz): Delta waves are associated with deep sleep, anesthesia, and some abnormal brain states.
