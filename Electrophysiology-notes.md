@@ -92,9 +92,6 @@ From [open-ephys](https://open-ephys.github.io/gui-docs/User-Manual/Recording-da
 - Specific real datasets of interest: 
    - Allen Brain Observatory: Offers high-quality ephys and calcium imaging datasets with attempted best practices
 
-#### Specific real datasets of interest
-
-
 ## Software
 
 - [open-ephys-python-tools](https://github.com/open-ephys/open-ephys-python-tools): Intended for reading NWB2.0 (and other) data that was recorded with their system (but hopefully also works for most NWB2.0-formatted data)
