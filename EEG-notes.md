@@ -56,17 +56,21 @@
    - *Physiologically-Based Models*: These use equations derived from the biophysics of neurons and brain tissue to simulate the generation of EEG signals. An example of such a model is the neural mass model.
    - *Sim Software*: Tools such as neurodsp, Brainstorm, MNE include built-in functions for simulating EEG data.
    - *first plan*: Use simple noisy sine waves until something more realistic is required.
-   - 👉 *updated plan 230522:* use power-law Brownian noise process to simulate slightly more realistic EEG data
-     - In the context of EEG data generation, the power-law Brownian noise process is often used as a model for the background activity of the brain. It captures the fractal-like properties observed in the brain's electrical activity, where fluctuations at different timescales exhibit similar statistical properties.
+   - 👉 *updated plan 230522:* use a power law noise process to simulate slightly more realistic EEG data
+     - In the context of EEG data generation, the power law (brown or pink) noise process is often used as a model for the background activity of the brain. It captures the fractal-like properties observed in the brain's electrical activity, where fluctuations at different timescales exhibit similar statistical properties.
 
 ### Lists/Sources of real data
+- OpenNeuro: A free and open platform for sharing MRI, MEG, EEG, iEEG, and ECoG data.
+- PhysioNet: Offers free access to large collections of recorded physiologic signals and related open-source software.
+- EEGLAB: [sample datasets and resources](https://eeglab.org/tutorials/tutorial_data.html)
+- MNE: [sample datasets](https://mne.tools/stable/auto_examples/datasets/index.html)
 - https://github.com/meagmohit/EEG-Datasets
-- https://mne.tools/stable/auto_examples/datasets/index.html
 
 #### Specific real datasets of interest
-- https://github.com/sstober/openmiir
-- [this one](https://openneuro.org/datasets/ds003555/versions/1.0.1) might be of interest as well (found through [this paper](https://arxiv.org/pdf/2108.01030.pdf)). It is 2000 Hz sampling rate, 52 channels, 30 participants, 3 hour sessions, and has sleep stage and candidate seizure annotations. Having at least a 2 kHz sampling rate is [important](https://www.sciencedirect.com/science/article/abs/pii/S1388245716304680) for detecting these high-frequency oscillations.
-- https://physionet.org/content/chbmit/1.0.0/ These files only have 23 EEG channels and they are split into very short recordings. It seems suitable for small and medium (when combining runs) data size workflow testing.
+- [OpenMIIR](https://github.com/sstober/openmiir): EEG data for music information retrieval.
+- [Seizure Data](https://openneuro.org/datasets/ds003555/versions/1.0.1): EEG data from subjects with seizures.
+  -  Found through [this paper](https://arxiv.org/pdf/2108.01030.pdf)). The data has a high (2 kHz) sampling rate, 52 channels, 30 participants, 3 hour sessions, and has sleep stage and candidate seizure annotations. Having at least a 2 kHz sampling rate is [important](https://www.sciencedirect.com/science/article/abs/pii/S1388245716304680) for detecting these high-frequency oscillations (HFO). There is also code for HFO detection.
+- [CHB-MIT Seizure data](https://physionet.org/content/chbmit/1.0.0/) These files only have 23 EEG channels and they are split into very short recordings. It seems suitable for small and medium (when combining runs) data size workflow testing.
 
 
 ## Software
@@ -78,6 +82,7 @@
    - *Brainstorm*: An open-source application dedicated to the analysis of brain recordings.
    - *FieldTrip*: Matlab software toolbox for MEG and EEG analysis.
    - *PyEEG*: A Python module for EEG feature extraction.
+   - [*intheon NeuroPype:*](https://www.neuropype.io/) commercial (but apparently free for academics?) EEG viz and analysis software 
 
 ### Common Visualization Solutions (Especially Python)
 
@@ -89,4 +94,10 @@
 
 ## Processing and Analysis
 - *Data Cleaning*: EEG data is often noisy and needs to be cleaned. Techniques include filtering to isolate the frequency bands of interest and remove noise, artifact rejection to remove non-neural signals, and Independent Component Analysis (ICA) to statistically separate sources of signal.
+- *Time-Frequency Analysis*: To explore changes in power across different frequencies over time
+- *Source Localization*: Analysis techniques that attempt to infer the original neural sources that produced the EEG signal observed at the scalp. 
+- *Statistical Analysis*: differences between conditions or groups, correlations, predictive modeling, etc.
+
+- extra: *Machine Learning*: increasingly being used for tasks such as artifact rejection, feature extraction, and pattern classification.
+
 
