@@ -63,7 +63,7 @@
 - https://github.com/meagmohit/EEG-Datasets
 - https://mne.tools/stable/auto_examples/datasets/index.html
 
-### Specific real datasets of interest
+#### Specific real datasets of interest
 - https://github.com/sstober/openmiir
 - [this one](https://openneuro.org/datasets/ds003555/versions/1.0.1) might be of interest as well (found through [this paper](https://arxiv.org/pdf/2108.01030.pdf)). It is 2000 Hz sampling rate, 52 channels, 30 participants, 3 hour sessions, and has sleep stage and candidate seizure annotations. Having at least a 2 kHz sampling rate is [important](https://www.sciencedirect.com/science/article/abs/pii/S1388245716304680) for detecting these high-frequency oscillations.
 - https://physionet.org/content/chbmit/1.0.0/ These files only have 23 EEG channels and they are split into very short recordings. It seems suitable for small and medium (when combining runs) data size workflow testing.
