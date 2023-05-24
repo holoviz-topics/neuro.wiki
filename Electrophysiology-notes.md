@@ -81,8 +81,9 @@ From [open-ephys](https://open-ephys.github.io/gui-docs/User-Manual/Recording-da
   - sources: thermal noise, electrical interference, and biological variability
   - *Noise Models*: often modeled as Gaussian.
 
-- *Sim Software*: Tools such as Brian2, NEURON, or NEST can simulate neural activity.
-  - TODO: Look into these further.. are they sufficient, too complicated, heavy dependencies?
+- *Sim Software*:
+  - I'm pretty sure that tools such as Brian2, NEURON, NEST, Elephant, NetPyNE, LFPy are focused on simulating the biophysics of neurons and neuronal networks, which might be more detailed and complex than what we are looking for.
+  - I think I just want traces that mimic the frequency profile of LFP data, with poisson action potentials layered on.
   - Laurent Perrinet has [scripts](https://github.com/SpikeAI/2022-11_brainhack_DetecSpikMotifs) for simulating neural motifs, project ongoing
 
 ### Lists/Sources of real data
