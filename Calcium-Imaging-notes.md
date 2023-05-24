@@ -1,3 +1,5 @@
+> :warning: TODO: migrate over notes
+
 ## Calcium Imaging Research Overview
 
 ### Experiment Duration, Channels, Subjects
