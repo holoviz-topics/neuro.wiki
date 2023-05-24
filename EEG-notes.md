@@ -54,7 +54,11 @@
    - *Dipole Models*: These simulate the electrical activity of the cerebral cortex as a distribution of current dipoles. These dipoles generate electric fields that propagate to the scalp, where they can be summed to simulate EEG signals.
    - *Stochastic Processes*: Random processes, possibly with specific statistical properties, can be used to simulate EEG data. This might include autoregressive models, or simple Gaussian noise.
    - *Physiologically-Based Models*: These use equations derived from the biophysics of neurons and brain tissue to simulate the generation of EEG signals. An example of such a model is the neural mass model.
-   - *Sim Software*: Tools such as neurodsp, Brainstorm, MNE include built-in functions for simulating EEG data.
+
+#### *Sim Software*: 
+ - neurodsp, Brainstorm, MNE include built-in functions for simulating EEG data.
+
+#### Data Generation plans:
    - *first plan*: Use simple noisy sine waves until something more realistic is required.
    - 👉 *updated plan 230522:* use a power law noise process to simulate slightly more realistic EEG data
      - In the context of EEG data generation, the power law (brown or pink) noise process is often used as a model for the background activity of the brain. It captures the fractal-like properties observed in the brain's electrical activity, where fluctuations at different timescales exhibit similar statistical properties.
