@@ -59,8 +59,8 @@
  - neurodsp, Brainstorm, MNE include built-in functions for simulating EEG data.
 
 #### Data Generation plans:
-   - *first plan*: Use simple noisy sine waves until something more realistic is required.
-   - 👉 *updated plan 230522:* use a power law noise process to simulate slightly more realistic EEG data
+   - 1. Use simple noisy sine waves until something more realistic is required.
+   - 2. 👉 Use a power law noise process to simulate slightly more realistic EEG data
      - In the context of EEG data generation, the power law (brown or pink) noise process is often used as a model for the background activity of the brain. It captures the fractal-like properties observed in the brain's electrical activity, where fluctuations at different timescales exhibit similar statistical properties.
 
 ### Lists/Sources of real data
