@@ -18,6 +18,7 @@
 
 #### *Sim Software*: 
 - Minian has a corresponding [validation repo](https://github.com/denisecailab/minian-validation) which includes simulated data generation.
+  - The validatio repo depends on minian package, but minian is only an osx-64 package, not osx-arm64 so on my M1 I had to [create an osx-64 conda env](https://github.com/denisecailab/minian/issues/232#issuecomment-1564371430) to install minian as a package. Also trying to install minian from source hasn't worked (without unpinning everything) - `pip install -e ../minian` was not working because of some numba dependencies, blah blah, and `conda develop .` is an unmaintained nightmare that didn't work either.
 
 #### Data Generation plans:
 1. Create a simple random noise video generator with minimal dependencies
