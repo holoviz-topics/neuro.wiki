@@ -91,6 +91,8 @@
 ### Common Visualization Solutions (Especially Python)
 
    - *MNE*: Includes capabilities for visualizing EEG data, topographic maps, etc.
+     - Clemens has a nice walkthrough of EEG viz [here](https://cbrnr.github.io/blog/visualizing-eeg-data/)
+     - Plenty of other tutorials on the mne.tools website
    - *EEGLAB*: Provides extensive graphical capabilities.
    - *Matplotlib and Seaborn*
    - *Plotly*
