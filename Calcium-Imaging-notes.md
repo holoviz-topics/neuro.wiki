@@ -11,8 +11,20 @@
 ## Data
 
 ### Data Size
+- A 10 minute video is around 4GB
+- Longest recordings can last 48 hours (~1 TB)
 
 ### Data Format
+
+- Typical **raw** data disk format: .avi (typically using FFV1 data compression)
+- By default MiniAn will load from these raw files and then store variables in the
+  [xarray-augmented zarr
+  format](https://docs.xarray.dev/en/stable/user-guide/io.html#io-zarr) for better
+  support of parallel and out-of-core computation during processing and analysis.
+- Typical array dtype: uint8
+- The actual data (numpy) arrays (without coordinates/metadata) in MiniAn are almost
+  always represented as dask arrays - essentially lists of tasks that can
+  be executed to obtain and use the data, instead of actual data in RAM.
 
 ### Data Generation/Simulation
 
