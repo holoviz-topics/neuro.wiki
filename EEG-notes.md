@@ -34,7 +34,7 @@
     - :point_right: Therefore, relative to ephys and imaging, the issues with larger-than-memory data visualization for EEG aren't as common.
 
 ### Data Format
-
+   - See [MNE notes](https://github.com/holoviz-topics/neuro/wiki/MNE-notes) for info about MNE data format and handling
    - dtype in-memory: typically floats. Given the signal range, single-precision floats are sufficient.
    - dtype on-disk: typically signed integers, often 16-bit.
    - Common formats include European Data Format (EDF), BioSemi Data Format (BDF), and BrainVision EEG (BV).
