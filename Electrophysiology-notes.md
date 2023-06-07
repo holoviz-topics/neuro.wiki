@@ -27,7 +27,7 @@ Extracellular electrophysiology, or "ephys", often refers to methods for recordi
 
 ### Data Size
 
-- The data size in ephys can grow large quickly, especially with high-channel-count recordings and long recording durations. A typical one-hour recording from a 256-channel system sampled at 30 kHz can easily reach >50 GB in size.
+- The data size in ephys can grow large quickly, especially with high-channel-count recordings and long recording durations. A typical one-hour recording from a 128-channel system sampled at 30 kHz can easily reach more memory than is available on most workstations.
 
 ### Data Format
 - Typically, voltage data is stored as 16-bit integers and timestamps are 64-bit floats
