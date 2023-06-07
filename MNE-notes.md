@@ -4,11 +4,11 @@ These notes are in support of plotting MNE data with HoloViz+Bokeh, and potentia
 
 ## MNE Raw Data
 
-In MNE-Python, the Raw object is used to represent continuous data. The Raw object essentially consists of a memory-mapped file on disk, with data access and manipulation methods provided by the object's interface.
+In MNE-Python, the [Raw object](https://mne.tools/stable/generated/mne.io.Raw.html) is used to represent continuous data. The Raw object essentially consists of a memory-mapped file on disk, with data access and manipulation methods provided by the object's interface.
 
 **On-Disk Format:** The on-disk format can vary depending on the source of the data. For instance, if you load data from a FIF (Functional Image File) file, which is the file format native to the Neuromag MEG system, the on-disk data is in binary format specific to the FIF format. Other file formats, such as EDF, CNT, BrainVision, etc., will have their own specific on-disk binary format. MNE-Python provides specific functions to load each of these file types into a Raw object, e.g., mne.io.read_raw_fif for FIF files.
 
-**In-Memory Format** Once the Raw object is loaded into memory (either partially or fully), the data is represented as a 2D NumPy array. The dimensions of this array are (n_channels, n_times). The data unit depends on the type of channel (e.g., for EEG channels, the data is in Volts). The data is typically of type float (although the precise float precision can depend on the original data format and how it's loaded).
+**In-Memory Format** Once the Raw object is loaded into memory (either partially or fully), the data is represented as a 2D NumPy array. The dimensions of this array are (n_channels, n_times). The data unit depends on the type of channel (e.g., for EEG channels, the data is in Volts). The data is typically an array of floats (although the precise float precision can depend on the original data format and how it's loaded).
 
 The Raw object also includes an info attribute which is a dictionary-like object containing metadata about the recording, such as channel names, types, sample rate, and any additional relevant information.
 
