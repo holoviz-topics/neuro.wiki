@@ -31,7 +31,7 @@
 
 ### Data Size
 - An estimate is that a one-hour recording from a 64-channel system sampled at 500 Hz and saved in 16-bit would take at least 220 MB of storage in raw binary format, not including overhead from metadata, etc.
-    - :point_right: Therefore, relative to ephys and imaging, I don't think we need to prioritize thinking about larger-than-memory data visualization for EEG just yet.
+    - :point_right: Therefore, relative to ephys and imaging, the issues with larger-than-memory data visualization for EEG aren't as common.
 
 ### Data Format
 
