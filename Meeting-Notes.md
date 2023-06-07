@@ -1,10 +1,53 @@
+## 230607 Cai Lab sync
+
+**Attendees:** Demetris, Joe, Austin
+
+**Purpose:** Sync on bottlenecks and development plans related to the minian pipeline
+
+**Minutes:**
+- Intros about CZI Grant, HoloViz, Bokeh, Demetris,
+- Question about Preprocessing vs analysis: This grants current work is more relevant to preprocessing because we are focusing on raw or near-raw data visualization, but certainly relevant to downstream analysis steps and we can develop more analysis specific examples.
+- Question about multiple modality: We are certainly interested in visualizing different modalities (EMG, EEG, CaImaging, behavior) together (added to readme list of intended workflows). 
+  - TODO: Joe/Austin will send MM data! (typically used for sleep staging)
+- Question about plotly: Explained HoloViews backends. 
+  - Use of plotly is for 3D plots.
+- Comment HoloViews(bokeh) interactivity doesn't always work in vscode. They are using vscode over jupyter lab or notebook because of better git UI, remote ssh sessions, and better text editing.
+  - TODO: DR follow up and ask Joe, Austin to report any issues on GitHub after they've tried the latest version of packages.
+- Priorities:
+  - first: Video viewer workflow
+  - second: Minian CNMF dashboard
+- Austin doesn't use the CNMF viewer because it takes a long time to load, although it would be extremely helpful if it did work. "It's the least used but could potentially be the most helpful". Right now they are setting parameters based on the first video chunk. Then apply those parameters to the rest of the videos and inspect the max projection to see if those parameters worked. If they need to adjust the parameters, they would need to run the whole pipeline again.
+- Walkthrough of holoviz-topics/neuro repo
+  - Went through video-viewer readme, workflow
+  - There was a comment that the video playback for them was not smooth. DR explained that running `.compute()` will load the xarray/dask dataset into memory and will cause the video to play more smoothly, but that required have the available memory.. A better solution would be smooth playback with chunked reading through some approaches we are considering as part of the large-data-handling task.
+  - TODO: DR remind that if they wanted to contribute directly, I can give them access. Alternatively, they can fork and submit pull requests from that.
+  - It's important for us to run the benchmarking and workflow iterations on real data as well
+    - Sending data: What should they send?
+      - There is one dataset that is 42 hours (non-continuous, recorded over a month) ~ 1.59 TB. This is not common.
+        - One approach they've tried with this dataset is spatially aligning the first from each video and then concatenating the video and running part of the pipeline on the whole thing.
+      - A more common, upper-end data duration is 1-2 hours. The average is closer to 20 minutes.
+      - sending a 20 min, 1 hour, 2 hour would be great. Especially if it included simultaneous EEG (.edf) data and behavior data. TODO: DR remind about this. Also offer to just try downloading this from their server since this wouldn't be that much. We may still want the 42 hour dataset, but we can wait a bit on that, and if so, it probably should be mailed.
+- Temporal update plot in the Minian pipeline would also be really useful to improve. It's just a timeseries plot, but after some duration (~1 hr) it becomes unusable.
+<img width="300" alt="image" src="https://github.com/holoviz-topics/neuro/assets/6613202/5e9986f3-df6e-43e0-b172-0dc2eaadf19a">
+
+  - TODO: DR try to replicate issue with this app using a longer recording when real data is received. 
+  - TODO: DR add to readme workflow incubation list (DONE)
+- TODO: DR send followup with links to repo, discord, request for data plan, link to set libmamba solver, link to use osx env, link to conda revision, DR set event to follow up in a few weeks with progress.
+
+
+
+      
+
+
+
 
 ## 230515 Large Data Handling
 
-Attendees: Jim, Demetris, Ian
+**Attendees:** Jim, Demetris, Ian
 
-Purpose: Sync with Ian about plans and start discussing approaches for handling large data
+**Purpose:** Sync with Ian about plans and start discussing approaches for handling large data
 
+**Minutes:**
 Element workflows: Demetris is actively working on these.
 - Ephys: ephys viewer (long duration and large number of timeseries vertically stacked)
 - Ephys: waveform viewer (large numbers of timeseries overlaid)
