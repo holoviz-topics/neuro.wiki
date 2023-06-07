@@ -90,6 +90,7 @@ From [open-ephys](https://open-ephys.github.io/gui-docs/User-Manual/Recording-da
 
 ### Lists/Sources of real data
 
+- Demetris' data
 - [CRCNS](https://crcns.org/): neuroscience data sharing
 - [DANDI](https://dandiarchive.org/) Brain initiative neuro data archive
 - Specific real datasets of interest: 
