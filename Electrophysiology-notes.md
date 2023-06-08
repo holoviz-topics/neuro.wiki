@@ -98,9 +98,10 @@ From [open-ephys](https://open-ephys.github.io/gui-docs/User-Manual/Recording-da
 
 ## Software
 
-- [open-ephys-python-tools](https://github.com/open-ephys/open-ephys-python-tools): Intended for reading NWB2.0 (and other) data that was recorded with their system (but hopefully also works for most NWB2.0-formatted data)
-
 ### Common Analysis Packages (Especially Python):
+- [OpenBehavior - Toolboxes for Spike and LFP Analysis](https://edspace.american.edu/openbehavior/project/toolboxes-ephys-analysis/)
+- [open-ephys-python-tools](https://github.com/open-ephys/open-ephys-python-tools): Intended for reading NWB2.0 (and other) data that was recorded with their system (but hopefully also works for most NWB2.0-formatted data)
+-  Brainstorm, Chronux, Elephant, FieldTrip, gramm, Spike Viewer, SPIKY
 - *SpikeInterface*: A unified Python framework for spike sorting.
 - *Neo*: A package for representing electrophysiology data in Python.
 - *Open Ephys*: An open-source platform for multichannel electrophysiology.
