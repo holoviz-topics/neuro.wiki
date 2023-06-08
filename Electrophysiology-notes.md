@@ -95,6 +95,7 @@ From [open-ephys](https://open-ephys.github.io/gui-docs/User-Manual/Recording-da
 - [DANDI](https://dandiarchive.org/) Brain initiative neuro data archive
 - Specific real datasets of interest: 
    - Allen Brain Observatory: Offers high-quality ephys and calcium imaging datasets with attempted best practices
+   - Human cortex using neuropixel probes (~200 units). [[paper](https://www.nature.com/articles/s41593-021-00997-0), [data](https://datadryad.org/stash/dataset/doi:10.5061/dryad.d2547d840)]
 
 ## Software
 
