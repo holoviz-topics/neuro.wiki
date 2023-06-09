@@ -4,12 +4,13 @@
 
 - Discussed grant proposal goals, project phases, repo structure
 - Discussed current in-progress generalized workflows
-- Philipp Q about live capture: Roadmap includes streaming data as a future direction (so we'll see if we get to it), but maybe a more generalized demonstration of streaming display that is somewhat recording-device agnostic.
 - Discussed project board, 'GOAL:' tasks and their related tags
 - Discussed [HB4N-CZI Grant Hours Accounting spreadsheet](https://docs.google.com/spreadsheets/d/1x9Sx4vFQvgomllsZePV6RKGRnpAdVNWBXP_Bsedbs2Y/edit?usp=sharing)
   - [ ] ⭐  TODO: Ian, Mateusz, Jean-Luc, Philipp, Jim please provide Demetris with feedback on est hours and task lead assignments
 - Demetris' next task is API iteration
   - [ ] ⭐ TODO: DR send Simon task for next API check
+- Philipp: live capture?
+  - Roadmap includes streaming data as a future direction (so we'll see if we get to it), but maybe a more generalized demonstration of streaming display that is somewhat recording-device agnostic.
 - Philipp: unpack Large Data Handling Task?
   - Ian is lead because he core dev on both on Bokeh and Datashader
   - Jim: We go into this without any strict preconception, just with the scenario - what we're trying to optimize - and look at different approaches: Datashader, WebGL, Bokeh, LTTB. Probably some of these are good for certain situations, but the goal is for Ian to identify what those cases are and probably at some point get Mateusz to do fundamental data/array handling which would help multiple approaches. Benchmark and then sort out what to do on a case-by-case basis.
