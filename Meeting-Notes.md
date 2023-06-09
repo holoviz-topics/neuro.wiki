@@ -55,7 +55,7 @@
 - Walkthrough of holoviz-topics/neuro repo
   - Went through video-viewer readme, workflow
   - There was a comment that the video playback for them was not smooth. DR explained that running `.compute()` will load the xarray/dask dataset into memory and will cause the video to play more smoothly, but that required have the available memory.. A better solution would be smooth playback with chunked reading through some approaches we are considering as part of the large-data-handling task.
-  - TODO: DR remind that if they wanted to contribute directly, I can give them access. Alternatively, they can fork and submit pull requests from that.
+  - If Joe/Austin want to contribute directly, DR can give them access. Alternatively, they can fork and submit pull requests from that.
   - It's important for us to run the benchmarking and workflow iterations on real data as well
     - Sending data: What should they send?
       - There is one dataset that is 42 hours (non-continuous, recorded over a month) ~ 1.59 TB. This is not common.
