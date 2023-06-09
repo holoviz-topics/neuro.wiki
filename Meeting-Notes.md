@@ -7,26 +7,30 @@
 - Philipp Q about live capture: Roadmap includes streaming data as a future direction (so we'll see if we get to it), but maybe a more generalized demonstration of streaming display that is somewhat recording-device agnostic.
 - Discussed project board, 'GOAL:' tasks and their related tags
 - Discussed [HB4N-CZI Grant Hours Accounting spreadsheet](https://docs.google.com/spreadsheets/d/1x9Sx4vFQvgomllsZePV6RKGRnpAdVNWBXP_Bsedbs2Y/edit?usp=sharing)
-  - TODO: Ian, Mateusz, Jean-Luc, Philipp, Jim please provide Demetris with feedback on est hours and task lead assignments
+  - [ ] ⭐  TODO: Ian, Mateusz, Jean-Luc, Philipp, Jim please provide Demetris with feedback on est hours and task lead assignments
 - Demetris' next task is API iteration
-  - TODO: DR send Simon task for next API check
+  - [ ] ⭐ TODO: DR send Simon task for next API check
 - Philipp: unpack Large Data Handling Task?
   - Ian is lead because he core dev on both on Bokeh and Datashader
   - Jim: We go into this without any strict preconception, just with the scenario - what we're trying to optimize - and look at different approaches: Datashader, WebGL, Bokeh, LTTB. Probably some of these are good for certain situations, but the goal is for Ian to identify what those cases are and probably at some point get Mateusz to do fundamental data/array handling which would help multiple approaches. Benchmark and then sort out what to do on a case-by-case basis.
-  - How large is large? Different for each modality. Estimate: Ca-imaging ~50 GB; EEG ~0.5 GB; Ephys ~200 GB 
+  - Mateusz: How large is large? 
+    - Different for each modality. Estimate: Ca-imaging ~50 GB; EEG ~0.5 GB; Ephys ~200 GB 
   - Philipp: At what point do we take over the data handling for the different specialized use cases? Are we talking about custom readers, data formats, etc?
     - The separation of Generalized vs Specialized workflows is partly so that we can focus on the core task in our wheelhouse at first - visualizing data in familiar in memory forms. The idea is that once we solve the more generalized setup for the different modalities, then this work would selectively extend into more specialized use cases as needed. For instance, with MNE, we could potentially target a new backend for their raw.plot() that utilizes their existing data format and machinery as much as possible, while benefiting from any performance and API improvements we've made working directly from numpy arrays. 
   - Philipp: To really address some of the more difficult use-cases (ephys), we need to consider streaming from an on-disk format sooner than later.
     - Jim: Topic for maybe next year: hierarchical data storage formats (xarray datatree) that store downsampled versions and allow for tiered (drill-down/up) access as you zoom. But for this year let's focus on existing file formats and improvements that we can make with existing infra/formats.
     - Demetris: also depends on modality... Minian pipeline (ca-imaging) uses xarray/zarr/dask storage/reading which would be more amenable to such hierarchical approaches and minor changes, but changing ephys/eeg disk formats and getting community adoption is infeasible.
-- Jean-Luc: How do we know what are appropriately generalized workflows? Demetris - drawing on our intuition and the cross-section of what would be useful to our collaborators, the wider community, HoloViz, the CZI grant, and potential future collaborators.
+- Jean-Luc: How do we know what are appropriately generalized workflows? 
+  - Demetris: drawing on our intuition and the cross-section of what would be useful to our collaborators, the wider community, HoloViz, the CZI grant, and potential future collaborators.
 - Jean-Luc: Are there going to be rounds of feedback from the community?
   - Demetris: By around November of this year, I hope we have developed a set of viable workflows that our collaborators can begin to utilize. It's completely acceptable if there are certain limitations and if we need to acknowledge and apologize for some aspects of these workflows. However, I'd like us to establish a specific list of future plans and understand our constraints at that time. Essentially, we will be presenting ourselves to our collaborators in the fourth quarter of this year, welcoming their feedback. Simultaneously, we'll begin publicizing our efforts to the wider community. 
-    - TODO: DR strategize publicizing our efforts to the wider community
+    - [ ] ⭐ TODO: DR strategize publicizing our efforts to the wider community
 - Philipp: To what extent do we overlap or reimplement napari? 
   - Demetris/Jim: Napari is a Python application for microscopy. The main differentiation lies in the intended usage. While napari is seen as a comprehensive suite users, our project aims to create modular tools that integrate into people's existing workflows to address a specific issue and then move on with their analysis. Despite these differences, the team expressed interest in cooperating with napari, acknowledging potential areas for coordination and integration to maximize user benefit.
-- Available lists of software in different modalities are in the GitHub Wiki
-- The roadmap on the Project Board is just a suggestion.. the important aspect is that we have a first pass at as many of the identified goals as possible before the end of Q4 2023
+- Jean-Luc: other relevant software?
+  - Available lists of software in different modalities are in the GitHub Wiki
+- Jean-Luc: How flexible is roadmap?
+  - The specific roadmap dates on the Project Board are just suggestions.. the important aspect is that we have a first pass at as many of the identified goals as possible before the end of Q4 2023
 
 
 
