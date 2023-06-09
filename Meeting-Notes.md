@@ -67,7 +67,6 @@
 
   - TODO: DR try to replicate issue with this app using a longer recording when real data is received. 
   - TODO: DR add to readme workflow incubation list (DONE)
-- TODO: DR send followup with links to repo, discord, request for data plan, link to set libmamba solver, link to use osx env, link to conda revision, DR set event to follow up in a few weeks with progress.
 
 ## 230515 Large Data Handling
 > - **Attendees:** Jim, Demetris, Ian
