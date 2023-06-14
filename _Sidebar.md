@@ -10,3 +10,4 @@
 
 ## Other
 - [MNE notes](MNE-notes)
+- [Benchmarking notes](Benchmarking)
