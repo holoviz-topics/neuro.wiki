@@ -17,7 +17,7 @@
   - For example, WebGL, Datashader, LTTB, caching
 - HoloViz/Bokeh versions
   - Let's just start with a single (latest) version of each package and then when things are further along, we can look at expanding the test matrix. I'm mostly thinking about the situation where we would want to note when a new Bokeh release happened which may impact benchmarking results.
-- Data set size
+- Dataset size
   - For each modality, we should have at least a lower, mid, and upper dataset size tested.
 - Use of CPU and/or GPU for computing
   - This is highly dependent on the approach, but probably impactful on the metrics enough that they should be distinguished.
