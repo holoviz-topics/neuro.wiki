@@ -14,7 +14,7 @@
   - This includes any code that lives outside the workflow notebooks, but is specifically created for them, such as anything that would go into the `hvneuro` module.
   - Each benchmarking run would ideally be labeled with a commit hash of the code it tested
 - Backend/approach employed
- - For example, WebGL, Datashader, LTTB, caching
+  - For example, WebGL, Datashader, LTTB, caching
 - HoloViz/Bokeh versions
   - Let's just start with a single (latest) version of each package and then when things are further along, we can look at expanding the test matrix. I'm mostly thinking about the situation where we would want to note when a new Bokeh release happened which may impact benchmarking results.
 - Data set size
