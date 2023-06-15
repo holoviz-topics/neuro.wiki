@@ -27,6 +27,7 @@
 
 ### Other thoughts:
 - We want benchmarking set up in such a way that we can trigger it somewhat automatically in the future. 
+  - Maybe this means incorporating it into the CI?
 - We want to specify some threshold of diminishing returns; for example, at what point is the interaction latency good enough that any further improvements provide little additional value to the user
 - We want to generate a report with these benchmarking results such that we can note certain approaches or improvements made over time and how they impacted the benchmarking scores
     - <img src="https://github.com/holoviz-topics/neuro/assets/6613202/a71b6266-3cb0-4ff2-a5f0-10b47b87f436" alt="benchmark diagram" width="300">
