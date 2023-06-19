@@ -55,9 +55,6 @@
    - *Stochastic Processes*: Random processes, possibly with specific statistical properties, can be used to simulate EEG data. This might include autoregressive models, or simple Gaussian noise.
    - *Physiologically-Based Models*: These use equations derived from the biophysics of neurons and brain tissue to simulate the generation of EEG signals. An example of such a model is the neural mass model.
 
-#### *Sim Software*: 
- - neurodsp, Brainstorm, MNE include built-in functions for simulating EEG data.
-
 #### Data Generation plans:
    - 1. Use simple noisy sine waves until something more realistic is required.
    - 2. 👉 Use a power law noise process to simulate slightly more realistic EEG data
@@ -78,6 +75,12 @@
 
 
 ## Software
+
+### Simulation and related utilities
+- neurodsp
+- Brainstorm
+- MNE includes sophisticated functionality for simulating biophysically realistic EEG data
+- [pyedflib](https://github.com/holgern/pyedflib): write numpy array to edfile
 
 ### Common Analysis Packages (Especially Python)
 
