@@ -1,6 +1,20 @@
+## 230706 HB4N CZI dev sync
+> - Attendees: Demetris, Philipp, Ian, Mateusz, Simon
+- Reminder about goals for the grant 
+- Discussion about timeline and deliverables for year 1
+- Simon will downstream Mateusz's upcoming work in Bokeh on scalebar and independent subaxes to HoloViews 
+- Simon will work on 1D/2D annotations in the video-viewer and eeg-viewer workflows
+- Benchmarking
+  - Ian has a Bokeh branch that writes to the console before and after a render so that playwright can capture time to render
+  - Next milestone will be to get a testbench running with airspeed velocity
+  - writing to the console more than a few times will degrade performance and cause variability, but just a couple writes shouldn't impact
+    - We need the neuro repo to be pip installable in order to work with ASV
+- Scale bar (in Bokeh)
+  - Mateusz: maybe 2 days of work
+- Independent subaxes: Mateusz's focus for July
+
 ## 230609 HB4N CZI dev sync 
 > - Attendees: Jim, Demetris, Philipp, Jean-Luc, Ian, Mateusz, Victoria
-> - Purpose: First all hands developers sync for the HoloViz+Bokeh for Neuroscience CZI-grant efforts - largely project planning
 
 - Discussed grant proposal goals, project phases, repo structure
 - Discussed current in-progress generalized workflows
