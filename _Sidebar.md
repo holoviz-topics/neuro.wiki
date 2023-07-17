@@ -11,3 +11,4 @@
 ## Other
 - [MNE notes](MNE-notes)
 - [Benchmarking notes](Benchmarking)
+- [Multiscale notes](Multiscale-notes)
