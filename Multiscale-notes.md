@@ -5,6 +5,7 @@ An emerging effort is to work with multiscale (aka multiresolution, aka [pyramid
     - continued on [image.sc](https://forum.image.sc/t/multiscale-arrays-v0-1/37930)
   - [zarr multiscale convention](https://github.com/zarr-developers/zarr-specs/issues/125)
   - ome zarr - https://github.com/ome/ome-zarr-py/issues/215
+  - Allen Institute for Cell Science - Modeling's [ome zarr writer in aicsimageio has multiscale writing poc](https://github.com/AllenCellModeling/aicsimageio/pull/381)
 - xarray
   - [issue about integrating xarray-datatree into xarray](https://github.com/pydata/xarray/pull/7418) - last activity Feb 2022
     - [array datatree blogpost](https://medium.com/pangeo/easy-ipcc-part-1-multi-model-datatree-469b87cf9114)
