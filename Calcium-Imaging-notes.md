@@ -47,5 +47,6 @@
 ### Common Analysis Packages (Especially Python)
 
 ### Common Visualization Solutions (Especially Python)
+- [mesmerize-core](https://github.com/nel-lab/mesmerize-core) and [mesmerize-viz](https://github.com/kushalkolar/mesmerize-viz) is CaImAn-specific viz for by same people building fastplotlib
 
 ## Processing and Analysis
