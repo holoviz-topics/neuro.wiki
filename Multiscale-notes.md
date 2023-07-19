@@ -7,6 +7,7 @@ An emerging effort is to work with multiscale (aka multiresolution, aka [pyramid
 - [OME Zarr](https://github.com/ome/ome-zarr-py) - Tools for multi-resolution images stored in Zarr filesets, according to the [OME NGFF spec](https://github.com/ome/ngff).
   - [best practices](https://github.com/ome/ome-zarr-py/issues/215)
   - <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9980008/#FN36"><img src="https://github.com/holoviz-topics/neuro/assets/6613202/c1d261ff-7f40-43b4-8740-1180f33e3b6c" width="300"></a>
+  - [image.sc: OME-Zarr storage structure for multiple, multiscale images](https://forum.image.sc/t/ome-zarr-storage-structure-for-multiple-multiscale-images/71330)
     - Allen Institute for Cell Science has an [ome zarr writer in aicsimageio has multiscale writing poc](https://github.com/AllenCellModeling/aicsimageio/pull/381)
 
 - xarray
