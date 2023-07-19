@@ -39,3 +39,7 @@
 - PerfMetrics
 - Puppeteer
 - airspeed velocity (asv)
+
+## Benchmark comparisons
+- fastplotlib
+- napari
