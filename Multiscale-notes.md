@@ -1,6 +1,11 @@
+<img src="https://github.com/holoviz-topics/neuro/assets/6613202/925746f3-0394-4131-b4f7-3e51b7eb0994" width=300>
+
+
 An emerging effort is to work with multiscale (aka multiresolution, aka [pyramid](https://en.wikipedia.org/wiki/Pyramid_(image_processing))) data arrays. This looks to be a promising component in an overall approach to the visualization of larger-than-memory data.
 
 - Zarr
+  - video: [Reading multiscale image formats as Zarr with Dask](https://www.youtube.com/watch?v=8TlAAZcJnvA&list=PLvkeNUPrCU04Xvcph4ErxsRkZq28Oucr7&index=3)
+    - [Clip](https://youtube.com/clip/Ugkx86O-GtelnBGfa6uiDvDDmrX6FpqMarE-): "we can pass [multiscale] lists of dask arrays to nepari which can lazily load the image pyramid as we interact with the scene"... This would be a game changer for datashader rendering.. it just switches to a different tile/resolution level depending on the screen resolution and zoom level
   - [zarr Extension proposal: multiscale arrays](https://github.com/zarr-developers/zarr-specs/issues/50)
     - continued on [image.sc](https://forum.image.sc/t/multiscale-arrays-v0-1/37930)
   - [zarr multiscale convention](https://github.com/zarr-developers/zarr-specs/issues/125)
