@@ -44,7 +44,7 @@
 out in the other directions.
     - TODO: DR try to create a [pure Bokeh example](https://docs.bokeh.org/en/latest/docs/examples/interaction/tools/range_tool.html) showing what the unintuitive behavior is, then assign Mateusz
     - Mateusz: it does entire range at once so it will not work (as is). 
-Jim:
+- Jim:
   - interacted with fastplotlib authors (Kushar, Caitlin) at SciPy
     - their demos were entirely in Jupyter - they had a remote machine rendering into a frame buffer that's embedded in their Jupyter notebook. 
     - workflow targets are pretty similar to ours
