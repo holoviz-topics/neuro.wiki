@@ -1,3 +1,67 @@
+## 230719 HB4N CZI dev sync
+> - Attendees:
+- Ian 
+  - [Benchmarking PR](https://github.com/holoviz-topics/neuro/pull/62)
+  - TODO: IT/DR get benchmarking working on DR's computer
+  - TODO: IT make better benchmark tests using some of the example workflow content, parameterized on data size and Bokeh output backend (2D canvas vs WebGL).
+  - TODO: IT add additional timings
+    - right now timing of time taken to serialize and deserialize pre-generated data and render a single frame
+    - we could also time just the data transfer or just the first frame
+    - interactions (zoom/pan)**
+  - What about testing with Jupyter?
+    - Philipp: The complication is probably not worth it (right now)... complicated to keep such a CI working, etc. Philipp does do full Jupyter testing using playwright in Panel, but it's a pain. Regardless, the comms between app serving and jupyter are pretty similar (web socket); some differences with binary serialization (but this is probably not a bottleneck).
+    - Jim suggested using nbconvert (i.e. execute nbconvert from command line with subprocess and give it the execute preprocessor, etc) to show that there is no error / sanity check. But asv benchmarking is primarily about profiling.
+    - compromise: TODO: IT have playwright take a screenshot at the end of the test (to log that we are benchmarking a successful render)
+    - Mateusz, Demetris: agree, Jupyter testing likely not necessary right now
+    - Conclusion: If specific concerns about Jupyter arise, let's log them and come back to it during a subsequent round of benchmarking efforts.
+  - ASV has to be run from an installable source repo, so Ian added a pyproject.toml to the root (just for local install, not for release)
+  - We can setup a github.io page for persistence of benchmark runs and auto push to that. So some of us would run these periodically on our local machines (not CI, it's unreliable) and then push to aggregate the results with machine-source metadata.
+  - ASV's GUI is poor but works and we should avoid the temptation to Panel-ise it. :)
+  - Most people care about benchmarking the history of a repo over released versions, but we care more about benchmarking various approaches
+  - For testing, we could use tags and every month we have a shared fully pinned environment that we collectively test.
+  - Mateusz: if you saturate the rendering pipeline then hover will never work. There's no merging of events in a queue, no multithreading, we just waiting until something is done to do the next thing. [Discussion about web workers and multithreading and implementing the comm protocol between main thread and workers. web workers have to have their own bundles, so bokehjs would need big changes. render to a canvas offspring in a worker and then transfer bitmap buffer over to main thread and compose on final canvas].. Mateusz thinks the benchmarking will lead to this because it will be clear that things like hover will be unusable as data scales and things take longer to compute. Maybe future grant proposal.
+- Mateusz:
+  - [regarding independent subaxes and scale bar in Bokeh] - making progress and will have something to show early next week 
+- Simon:
+  - Has been working a bit on API related fixes
+  - [After PTO] Will be leading annotation work and downstreaming Mateusz's work into HoloViews
+  - Requirements for annotations: https://github.com/holoviz-topics/neuro/issues/35
+- Demetris
+  - benchmarking with Ian
+  - wrote requirement notes for annotations
+    - sync with Simon about them when he is back
+  - providing updates for collaborators and investigating other viz approaches
+  - will be incorporating real data into workflows
+  - added initial bound ranges for rangetoollink (minimap)
+    - TODO: DR write up requirements and suggestion for a better rangtool API - discuss at next meeting
+  - We received feedback from collaborator not liking being able to pan/zoom outside of data range
+    - Since 2016, there has been discussion of data-range-restricted interactivity being the default, but it hasn't been implemented https://github.com/holoviz/holoviews/issues/1019
+    - Quirk: You can still drag the RangeTool beyond the bounds of the linked plot.
+      - Mateusz: probably there is a difference between interactive behavior and non-interactive
+      - Philipp: we need to clip at the bounds as well (?). API for hard bounds is the main issue.
+      - TODO: DR create issue and assign to Philipp and Simon
+  - Unexpected behavior: zooming out stops whenever it hits a single bound, rather than continuing to zoom 
+out in the other directions.
+    - TODO: DR try to create a [pure Bokeh example](https://docs.bokeh.org/en/latest/docs/examples/interaction/tools/range_tool.html) showing what the unintuitive behavior is, then assign Mateusz
+    - Mateusz: it does entire range at once so it will not work (as is). 
+Jim:
+  - interacted with fastplotlib authors (Kushar, Caitlin) at SciPy
+    - their demos were entirely in Jupyter - they had a remote machine rendering into a frame buffer that's embedded in their Jupyter notebook. 
+    - workflow targets are pretty similar to ours
+    - they have no text rendering or axes yet (this is a huge lift). They are banking on pygfx having axes soon and they would just inherit that.
+    - helpful to have as a demonstration of raw power and just to compare how quickly you can put pixels on screen
+      - wouldn't be bad for us to to be within X% of theirs, as long as we are meeting the user-requirements 
+      - we could massively speed up Bokeh (e.g. by dropping axes or scale) but we would lose generality so 
+    - they are working with Almar Klein (from visPy, WebGL in bokeh)
+    - Almar is now working on pygfx (based on newer tech like webGPU, Vulkan, etc)
+    - Is there a use case for blitting an image or timeseries onto the screen and updating this fast? Is it worth the effort? Is it a big enough use case? 
+      - if yes, maybe a follow up funding opportunity - all the benefits of fastplotlib but with truly optimized Bokeg with webGPU (would take many years)
+    - we don't need to be the fastest, just fast enough for what it's used for.. center things on user need.
+  - Nepari
+    - Being used alongside Jupyter.. so running a Jupyter-based workflow but then the rendering is happening in a separate window.
+    - workflow targets are pretty similar to our imaging workflows
+
+
 ## 230706 HB4N CZI dev sync
 > - Attendees: Demetris, Philipp, Ian, Mateusz, Simon
 - Reminder about goals for the grant 
