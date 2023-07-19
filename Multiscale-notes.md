@@ -14,3 +14,5 @@ An emerging effort is to work with multiscale (aka multiresolution, aka [pyramid
 - [Carbonplan - ndpyramid](https://github.com/carbonplan/ndpyramid) - A small utility for generating ND array pyramids using Xarray and Zarr.
 
 - [Dask working on blogpost](https://github.com/dask/dask-blog/issues/141)
+
+- [spatial-image/multiscale-spatial-image](https://github.com/spatial-image/multiscale-spatial-image) - Generate a multiscale, chunked, multi-dimensional spatial image data structure that can serialized to [OME-NGFF](https://ngff.openmicroscopy.org/). Each scale is a scientific Python [Xarray](https://xarray.pydata.org/en/stable/) [spatial-image](https://github.com/spatial-image/spatial-image) [Dataset](https://docs.xarray.dev/en/stable/generated/xarray.Dataset.html), organized into nodes of an Xarray [Datatree](https://xarray-datatree.readthedocs.io/en/latest/).
