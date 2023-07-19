@@ -21,7 +21,7 @@
   - For testing, we could use tags and every month we have a shared fully pinned environment that we collectively test.
   - Mateusz: if you saturate the rendering pipeline then hover will never work. There's no merging of events in a queue, no multithreading, we just waiting until something is done to do the next thing. [Discussion about web workers and multithreading and implementing the comm protocol between main thread and workers. web workers have to have their own bundles, so bokehjs would need big changes. render to a canvas offspring in a worker and then transfer bitmap buffer over to main thread and compose on final canvas].. Mateusz thinks the benchmarking will lead to this because it will be clear that things like hover will be unusable as data scales and things take longer to compute. Maybe future grant proposal.
 - Mateusz:
-  - [regarding independent subaxes and scale bar in Bokeh] - making progress and will have something to show early next week 
+  - [regarding independent subaxes and scale bar in Bokeh] - making progress and will have something to show early next week.. TODO: send out a request for feedback when PR is ready
 - Simon:
   - Has been working a bit on API related fixes
   - [After PTO] Will be leading annotation work and downstreaming Mateusz's work into HoloViews
