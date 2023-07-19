@@ -1,5 +1,5 @@
 ## 230719 HB4N CZI dev sync
-> - Attendees:
+> - Attendees: Ian, Demetris, Jim, Philipp, Simon, Mateusz
 - Ian 
   - [Benchmarking PR](https://github.com/holoviz-topics/neuro/pull/62)
   - TODO: IT/DR get benchmarking working on DR's computer
