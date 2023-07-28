@@ -56,10 +56,13 @@
    - *Stochastic Processes*: Random processes, possibly with specific statistical properties, can be used to simulate EEG data. This might include autoregressive models, or simple Gaussian noise.
    - *Physiologically-Based Models*: These use equations derived from the biophysics of neurons and brain tissue to simulate the generation of EEG signals. An example of such a model is the neural mass model.
 
-#### Data Generation plans:
-   - 1. Use simple noisy sine waves until something more realistic is required.
-   - 2. 👉 Use a power law noise process to simulate slightly more realistic EEG data
-     - In the context of EEG data generation, the power law (brown or pink) noise process is often used as a model for the background activity of the brain. It captures the fractal-like properties observed in the brain's electrical activity, where fluctuations at different timescales exhibit similar statistical properties.
+#### Data Generation plans (from simplest to most complex):
+  - Approach 1. Use simple noisy sine waves
+  - Approach 2. Use a power law noise process to simulate slightly more realistic EEG data
+    - In the context of EEG data generation, the power law (brown or pink) noise process is often used as a model for the background activity of the brain. It captures the fractal-like properties observed in the brain's electrical activity, where fluctuations at different timescales exhibit similar statistical properties. Currently using [`neurodsp.sim.sim_powerlaw`](https://neurodsp-tools.github.io/neurodsp/generated/neurodsp.sim.sim_powerlaw.html) but I could have also used something like this code from [`colorednoise`](https://github.com/felixpatzelt/colorednoise/blob/master/colorednoise.py).
+  - Approach 2.5 👉 (current) Add blink artifacts and channel correlations to power law process
+  - Approach 3. (probably won't do as it requires computed forward solution) Use MNE tools to create a complex model with ERPs, oscillatory activity, artifacts, and spatial correlations
+    - Simulate ERPs by creating a waveform and adding this at specific time points. Introduce oscillatory activity at specific frequencies (e.g., alpha, beta, theta, gamma bands) using `mne.time_frequency.tfr_morlet`. Add common EEG artifacts such as EOG and ECG with `mne.simulation.add_eog` and `mne.simulation.add_ecg`, and simulate EMG as high-frequency noise. Incorporate spatial correlations by creating a covariance matrix that models the spatial correlations between channels, and use this matrix to generate multivariate Gaussian noise. 
 
 ### Lists/Sources of real data
 - OpenNeuro: A free and open platform for sharing MRI, MEG, EEG, iEEG, and ECoG data.
