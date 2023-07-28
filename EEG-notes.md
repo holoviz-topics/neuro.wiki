@@ -69,6 +69,8 @@
 - PhysioNet: Offers free access to large collections of recorded physiologic signals and related open-source software.
 - EEGLAB: [sample datasets and resources](https://eeglab.org/tutorials/tutorial_data.html)
 - MNE: [sample datasets](https://mne.tools/stable/auto_examples/datasets/index.html)
+- MNE: [test datasets](https://github.com/mne-tools/mne-testing-data/)
+  - Clemens references the [`test_edf_stim_resample.edf`](https://github.com/mne-tools/mne-testing-data/blob/master/EDF/test_edf_stim_resamp.edf) data in his tutorial
 - https://github.com/meagmohit/EEG-Datasets
 
 #### Specific real datasets of interest
