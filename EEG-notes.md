@@ -20,9 +20,9 @@
 
 ### Other Modalities Commonly Used Simultaneously
 
-   - *fMRI*: Functional Magnetic Resonance Imaging for high-resolution spatial imaging.
-   - *fNIRS*: Functional Near-Infrared Spectroscopy for assessing cerebral oxygenation.
-   - *MEG*: Magnetoencephalography for magnetic field measurements.
+   - *fMRI*: Functional Magnetic Resonance Imaging
+   - *fNIRS*: Functional Near-Infrared Spectroscopy
+   - *MEG*: Magnetoencephalography
    - *Eye Tracking*: To monitor visual attention and detect blinks/artifacts.
    - *Behavioral Measures*: Reaction times, accuracy, accelerometers, position, etc.
    - *Biophysical Measures*: electrodermal activity, electrocardiogram, temperature, respiration, etc.
