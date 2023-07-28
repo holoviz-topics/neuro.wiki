@@ -38,6 +38,7 @@
    - dtype in-memory: typically floats. Given the signal range, single-precision floats are sufficient.
    - dtype on-disk: typically signed integers, often 16-bit.
    - Common formats include European Data Format (EDF), BioSemi Data Format (BDF), and BrainVision EEG (BV).
+     - 👉 Let's focus on EDF for the workflows as it's an open standard independent of a particular manufacturer.
    - Some labs use proprietary formats linked to the specific EEG hardware they use.
 
 ### Data and Signal Specification
