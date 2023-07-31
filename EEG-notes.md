@@ -108,7 +108,7 @@
    - *Bokeh*
 
 ### EEG browsers 🖥️🧠🔍
-- Clemen's awesome overview about EEG browsers, required features, data formats, etc
+- [Clemens' overview about EEG browsers, required features, data formats, etc](https://github.com/cbrnr/eeg-browsers)
   - [SigViewer](https://github.com/cbrnr/sigviewer) (Windows/macOS/Linux): Written in C++/Qt. Supports multiple file formats. Smooth scrolling. Currently requires that all of the data is loaded into memory.
   - [MNE](https://mne.tools/stable/index.html) (Windows/macOS/Linux): Written in Python. Based on Matplotlib. Supports multiple file formats. Chunky scrolling (page-based). Should also work when data has not been loaded completely into memory.
   - [MNE Qt Browser](https://github.com/mne-tools/mne-qt-browser) (Windows/macOS/Linux): Written in Python, based on [PyQtGraph](https://www.pyqtgraph.org/). Works as an alternative browser backend in MNE, which means it supports the same file formats. Relatively smooth scrolling and zooming (but this depends on the platform and settings such as OpenGL). Should also work when data has not been loaded completely into memory.
