@@ -39,8 +39,15 @@
 ### Lists/Sources of real data
 
 #### Specific real datasets of interest
-- Waiting on massive data from Cai Lab 
+- There is a small dataset as part of the Minian docs
 - There is some real data on [figshare](https://figshare.com/collections/Source_data_for_Minian_an_Open-source_Miniscope_Analysis_Pipeline_/5987038/1) which is used for Minian validation.
+- Larger datasets provided by the Cai lab:
+  - These data are hosted on s3://neuro.holoviz.org/cai/
+  - For access, holoviz members can create a user profile with AWS Access Key ID and the AWS Secret Access Key.
+  - Then use `aws configure` cli to add the key
+  - Test access with `aws s3 ls` to list holoviz buckets
+  - If that works, you should be able to access the neuro data.
+    - If you want a full local copy of the data, run `aws s3 sync s3://neuro.holoviz.org/cai/ <target_local_dir>`, but note.. this data is currently 88 GB on disk so it will take a while to download.
 
 ## Software
 
