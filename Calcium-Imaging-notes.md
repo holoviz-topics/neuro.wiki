@@ -40,7 +40,7 @@
 
 #### Specific real datasets of interest
 - There is a small(er) dataset as part of the Minian docs
-  - The [docs provide instructions](https://minian.readthedocs.io/en/stable/start_guide/install.html#getting-notebooks-and-demos) for downloading the demo data: `minian-install --demo` from a conda env with minian installed
+  - The [docs provide instructions](https://minian.readthedocs.io/en/stable/start_guide/install.html#getting-notebooks-and-demos) for downloading the demo data: `minian-install --demo` from a conda env with minian installed. The script for this command is [here](https://github.com/denisecailab/minian/blob/f64c456ca027200e19cf40a80f0596106918fd09/minian/install.py).
   - This installs a set of .avi files into minian/demo_movies, totaling 722 MB on disk
 - There is some real data on [figshare](https://figshare.com/collections/Source_data_for_Minian_an_Open-source_Miniscope_Analysis_Pipeline_/5987038/1) which is used for Minian validation.
 - Larger datasets provided by the Cai lab:
