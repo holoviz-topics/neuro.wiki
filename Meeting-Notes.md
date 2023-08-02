@@ -13,6 +13,11 @@ prior TODOs:
 - [ ] DR file issue about RangeTool allowing pan beyond hard bounds of linked plot
 - [ ] DR write up requirements and suggestion for a better rangetool API 
 
+New issues filed:
+- Panel: HoloViews/Bokeh aspect not being respected, and different behavior with fast template [#5343](https://github.com/holoviz/panel/issues/5343)
+- Panel: Range tool is variably and incorrectly present on the target plot in Panel app [#5315](https://github.com/holoviz/panel/issues/5315)
+
+
 Minutes:
 
 
