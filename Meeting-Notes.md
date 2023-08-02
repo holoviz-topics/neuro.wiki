@@ -1,3 +1,21 @@
+## 230802 HB2N CZI dev sync
+Attendees:
+
+prior TODOs:
+- [ ] MP PR for independent independent subaxes in Bokeh
+- [ ] MP PR for scale bar in Bokeh
+- [x] IT/DR get benchmarking working on DR's computer
+- [ ] IT make better benchmark tests using some of the example workflow content, parameterized on data size and Bokeh output backend (2D canvas vs WebGL).
+- [ ] IT add additional timings (like zoom/pan)
+- [ ] IT have playwright take a screenshot at the end of the test
+- [ ] DR try to create a [pure Bokeh example](https://docs.bokeh.org/en/latest/docs/examples/interaction/tools/range_tool.html) showing what the unintuitive behavior is, file issue and assign Mateusz
+- [ ] DR try to create a pure Bokeh example showing unintuitive behavior of zoom out stopping when hitting a single bound, file issue
+- [ ] DR file issue about RangeTool allowing pan beyond hard bounds of linked plot
+- [ ] DR write up requirements and suggestion for a better rangetool API 
+
+Minutes:
+
+
 ## 230719 HB4N CZI dev sync
 > - Attendees: Ian, Demetris, Jim, Philipp, Simon, Mateusz
 - Ian 
