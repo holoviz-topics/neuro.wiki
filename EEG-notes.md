@@ -71,6 +71,7 @@
 - MNE: [sample datasets](https://mne.tools/stable/auto_examples/datasets/index.html)
 - MNE: [test datasets](https://github.com/mne-tools/mne-testing-data/)
   - Clemens references the [`test_edf_stim_resample.edf`](https://github.com/mne-tools/mne-testing-data/blob/master/EDF/test_edf_stim_resamp.edf) data in his tutorial
+  - Clemens uses the [EEG motor movement/imagery data set](https://physionet.org/content/eegmmidb/1.0.0/) - [run 4 of subject 1, "S001R04.edf"](https://physionet.org/files/eegmmidb/1.0.0/S001/S001R04.edf?download) data in his [tutorial](https://cbrnr.github.io/blog/importing-eeg-data/)
 - https://github.com/meagmohit/EEG-Datasets
 
 #### Specific real datasets of interest
