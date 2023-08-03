@@ -1,35 +1,47 @@
 ## 230802 HB2N CZI dev sync
-Attendees: Jim, Philipp, Ian, Mateusz, Demetris
+Attendees: Jim, Philipp, Mateusz, Demetris (DR), Ian
 
-prior TODOs:
-- [ ] (in progress) MP PR for independent independent subaxes in Bokeh
-- [ ] (next) MP PR for scale bar in Bokeh
-- [x] IT/DR get benchmarking working on DR's computer
-- [ ] (in progress) IT make better benchmark tests using some of the example workflow content, parameterized on data size and Bokeh output backend (2D canvas vs WebGL).
-- [ ] (in progress) IT add additional timings (like zoom/pan)
-- [ ] (later) IT have playwright take a screenshot at the end of the test
+### prior TODOs:
+- [ ] (in progress) Mateusz complete PR for independent independent subaxes in Bokeh
+- [ ] (next) Mateusz complete PR for scale bar in Bokeh
+- [x] Ian/DR get benchmarking working on DR's computer
+- [ ] (in progress) Ian make better benchmark tests using some of the example workflow content, parameterized on data size and Bokeh output backend (2D canvas vs WebGL).
+- [ ] (in progress) Ian add additional timings (like zoom/pan)
+- [ ] (later) Ian have playwright take a screenshot at the end of the test
 - [ ] (in progress) DR try to create a pure Bokeh example showing unintuitive behavior of zoom out stopping when hitting a single bound, file issue
 - [ ] (in progress) DR file issue about RangeTool allowing pan beyond hard bounds of linked plot
 - [ ] (in progress) DR write up requirements and suggestion for a better rangetool API 
 
-Minutes:
-Benchmarking:
+### Minutes:
+
+#### Benchmarking:
   - Ian completed preliminary [benchmarking PR is merged](https://github.com/holoviz-topics/neuro/pull/62) with a pure Bokeh benchmark; DR and IT can run it and reproduce similar results 
-WebGL Image:
+  - DR helped debug and produced starter code for a holoviews+panel benchmark 
+  - DR tried benchmarking a panel app .servable() from an .ipynb.. won't continue with this for now
+  - Ian is currently working on extending the benchmarking framework to cover:
+    - First, more realistic use cases (panel + holoviews)
+    - Second, timing an interactive zoom event
+    - Both things above currently work when run once.. when run multiple times, getting some problems setup, timing, teardown.. getting multiple timings for a single setup.. so either asv is doing something incorrect, we are misunderstanding something, or maybe using the word 'setup' is being used inappropriately somewhere.. 
+    - Also, the current holoviews benchmark creates a new hv.Curve when we press a button.. so it's a replacement of a bokeh plot. 
+      - Depending on whether it's done with a hv.DynamicMap, it might be just a replacement of the underlying columndatasource or a full replacement of the plot.. so we might have to plan the benchmark to handle both.
+      - Ian noted that the current replacement produces a new Bokeh ID. Philipp doesn't think this is a sensible thing to benchmark. We don't want to be optimizing/supporting this approach.
+      - TODO: Ian ping Philipp if feedback/guidance is needed for the approach to benchmark 'latency to first display' for a HoloViews plot
+  - Mateausz was doing some work with selectors and hit testing; things were slow so tried to benchmark. He found that the hit testing was like a fraction of a percent of the entire update and canvas was like 98% of the duration. The point is that it may be hard to improve on latency to display if we stay with canvas rendering. Ian noted that we are accounting for this because our current testing includes both canvas and webGL, but for a one shot plot, the webGL doesn't show any improvement.. but maybe we will get to some point with WebGL is faster.
+
+#### WebGL Image:
   - Ian completed the Bokeh [WebGL image PR](https://github.com/bokeh/bokeh/pull/13176)
-DR: 
-- benchmark bokeh timeseries with Ian
-- benchmarked a simple holoviews timeseries
-- tried benchmarking a panel app .servable() from an .ipynb.. won't continue trying
-- worked on responsive sizing of eeg viewer [#64](https://github.com/holoviz-topics/neuro/issues/64)
-- added EEG sim blink artifacts and channel correlations [#68](https://github.com/holoviz-topics/neuro/pull/68)
-- Added some real EEG data into the workflow
-- Filed Panel issues:
-  - HoloViews/Bokeh aspect not being respected, and different behavior with fast template [#5343](https://github.com/holoviz/panel/issues/5343)
-  - Range tool is variably and incorrectly present on the target plot in Panel app [#5315](https://github.com/holoviz/panel/issues/5315)
-- Tried to build the Minian package for osx_arm64.. failed
-- In process of adding real imaging data to workflow
-- will set meeting with Ian to discuss large data handling approach for imaging work soon
+#### Sizing issues:
+  - DR worked on responsive sizing of eeg viewer [#64](https://github.com/holoviz-topics/neuro/issues/64)
+  - DR filed issue with Panel: HoloViews/Bokeh aspect not being respected, and different behavior with fast template [#5343](https://github.com/holoviz/panel/issues/5343)
+#### Data:
+  - DR added EEG sim blink artifacts and channel correlations [#68](https://github.com/holoviz-topics/neuro/pull/68)
+  - DR Added some real EEG data into the workflow, working on imaging data
+#### Minimap/RangeTool:
+  - DR filed issue: Range tool is variably and incorrectly present on the target plot in Panel app [#5315](https://github.com/holoviz/panel/issues/5315)
+#### Large data handling
+  - DR will set meeting with Ian to discuss large data handling approach for imaging work soon
+#### Other
+  - DR tried to build the Minian package for osx_arm64.. learning a lot but unsuccessful so far.. packaging is complicated :(
 
 ## 230719 HB4N CZI dev sync
 > - Attendees: Ian, Demetris, Jim, Philipp, Simon, Mateusz
