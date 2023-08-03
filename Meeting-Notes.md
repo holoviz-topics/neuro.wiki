@@ -27,7 +27,6 @@ Attendees: Jim, Philipp, Mateusz, Demetris (DR), Ian
       - Ian noted that the current replacement produces a new Bokeh ID. Philipp doesn't think this is a sensible thing to benchmark. We don't want to be optimizing/supporting this approach.
       - TODO: Ian ping Philipp if feedback/guidance is needed for the approach to benchmark 'latency to first display' for a HoloViews plot
   - Mateausz was doing some work with selectors and hit testing; things were slow so tried to benchmark. He found that the hit testing was like a fraction of a percent of the entire update and canvas was like 98% of the duration. The point is that it may be hard to improve on latency to display if we stay with canvas rendering. Ian noted that we are accounting for this because our current testing includes both canvas and webGL, but for a one shot plot, the webGL doesn't show any improvement.. but maybe we will get to some point with WebGL is faster.
-
 #### WebGL Image:
   - Ian completed the Bokeh [WebGL image PR](https://github.com/bokeh/bokeh/pull/13176)
 #### Sizing issues:
@@ -42,6 +41,27 @@ Attendees: Jim, Philipp, Mateusz, Demetris (DR), Ian
   - DR will set meeting with Ian to discuss large data handling approach for imaging work soon
 #### Other
   - DR tried to build the Minian package for osx_arm64.. learning a lot but unsuccessful so far.. packaging is complicated :(
+#### Subaxes/Canvas Layouts
+  - Mateusz making progress on [canvas layouts allowing for subplot](https://github.com/bokeh/bokeh/pull/13286)
+  - can now render multiple plots (as grid plot) on the same canvas
+  - a new addition is that we can span some annotations across plots
+  - there is still A LOT of work to do here, as there are many assumptions about a plot being a single canvas + cartesian frame that are no longer true.
+  - still don't have a proper rending pipeline of well-defined stages (update geometry, paint, etc) so we don't know when coordinates change - what or when are things updated. So far this was handed by reactive properties of changing events, but this breaks from single changes because of a dependence on event order.
+  - Philipp: a lot of this work is about multiple plots on one canvas, while the main objective here is being multiple subaxes on one plot, right? 
+  - Mateusz: Depends on how you view it.. if you want multiple subaxes, you technically have multiple subplots. the point is about being able to coordinate coordinates between the different plots. Especially as you start wanting to have a annotation spanning across.
+  - DR may create a pure bokeh example of the eeg workflow to assist Mateusz's efforts
+  - DR mentioned the current approach requires plotting lines with data offset by Y, but then creating a custom hover tool referencing the original y values so that the hover tooltips are accurate and not reflecting the offset values.
+  - Mateusz mentioned the existence of a [subplot function](https://github.com/bokeh/bokeh/blob/branch-3.3/src/bokeh/plotting/_figure.py#L225) which was part of the original subcoordinate work that is not documented but presented in the [open ridgeplot example PR](https://github.com/bokeh/bokeh/pull/12068). The caveat is that you can have a line between two coordinate systems. You can't have multiple coordinate systems used by a single annotation. So you can't span things automatically... you'd have to revert back to working with the frame (source) coordinate system, which is usually not that meaningful. Scales are not used in this API right now. Also you can't have an axis with this, so on the left/y-axis there will be no ticks for the inner subplots, but that's fine as the hover is there to reveal the values.
+  - After the meeting [Philipp, exposed .subplot as subcoordinate_y in a protoype PR](https://github.com/holoviz/holoviews/pull/5840)
+  - It's been requested by other projects as well to have multiple plots, aligned with x axis time, and annotations across them
+  - how would a scale bar work with this approach? (DR is confused about this point.. didn't follow the convo)
+- how to handle ongoing canvas/subcoordinates work with CZI billing? 
+  - let's work on the .subplot approach for a few days and see how far we can get with it and then see how to proceed with the canvas/subcoordinates work.
+  - there's a risk of pulling Mateusz off of this because he is making progress on it now and coming back to this later might be difficult.
+  - Mateusz has to pause anyway for a couple days to finish scale bar work
+
+#### Scale bar
+  - Mateusz will work on this now
 
 ## 230719 HB4N CZI dev sync
 > - Attendees: Ian, Demetris, Jim, Philipp, Simon, Mateusz
