@@ -8,18 +8,29 @@ prior TODOs:
 - [ ] IT make better benchmark tests using some of the example workflow content, parameterized on data size and Bokeh output backend (2D canvas vs WebGL).
 - [ ] IT add additional timings (like zoom/pan)
 - [ ] IT have playwright take a screenshot at the end of the test
-- [ ] DR try to create a [pure Bokeh example](https://docs.bokeh.org/en/latest/docs/examples/interaction/tools/range_tool.html) showing what the unintuitive behavior is, file issue and assign Mateusz
-- [ ] DR try to create a pure Bokeh example showing unintuitive behavior of zoom out stopping when hitting a single bound, file issue
-- [ ] DR file issue about RangeTool allowing pan beyond hard bounds of linked plot
-- [ ] DR write up requirements and suggestion for a better rangetool API 
+- [ ] (in progress) DR try to create a pure Bokeh example showing unintuitive behavior of zoom out stopping when hitting a single bound, file issue
+- [ ] (in progress) DR file issue about RangeTool allowing pan beyond hard bounds of linked plot
+- [ ] (in progress) DR write up requirements and suggestion for a better rangetool API 
 
 New issues filed:
-- Panel: HoloViews/Bokeh aspect not being respected, and different behavior with fast template [#5343](https://github.com/holoviz/panel/issues/5343)
-- Panel: Range tool is variably and incorrectly present on the target plot in Panel app [#5315](https://github.com/holoviz/panel/issues/5315)
+
 
 
 Minutes:
 
+DR: 
+- benchmark bokeh timeseries with Ian
+- benchmarked a simple holoviews timeseries
+- tried benchmarking a panel app .servable() from an .ipynb.. won't continue trying
+- worked on responsive sizing of eeg viewer [#64](https://github.com/holoviz-topics/neuro/issues/64)
+- added EEG sim blink artifacts and channel correlations [#68](https://github.com/holoviz-topics/neuro/pull/68)
+- Added some real EEG data into the workflow
+- Filed Panel issues:
+  - HoloViews/Bokeh aspect not being respected, and different behavior with fast template [#5343](https://github.com/holoviz/panel/issues/5343)
+  - Range tool is variably and incorrectly present on the target plot in Panel app [#5315](https://github.com/holoviz/panel/issues/5315)
+- Tried to build the Minian package for osx_arm64.. failed
+- In process of adding real imaging data to workflow
+- will set meeting with Ian to discuss large data handling approach for imaging work soon
 
 ## 230719 HB4N CZI dev sync
 > - Attendees: Ian, Demetris, Jim, Philipp, Simon, Mateusz
