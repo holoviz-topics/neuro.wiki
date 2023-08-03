@@ -1,23 +1,22 @@
 ## 230802 HB2N CZI dev sync
-Attendees:
+Attendees: Jim, Philipp, Ian, Mateusz, Demetris
 
 prior TODOs:
-- [ ] MP PR for independent independent subaxes in Bokeh
-- [ ] MP PR for scale bar in Bokeh
+- [ ] (in progress) MP PR for independent independent subaxes in Bokeh
+- [ ] (next) MP PR for scale bar in Bokeh
 - [x] IT/DR get benchmarking working on DR's computer
-- [ ] IT make better benchmark tests using some of the example workflow content, parameterized on data size and Bokeh output backend (2D canvas vs WebGL).
-- [ ] IT add additional timings (like zoom/pan)
-- [ ] IT have playwright take a screenshot at the end of the test
+- [ ] (in progress) IT make better benchmark tests using some of the example workflow content, parameterized on data size and Bokeh output backend (2D canvas vs WebGL).
+- [ ] (in progress) IT add additional timings (like zoom/pan)
+- [ ] (later) IT have playwright take a screenshot at the end of the test
 - [ ] (in progress) DR try to create a pure Bokeh example showing unintuitive behavior of zoom out stopping when hitting a single bound, file issue
 - [ ] (in progress) DR file issue about RangeTool allowing pan beyond hard bounds of linked plot
 - [ ] (in progress) DR write up requirements and suggestion for a better rangetool API 
 
-New issues filed:
-
-
-
 Minutes:
-
+Benchmarking:
+  - Ian completed preliminary [benchmarking PR is merged](https://github.com/holoviz-topics/neuro/pull/62) with a pure Bokeh benchmark; DR and IT can run it and reproduce similar results 
+WebGL Image:
+  - Ian completed the Bokeh [WebGL image PR](https://github.com/bokeh/bokeh/pull/13176)
 DR: 
 - benchmark bokeh timeseries with Ian
 - benchmarked a simple holoviews timeseries
