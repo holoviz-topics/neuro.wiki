@@ -39,8 +39,6 @@ Attendees: Jim, Philipp, Mateusz, Demetris (DR), Ian
   - DR filed issue: Range tool is variably and incorrectly present on the target plot in Panel app [#5315](https://github.com/holoviz/panel/issues/5315)
 #### Large data handling
   - DR will set meeting with Ian to discuss large data handling approach for imaging work soon
-#### Other
-  - DR tried to build the Minian package for osx_arm64.. learning a lot but unsuccessful so far.. packaging is complicated :(
 #### Subaxes/Canvas Layouts
   - Mateusz making progress on [canvas layouts allowing for subplot](https://github.com/bokeh/bokeh/pull/13286)
   - can now render multiple plots (as grid plot) on the same canvas
@@ -62,6 +60,10 @@ Attendees: Jim, Philipp, Mateusz, Demetris (DR), Ian
 
 #### Scale bar
   - Mateusz will work on this now
+
+#### Other
+  - DR tried to build the Minian package for osx_arm64.. learning a lot but unsuccessful so far.. packaging is complicated :(
+
 
 ## 230719 HB4N CZI dev sync
 > - Attendees: Ian, Demetris, Jim, Philipp, Simon, Mateusz
