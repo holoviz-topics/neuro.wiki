@@ -33,14 +33,14 @@ Extracellular electrophysiology, or "ephys", often refers to methods for recordi
 - Typically, voltage data is stored as 16-bit integers and timestamps are 64-bit floats
 - Historically, extracellular ephys data was typically stored in binary formats, often with accompanying metadata in separate files or headers. There were other file formats for spike sorted (processed spike id and time) data and extracted (:1000 Hz) LFP data.
 - More recently, the field is starting to converge on NWB 2.0 (NWB):
-From [open-ephys](https://open-ephys.github.io/gui-docs/User-Manual/Recording-data/NWB-format.html):
-  - Advantages:
-    - NWB is a widely used format for sharing data among neuroscience labs.
-    - Data is stored in a single HDF5 file with self-documenting internal structure.
-    - Files can be read using the [pynwb](https://pynwb.readthedocs.io/en/stable/index.html) or [matnwb](https://github.com/NeurodataWithoutBorders/matnwb) libraries, or with the growing number of high-level tools that support the NWB format.
-  - Limitations:
-    - HDF5 files must be closed gracefully, so data may be irrecoverable if the recording software crashes during acquisition.
-    - The HDF5 C++ library is not thread-safe, so you cannot write to the NWB format from multiple Record Nodes simultaneously.
+  - From [open-ephys](https://open-ephys.github.io/gui-docs/User-Manual/Recording-data/NWB-format.html):
+    - Advantages:
+      - NWB is a widely used format for sharing data among neuroscience labs.
+      - Data is stored in a single HDF5 file with self-documenting internal structure.
+      - Files can be read using the [pynwb](https://pynwb.readthedocs.io/en/stable/index.html) or [matnwb](https://github.com/NeurodataWithoutBorders/matnwb) libraries, or with the growing number of high-level tools that support the NWB format.
+    - Limitations:
+      - HDF5 files must be closed gracefully, so data may be irrecoverable if the recording software crashes during acquisition.
+      - The HDF5 C++ library is not thread-safe, so you cannot write to the NWB format from multiple Record Nodes simultaneously.
   
 
 ### Data and Signal Specification
@@ -81,13 +81,6 @@ From [open-ephys](https://open-ephys.github.io/gui-docs/User-Manual/Recording-da
   - sources: thermal noise, electrical interference, and biological variability
   - *Noise Models*: often modeled as Gaussian.
 
-- *Sim Software*:
-  - I'm pretty sure that tools such as Brian2, NEURON, NEST, Elephant, NetPyNE, LFPy are focused on simulating the biophysics of neurons and neuronal networks, which might be more detailed and complex than what we are looking for.
-  - I think I just want traces that mimic the frequency profile of LFP data, with poisson action potentials layered on.
-  - Laurent Perrinet has [scripts](https://github.com/SpikeAI/2022-11_brainhack_DetecSpikMotifs) for simulating neural motifs, project ongoing
-  - [ViSAPy](https://github.com/espenhgn/ViSAPy/issues/5) seems useful but hasn't been maintained. 
-  - [MEArec](https://github.com/SpikeInterface/MEArec) looks really promising.. I will add it as a TODO
-
 ### Lists/Sources of real data
 
 - Demetris' data
@@ -99,18 +92,30 @@ From [open-ephys](https://open-ephys.github.io/gui-docs/User-Manual/Recording-da
 
 ## Software
 
+### Simulation and related utilities
+  - I'm pretty sure that tools such as Brian2, NEURON, NEST, Elephant, NetPyNE, LFPy are focused on simulating the biophysics of neurons and neuronal networks, which might be more detailed and complex than what we are looking for.
+  - I think I just want traces that mimic the frequency profile of LFP data, with poisson action potentials layered on.
+  - Laurent Perrinet has [scripts](https://github.com/SpikeAI/2022-11_brainhack_DetecSpikMotifs) for simulating neural motifs, project ongoing
+  - [ViSAPy](https://github.com/espenhgn/ViSAPy/issues/5) seems useful but hasn't been maintained. 
+  - [MEArec](https://github.com/SpikeInterface/MEArec) looks really promising.. I will add it as a TODO
+
 ### Common Analysis Packages (Especially Python):
 - [OpenBehavior - Toolboxes for Spike and LFP Analysis](https://edspace.american.edu/openbehavior/project/toolboxes-ephys-analysis/)
 - [open-ephys-python-tools](https://github.com/open-ephys/open-ephys-python-tools): Intended for reading NWB2.0 (and other) data that was recorded with their system (but hopefully also works for most NWB2.0-formatted data)
--  Brainstorm, Chronux, Elephant, FieldTrip, gramm, Spike Viewer, SPIKY
+- [Elephant](https://github.com/NeuralEnsemble/elephant): Python-based. Elephant package analyses all sorts of neurophysiological data: spike trains, LFP, analog signals. The input-output data format is either [Neo](https://github.com/NeuralEnsemble/python-neo), Quantity or Numpy array. Has a sister visualization package: [Viziphant](https://github.com/INM-6/viziphant)
 - *SpikeInterface*: A unified Python framework for spike sorting.
 - *Neo*: A package for representing electrophysiology data in Python.
 - *Open Ephys*: An open-source platform for multichannel electrophysiology.
+-  Brainstorm, Chronux, FieldTrip, gramm, Spike Viewer, SPIKY
+
+### Old Analysis packages (no visible updates in years):
+- [mea-tools](https://github.com/dbridges/mea-tools)
 
 
 ### Common Visualization Solutions (Especially Python):
 - *Matplotlib and Seaborn*
 - *Phy*: A Python tool specifically for visualizing ephys data.
+- [Viziphant](https://github.com/INM-6/viziphant)
 
 ## Processing and Analysis
 - *Data Cleaning*: Similar to EEG, ephys data often need to be cleaned, including removing noise, handling missing data, and removing artifacts.
