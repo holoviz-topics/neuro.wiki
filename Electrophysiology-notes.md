@@ -82,13 +82,22 @@ Extracellular electrophysiology, or "ephys", often refers to methods for recordi
   - *Noise Models*: often modeled as Gaussian.
 
 ### Lists/Sources of real data
-
-- Demetris' data
+- Demetris' PhD data
 - [CRCNS](https://crcns.org/): neuroscience data sharing
 - [DANDI](https://dandiarchive.org/) Brain initiative neuro data archive
-- Specific real datasets of interest: 
-   - Allen Brain Observatory: Offers high-quality ephys and calcium imaging datasets with attempted best practices
-   - Human cortex using neuropixel probes (~200 units). [[paper](https://www.nature.com/articles/s41593-021-00997-0), [data](https://datadryad.org/stash/dataset/doi:10.5061/dryad.d2547d840)]
+
+
+#### Specific real datasets of interest: 
+- [Allen Brain Observatory](https://allensdk.readthedocs.io/en/latest/visual_coding_neuropixels.html): Offers high-quality ephys and calcium imaging datasets with attempted best practices
+  - [cheatsheet](https://brainmapportal-live-4cc80a57cd6e400d854-f7fdcae.divio-media.net/filer_public/0f/5d/0f5d22c9-f8f6-428c-9f7a-2983631e72b4/neuropixels_cheat_sheet_nov_2019.pdf)
+  - Working with Allen data approach is tempting because:
+    - [maintained sdk](https://github.com/alleninstitute/allensdk/)
+    - utilizes the neuropixel probes which are pretty cutting edge
+    - Spike-sorted data and metadata are available via the AllenSDK as Neurodata Without Borders (NWBV 2.0) files which is becoming an increasingly common data format.
+      - 
+    - 
+- Human cortex using neuropixel probes (~200 units). [[paper](https://www.nature.com/articles/s41593-021-00997-0), [data](https://datadryad.org/stash/dataset/doi:10.5061/dryad.d2547d840)]
+
 
 ## Software
 
