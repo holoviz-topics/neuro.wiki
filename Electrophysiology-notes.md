@@ -94,8 +94,8 @@ Extracellular electrophysiology, or "ephys", often refers to methods for recordi
     - [maintained sdk](https://github.com/alleninstitute/allensdk/)
     - utilizes the neuropixel probes which are pretty cutting edge
     - Spike-sorted data and metadata are available via the AllenSDK as Neurodata Without Borders (NWBV 2.0) files which is becoming an increasingly common data format.
-      - 
-    - 
+  - The CEBRA project has code using the Allen data that might be helpful to look at:
+    - [This script](https://github.com/AdaptiveMotorControlLab/CEBRA/blob/main/cebra/datasets/allen/make_neuropixel.py) seems to provide functionalities to access, process, filter, and transform data. The transformation is specific to the CEBRA project goals because I think the idea behind creating a 'pseudomouse' dataset might be to increase the sample size for statistical analyses or to create a representative dataset that captures general patterns across multiple sessions or animals, without focusing on the idiosyncrasies of individual sessions or mice. This is not a common thing for researchers to do, but just to note a caveat of this script.
 - Human cortex using neuropixel probes (~200 units). [[paper](https://www.nature.com/articles/s41593-021-00997-0), [data](https://datadryad.org/stash/dataset/doi:10.5061/dryad.d2547d840)]
 
 
