@@ -1,0 +1,18 @@
+## Allen SDK
+- [install guide](https://allensdk.readthedocs.io/en/latest/install.html)
+- [main repo](https://github.com/AllenInstitute/AllenSDK)
+- [Docs](https://allensdk.readthedocs.io/en/latest/)
+  - Visual coding - neuropixels: Ephys experiment where animals were passively watching. [summary and tutorial links](https://allensdk.readthedocs.io/en/latest/visual_coding_neuropixels.html)
+  - Visual behavior - neuropixels: Ephys experiment where animals were performing a task. [summary and tutorial links](https://allensdk.readthedocs.io/en/latest/visual_behavior_neuropixels.html)
+- [legacy example nbs](https://allensdk.readthedocs.io/en/latest/examples.html)
+
+## Resources
+- [Blog post about Allen data and use of Xarray](https://xarray.dev/blog/xarray-for-neurophysiology)
+- GitHub > AllenNeuralDynamics/[aind-ephys-utils](https://github.com/AllenNeuralDynamics/aind-ephys-utils). This is mentioned in the blog post above as their in-progress work to create more ephys software tools
+- Very [high level summary of visual coding efforts](https://portal.brain-map.org/explore/circuits/visual-coding-neuropixels)
+- [2022 summer workshop materials](https://github.com/AllenInstitute/swdb_2022/tree/main)
+
+## Notebooks of interest (in progress)
+- https://allensdk.readthedocs.io/en/latest/_static/examples/nb/ecephys_session.html
+- TODO: Look up how this works: from allensdk.brain_observatory.ecephys.visualization import raster_plot
+- https://allensdk.readthedocs.io/en/latest/_static/examples/nb/ecephys_quickstart.html
