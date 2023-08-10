@@ -11,6 +11,7 @@
 - GitHub > AllenNeuralDynamics/[aind-ephys-utils](https://github.com/AllenNeuralDynamics/aind-ephys-utils). This is mentioned in the blog post above as their in-progress work to create more ephys software tools
 - Very [high level summary of visual coding efforts](https://portal.brain-map.org/explore/circuits/visual-coding-neuropixels)
 - [2022 summer workshop materials](https://github.com/AllenInstitute/swdb_2022/tree/main)
+- [Community forum](https://community.brain-map.org/)
 
 ## Data
 - [Registry of Open Data on AWS - Allen Brain Observatory - Visual Coding AWS Public Data Set](https://registry.opendata.aws/allen-brain-observatory/)
