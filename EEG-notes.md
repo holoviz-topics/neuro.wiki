@@ -1,5 +1,23 @@
 ## EEG Research Overview
 
+### Terminology
+<details>
+<summary> Terminology </summary>
+
+- "Trace": One line typically corresponding to data from a single sensor
+
+![image](https://github.com/holoviz-topics/neuro/assets/6613202/72e3e5e0-2572-450c-9d33-f1bdea1c8b7c)
+
+- "Channel": 
+
+![image](https://github.com/holoviz-topics/neuro/assets/6613202/3683409c-7208-4c7f-8e39-e158a99523e0)
+
+- "Viewport": The currently visible plot, which may be a subset of the data that is available
+
+![image](https://github.com/holoviz-topics/neuro/assets/6613202/82ad5701-d32b-407a-9719-9ea9b00a3c98)
+
+</details>
+
 ### Experiment Duration, Channels, Subjects
 
 - EEG recording sessions typically last from 15 minutes to a few hours, depending on the type of study. Some studies, such as sleep studies, can last up to 8-10 hours. There's nothing stopping anyone from doing full or multi-day recordings but that is probably not fun for the participants, so seldom done.
