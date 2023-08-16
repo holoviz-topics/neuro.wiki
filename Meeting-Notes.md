@@ -1,4 +1,29 @@
-## 230802 HB2N CZI dev sync
+## 230816 HB4N CZI dev sync
+Attendees:
+
+### TODOs:
+- [ ] (in progress) Mateusz complete PR for independent independent subaxes in Bokeh
+- [ ] (next) Mateusz complete PR for scale bar in Bokeh
+- [ ] (in progress) Ian make better benchmark tests using some of the example workflow content
+- [ ] (in progress) Ian add additional timings (like zoom/pan)
+
+### Minutes:
+- [Stacked traces](https://github.com/holoviz-topics/neuro/issues/33) status, review requirements
+  - Goal is full delivery (Bokeh + HoloViews) by mid Sept. (on track?)
+- [Scale bar](https://github.com/holoviz-topics/neuro/issues/34) status, review requirements
+  - Goal is full delivery by mid Sept. (on track?)
+- [Annotation](https://github.com/holoviz-topics/neuro/issues/35) status, review requirements
+  - Goal is full delivery by mid Sept. (on track?)
+- [Large data handling](https://github.com/holoviz-topics/neuro/issues/32)
+  - Goal is MVP with ephys data by mid Sept. (on track?)
+- [Benchmarking](https://github.com/holoviz-topics/neuro/issues/66) status
+  - Ready to merge the PRs?
+  - What will be utilized for the 1-year report? - A large multi-timeseries display time/interaction improvement
+- Multiple [Minimaps](https://github.com/holoviz-topics/neuro/issues/36)?
+- Imaging - DR is in the process of setting up a meeting with the original Minian developer
+
+
+## 230802 HB4N CZI dev sync
 Attendees: Jim, Philipp, Mateusz, Demetris (DR), Ian
 
 ### prior TODOs:
@@ -8,9 +33,9 @@ Attendees: Jim, Philipp, Mateusz, Demetris (DR), Ian
 - [ ] (in progress) Ian make better benchmark tests using some of the example workflow content, parameterized on data size and Bokeh output backend (2D canvas vs WebGL).
 - [ ] (in progress) Ian add additional timings (like zoom/pan)
 - [ ] (later) Ian have playwright take a screenshot at the end of the test
-- [ ] (in progress) DR try to create a pure Bokeh example showing unintuitive behavior of zoom out stopping when hitting a single bound, file issue
-- [ ] (in progress) DR file issue about RangeTool allowing pan beyond hard bounds of linked plot
-- [ ] (in progress) DR write up requirements and suggestion for a better rangetool API 
+- [x] (in progress) DR try to create a pure Bokeh example showing unintuitive behavior of zoom out stopping when hitting a single bound, file issue
+- [x] (in progress) DR file issue about RangeTool allowing pan beyond hard bounds of linked plot
+- [x] (in progress) DR write up requirements and suggestion for a better rangetool API 
 
 ### Minutes:
 
