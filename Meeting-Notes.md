@@ -1,15 +1,21 @@
 ## 230816 HB4N CZI dev sync
-Attendees:
+Attendees: Jim, Philipp, Ian, Simon, Demetris
 
 ### TODOs:
-- [ ] (in progress) Mateusz complete PR for independent independent subaxes in Bokeh
-- [ ] (next) Mateusz complete PR for scale bar in Bokeh
-- [ ] (in progress) Ian make better benchmark tests using some of the example workflow content
-- [ ] (in progress) Ian add additional timings (like zoom/pan)
+
 
 ### Minutes:
 - [Stacked traces](https://github.com/holoviz-topics/neuro/issues/33) status, review requirements
-  - Goal is full delivery (Bokeh + HoloViews) by mid Sept. (on track?)
+  - Goal is full delivery (Bokeh + HoloViews) by mid Sept. (on track? - maybe)
+  - Rescale traces depending on zoom level (without increasing the spacing between the traces)
+    - We don't necessarily need another Bokeh tool, but we need to be able to configure the existing zoom tools
+    - Mateusz: I think this is already possible, just need to experiment and see if you can configure them with renderers and assuming that it will use the right kind of range artists configure with those subcoordinates (which, we are unsure about), then it will just zoom in on those subcoordinates
+    - unclear if the zoom tools take the renderers or they just take the plots and then zoom on the default range. unclear how they interact with subcoordinates right now.
+    - TODO: Mateusz will try after meeting
+  - Aligning the trace with the ytick
+    - With the current subcoordinates_y PR, the yticks don't travel at all when panning (when yranges are set to overlap)
+    - Mateusz: this is probably an issue with the PR because this works as expected with his Bokeh version.
+    -  
 - [Scale bar](https://github.com/holoviz-topics/neuro/issues/34) status, review requirements
   - Goal is full delivery by mid Sept. (on track?)
 - [Annotation](https://github.com/holoviz-topics/neuro/issues/35) status, review requirements
