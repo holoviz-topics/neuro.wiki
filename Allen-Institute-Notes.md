@@ -20,3 +20,7 @@
 - https://allensdk.readthedocs.io/en/latest/_static/examples/nb/ecephys_session.html
 - TODO: Look up how this works: from allensdk.brain_observatory.ecephys.visualization import raster_plot
 - https://allensdk.readthedocs.io/en/latest/_static/examples/nb/ecephys_quickstart.html
+
+## Other
+- They are using Zarr storage for their [exa-spim data](https://youtu.be/KKJ4Z25y9SU?t=727) (2 GB/s)
+![image](https://github.com/holoviz-topics/neuro/assets/6613202/23500e13-646b-45c9-ac0c-40450e9470c9)
