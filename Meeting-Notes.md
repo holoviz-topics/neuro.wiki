@@ -1,32 +1,50 @@
 ## 230816 HB4N CZI dev sync
-Attendees: Jim, Philipp, Ian, Simon, Demetris
+Attendees: Jim, Philipp, Ian, Simon, Demetris, Mateusz
 
 ### TODOs:
-
+- [ ] (Mateusz) - Allow the Bokeh zoom tool to scale an earlier/intermediate range on a plot that contains subcoordinates/subplots  instead of the final range. [FR filed](https://github.com/bokeh/bokeh/issues/13339).
+- [ ] (Philipp) - Fix issue in [PR](https://github.com/holoviz/holoviews/pull/5840#issuecomment-1681951681) causing y-tick to depart from data trace when subcoordinates_y ranges overlap.
+- [ ] (Demetris) - Update the ephys workflow to work with LFP data
 
 ### Minutes:
 - [Stacked traces](https://github.com/holoviz-topics/neuro/issues/33) status, review requirements
-  - Goal is full delivery (Bokeh + HoloViews) by mid Sept. (on track? - maybe)
-  - Rescale traces depending on zoom level (without increasing the spacing between the traces)
-    - We don't necessarily need another Bokeh tool, but we need to be able to configure the existing zoom tools
-    - Mateusz: I think this is already possible, just need to experiment and see if you can configure them with renderers and assuming that it will use the right kind of range artists configure with those subcoordinates (which, we are unsure about), then it will just zoom in on those subcoordinates
-    - unclear if the zoom tools take the renderers or they just take the plots and then zoom on the default range. unclear how they interact with subcoordinates right now.
-    - TODO: Mateusz will try after meeting
-  - Aligning the trace with the ytick
+  - Goal is full delivery (Bokeh + HoloViews) by mid Sept. (on track? - Maybe, but tight)
+  - Rescaling traces = zooming into individual traces without increasing the spacing between the different traces
+    - We don't necessarily need another Bokeh tool, but we need to be able to configure the existing zoom tools and have them work with subcoordinates
+    - Mateusz: I think this is already possible, just need to experiment and see if you can configure them with renderers and assuming that it will use the right kind of range artists configured with those subcoordinates (which, we are unsure about), then it will just zoom in on those subcoordinates. It's unclear if the zoom tools take the renderers or they just take the plots and then zoom on the default range. Unclear how they interact with subcoordinates right now.
+    - TODO: Mateusz will try to see what happens if you basically attach renderers to zoom tools. He will work on this next if it doesn't currently work.
+      - UPDATE: Mateusz tried this and it doesn't work as expected because it doesn't know about subcoordinates. So this is a missing feature.
+      - TODO: Have the zoom tool scale an earlier/intermediate/subcoordinate/subplot range instead of the final range.
+    - Custom tools from Bokeh would need to control a new scale factor in HoloViews... something like a `subcoordinate_scale` parameter.
+  - Offsetting the traces (and aligning with the ytick)
     - With the current subcoordinates_y PR, the yticks don't travel at all when panning (when yranges are set to overlap)
     - Mateusz: this is probably an issue with the PR because this works as expected with his Bokeh version.
-    -  
-- [Scale bar](https://github.com/holoviz-topics/neuro/issues/34) status, review requirements
-  - Goal is full delivery by mid Sept. (on track?)
+    - Philipp: we could scale the offset of the target space so that the starting sample is centered. That is a computation that HoloViews/Panel could automatically handle. We could manually compute the y_ranges and then upstream it into HoloViz.
+    - UPDATE: Demetris decided to drop the alignment of the left-most data point for now, as LFP and EEG data generally should have slow drift removed prior to plotting, so the y-tick should just be positioned close to (median?) the trace in order to be useful. However, there is still an issue with the [subcoordinates_y PR ](https://github.com/holoviz/holoviews/pull/5840) preventing reasonable alignment of the ytick when panning with overlapping ranges. TODO for Philipp.
 - [Annotation](https://github.com/holoviz-topics/neuro/issues/35) status, review requirements
-  - Goal is full delivery by mid Sept. (on track?)
+  - Goal is full delivery by mid Sept. (on track? - Maybe)
+  - Simon did a quick walkthrough of a notebook that uses holonote on the EEG viewer workflow. Still plenty of work to do.
+    - right now, need to define an empty holoviews element to start building the annotator instance.
+    - category/description colors don't work yet
+    - there's an open vectorized spans PR
+  - Simon will recreate MNE annotator functionality with holonote and see what gaps there are to start addressing them
 - [Large data handling](https://github.com/holoviz-topics/neuro/issues/32)
-  - Goal is MVP with ephys data by mid Sept. (on track?)
+  - Goal is MVP with ephys data by mid Sept. (on track? - Maybe)
+  - DR prepared list of things for Ian to work through and become familiarized with
+  - Ian is now getting familiarized with NWB ephys format and daskify the visualization and handling of it.
+  - Also looking at use of zarr files for either local or remote access in a sensibly chunked way. We'll create some examples and then plug into real workflows.
+  - The NWB file (~3GB) that Ian is working with doesn't contain the full band raw data, but it contains the spikes, and it contains references to remote LFP (low-frequency, continuous) data (which can get downloaded and stored externally as needed - about 12 GB). This is a good use case for us because we could use local or remote zarr to pull down the bits we want.
+  - TODO: DR will update the ephys viewer workflow to explicitly display LFP (rather than full band data).
 - [Benchmarking](https://github.com/holoviz-topics/neuro/issues/66) status
   - Ready to merge the PRs?
   - What will be utilized for the 1-year report? - A large multi-timeseries display time/interaction improvement
+  - Sidelined for now.. will revisit as we make progress with Large data handling
 - Multiple [Minimaps](https://github.com/holoviz-topics/neuro/issues/36)?
+  - Philipp: I see no particular reason why we shouldn't do the same as MNE and try for a single minimap that controls multiple data-types in the same target plot.
+  - Mateusz: also note that before canvas layouts are done, you can't share annotations between different plots (argument against having multiple plots/minimaps).
 - Imaging - DR is in the process of setting up a meeting with the original Minian developer
+- [Scale bar](https://github.com/holoviz-topics/neuro/issues/34) status, review requirements
+  - Goal is full delivery by mid Sept. (on track?). Ran out of time. Will get a status update offline.
 
 
 ## 230802 HB4N CZI dev sync
