@@ -1,3 +1,25 @@
+## 230818 HB4N CZI Large-data-handling sync update from Ian
+Attendees: Ian, Demetris
+- Finished most of Phase 1 (ephys ecosystem review) from [large-data-handling GOAL issue](https://github.com/holoviz-topics/neuro/issues/32) 
+  - Hasn't looked back at the Pangeo stuff, but Ian is already familiar with that stuff.
+- He has got the Allen SDK installed and playing with it a bit
+  - It doesn't really work for him because the download is too slow and many assumptions therefor break (timeouts on downloads, etc). However, before download timeout, it shows you the URI that it's downloading from, so we can use that to get the file and rename it appropriately.
+  - It probably wouldn't be that hard to remove the lines in the allen SDK that includes time limits, but whatever.
+  - By default, they are getting data via HTTP so unsure where that's coming from. They also have files servable from S3, but users have to pay for that. The S3 access approach is something we'll want to do later because the Zarr stuff will work better with S3 likely, but it will just be user-pays.
+- The Allen SDK download code contains lots of the manipulation of file names and identification of data, followed by the actual downloading of the data.
+  - Ian had to understand the relationship of their data without downloading it, so he had to do some work commenting out some  of their code to better understand the relationship between their different data structures and file names.
+- So he can follow their tutorial workflows and then when things time out, get the files himself and rename them correctly and carry on with the workflow using local data.. which is an improvement because otherwise their tutorial steps are very slow. They are doing lots of identification and masking of data that's invalid in some way
+
+
+- single session NWB file (2.7 GB), contains spikes data
+  - 12 GB LFP data is dynamically downloaded as needed 
+  - can access data with allen SDK
+  - reading in all probe data with hdf5 from two probes rechunking into local zarr format. 3D array (about 2 million time samples, 90 channels).
+  - There are different time lengths and different channel numbers across the probes
+  - unclear whether they have one time
+- Has started kerchunking the LFP data. Allen's chunking 
+- Matteusz frustrated 
+
 ## 230816 HB4N CZI dev sync
 Attendees: Jim, Philipp, Ian, Simon, Demetris, Mateusz
 
