@@ -5,6 +5,7 @@
   - Visual coding - neuropixels: Ephys experiment where animals were passively watching. [summary and tutorial links](https://allensdk.readthedocs.io/en/latest/visual_coding_neuropixels.html)
   - Visual behavior - neuropixels: Ephys experiment where animals were performing a task. [summary and tutorial links](https://allensdk.readthedocs.io/en/latest/visual_behavior_neuropixels.html)
 - [legacy example nbs](https://allensdk.readthedocs.io/en/latest/examples.html)
+- [data access tutorial](https://allensdk.readthedocs.io/en/latest/_static/examples/nb/ecephys_data_access.html)
 
 ## Resources
 - [Blog post about Allen data and use of Xarray](https://xarray.dev/blog/xarray-for-neurophysiology)
