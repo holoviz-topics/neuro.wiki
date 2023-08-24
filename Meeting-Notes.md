@@ -15,6 +15,7 @@ Attendees: Ian, Demetris
 - Once we have a demo of accessing and plotting the data from zarr (ideally kerchunk-referenced to NWB, otherwise a local copy), then we should run a simple timing comparison of time-to-plot comparison with allen SDK.
   - accessing from zarr will be working in parallel with dask and hopefully the defaults will already be better than what allen SDK can do.
 - UPDATE: Ian has now sent DR some draft scripts to start playing with.
+- Next meeting: show Ian this [blog post](https://xarray.dev/blog/xarray-for-neurophysiology). We should benchmark these visualizations with out data access/viz approach.
 
 
 ## 230816 HB4N CZI dev sync
