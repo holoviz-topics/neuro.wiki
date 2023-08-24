@@ -12,6 +12,8 @@ Attendees: Ian, Demetris
     - That's annoying that they have different time lengths.. Ian hasn't yet checked whether they are on the same clock and some start or end at a different point (best case scenario) or if they have actually different timestamps (bad).
     - If we concat the probes into a 3D array then we might have a 2D array for time coords where each probe series has a different time coord. but hopefully not.
 - Has started kerchunking the LFP data but hasn't yet figured out how to actually access the data that is nested within the hdf5 file.
+- Once we have a demo of accessing and plotting the data from zarr (ideally kerchunk-referenced to NWB, otherwise a local copy), then we should run a simple timing comparison of time-to-plot comparison with allen SDK.
+  - accessing from zarr will be working in parallel with dask and hopefully the defaults will already be better than what allen SDK can do.
 - UPDATE: Ian has now sent DR some draft scripts to start playing with.
 
 
