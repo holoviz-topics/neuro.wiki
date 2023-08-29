@@ -1,3 +1,13 @@
+## 230829 HB4N CZI dev sync
+Attendees:
+- When is Bokeh 3.3 release date? within September hopefully?
+- Are scale bars ready for Simon to implement in HoloViews?
+- TODO's related to stacked traces and [Philipp's PR](https://github.com/holoviz/holoviews/pull/5840#issuecomment-1696976892)
+- Annotations
+- First year report
+- large data handling
+
+
 ## 230818 HB4N CZI Large-data-handling sync update from Ian
 Attendees: Ian, Demetris
 - Finished most of Phase 1 (ephys ecosystem review) from [large-data-handling GOAL issue](https://github.com/holoviz-topics/neuro/issues/32) 
