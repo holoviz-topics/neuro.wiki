@@ -13,9 +13,8 @@ Mateusz working on:
   - [PR](https://github.com/bokeh/bokeh/pull/13332) for mask_data() to only include data visible in the current viewport, aligning with a related Holoviews issue.
     - Useful to have, but pointless from CZI perspective right now, so not as important as scale bar and zoom fixes. Probably remove the CZI tag on this. done.
   - Subcoordinates/subplots in Bokeh. Stabilize the API and create documentation
-Stacked traces
+Stacked traces. TODOs posted on the [PR](https://github.com/holoviz/holoviews/pull/5840#issuecomment-1696976892)
   - TODO: Maxime will take over Philipp's PR
-  - TODO's are posted on the [PR](https://github.com/holoviz/holoviews/pull/5840#issuecomment-1696976892)
   - TODO: Mateusz/Maxime check whether the ytick misalignment for stacked traces persists in Bokeh without Categorical axis
   - TODO: Philipp check if using Categorical axis in HoloViews resolves the ytick alignment.
   - TODO: Philipp will pull out fix for link on overlay element into another PR and hand that off to Maxime.
