@@ -1,10 +1,33 @@
 ## 230829 HB4N CZI dev sync
-Attendees:
-- When is Bokeh 3.3 release date? within September hopefully?
-- Are scale bars ready for Simon to implement in HoloViews?
-- TODO's related to stacked traces and [Philipp's PR](https://github.com/holoviz/holoviews/pull/5840#issuecomment-1696976892)
+Attendees: Mateusz, Jim, Demetris, Philipp, Simon, Maxime
+- Bokeh 3.3 will be released when this round of CZI tasks are complete
+Mateusz working on:
+  - [Scale bar PR](https://github.com/bokeh/bokeh/pull/13319) will be ready for review by Philipp tomorrow
+    - There is also a PR for axes improvements for scale indicator... but this is probably now superseded by newer scale bar PR.
+  - [Range tool respecting bounds PR](https://github.com/bokeh/bokeh/pull/13322). This works, just requires tests.
+    - There is also work (no PR yet) for RangTool UI - the rangeTool can disappear off the frame and there's no way to retrieve it. This is a regression from having made it an editable box annotation type that doesn't have limits bounds handling. This should also be available this week.
+  - [Support for zoom on subplots PR](https://github.com/bokeh/bokeh/pull/13345). 
+    - zoom in/out tools work.  working on wheel zoom right now.
+    - Needs some general API for making this configurable because right now if you have subcoordinates then it always uses the subcoordinates and can't be configured to zoom on the top level range coordinate system.
+    - Potentially ready later week. 
+  - [PR](https://github.com/bokeh/bokeh/pull/13332) for mask_data() to only include data visible in the current viewport, aligning with a related Holoviews issue.
+    - Useful to have, but pointless from CZI perspective right now, so not as important as scale bar and zoom fixes. Probably remove the CZI tag on this. done.
+  - Subcoordinates/subplots in Bokeh. Stabilize the API and create documentation
+Stacked traces
+  - TODO: Maxime will take over Philipp's PR
+  - TODO's are posted on the [PR](https://github.com/holoviz/holoviews/pull/5840#issuecomment-1696976892)
+  - TODO: Mateusz/Maxime check whether the ytick misalignment for stacked traces persists in Bokeh without Categorical axis
+  - TODO: Philipp check if using Categorical axis in HoloViews resolves the ytick alignment.
+  - TODO: Philipp will pull out fix for link on overlay element into another PR and hand that off to Maxime.
+  - Mateusz: switching to categorical axis will allow for filtering the display of subcoordinate subplots
+  - API for subcoordinate_y in HoloViews. Should it be on the individual element or container level?
+    - Jim and Demetris leaning towards the container level, as this is a sort of new container type. Philipp leaning towards the individual element level, but maybe we can/should implement at both levels?
+    - For CZI purposes, as long as the spacing can be automated, I (Demetris) don't care that much what level it's at, as long as it's doable.
+    - TODO: Philipp will do a first pass implementation of boolean/automated `subcoordinate_y` and then hand it off to Maxime.
+
+Next meeting:
 - Annotations
-- First year report
+- First-year report
 - large data handling
 
 
