@@ -1,3 +1,22 @@
+## 230905 HB4N CZI dev sync WIP.. DR will clean up notes soon
+Attendees: Mateusz, Jim, Demetris, Simon, Maxime, Ian 
+- Scale bar is very close being finished 
+- range tool implementing movement limits (ready for review?) 
+  - Figured out.. just need to figure out the implementation 
+- Zoom is WIP (wheel zoom tool), other problem is the configuration 
+- Holonote ... big rewrite last week. 
+  - Linked annotations for elements that don't share 
+- Next: testing, style annotations, mock-up UI 
+  - idea: inline toolbar.. select 
+  - need to support 
+  - context menus 
+- Maxime -- pulling out Philipp's PR. The include 
+- Large data handling - NWB 
+  - upcoming: trying to use zarr to repackage or link to original datasets.. to use dask 
+  - visualize the large data, Zarr kerchunk system working, taking 
+  - Incorporate
+
+
 ## 230829 HB4N CZI dev sync
 Attendees: Mateusz, Jim, Demetris, Philipp, Simon, Maxime
 - Bokeh 3.3 will be released when this round of CZI tasks are complete
