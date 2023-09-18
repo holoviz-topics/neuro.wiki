@@ -17,6 +17,9 @@ Simon:
 - Annotating multiple plots that share a kdim
 
 
+## 230918 1:1 with Ian and Demetris re: Large Data Handling
+- 
+
 
 ## 230905 HB4N CZI dev sync WIP.. DR will clean up notes soon
 Attendees: Mateusz, Jim, Demetris, Simon, Maxime, Ian 
@@ -26,15 +29,21 @@ Attendees: Mateusz, Jim, Demetris, Simon, Maxime, Ian
   - Global zooming is still a valid thing to have, but somewhat overlaps in functionality if using a minimap. Ideally the zoom in the Y axis would snap to channels instead of showing half traces.. probably requires categorical axes.
 - Holonote ... big rewrite last week. Changing how the annotations work internally and this week starting to work on the features.
   - Showed demo of creating linked annotations for elements that don't share a key dimension 
-- Next: testing, style annotations, mock-up UI 
-  - idea: inline toolbar.. select 
-  - need to support 
-  - context menus 
-- Maxime -- pulling out Philipp's PR. The include 
-- Large data handling - NWB 
-  - upcoming: trying to use zarr to repackage or link to original datasets.. to use dask 
-  - visualize the large data, Zarr kerchunk system working, taking 
-  - Incorporate
+  - Next: testing, style annotations, mock-up UI 
+    - MP: zero tap latency is coming Bokeh so the distinction between single and double tap will not be useful anymore (as is currently used in holonote).. so we need to find another UI
+      - idea: inline toolbar.. another set of tools appears that is only relevant to the current selection
+      - idea: long press brings up a menu? 
+    - context menus 
+  - we need support for 3 types of deletion: delete single annotation, delete multiple selected annotations that may cross categories, and delete all annotations of a given category.
+  - right now we have selection tools for data sources but probably what we want is some kind of object selection that allows you to perform some action on them. Then another one like right click on the particular annotation and tell it to select all of this kind or something
+- Maxime - upcoming work will be to pull out Philipp's work on using rangelinktool with an overlay and then clean up the subcoordinates PR.
+- Ian - Large data handling - NWB. coming back from 2 weeks PTO. Demetris has continued work.
+  - Trying to use Zarr and Kerchunk to access original datasets and plot LFP data from NWB file. The kerchunk aspect not quite working yet.
+  - upcoming tasks:
+    - Take Demetris' example of plotting a chunk of this zarr data and scale that to plot all of the data
+    - Look at some ideas about minimaps that we have in our original workflow examples to get that integrated with the dask, xarray, zarr, kerchunk approach.
+    - Get example of working with spike data
+- Demetris took probe data from NWB file and plotted a representation of the probe alongside the timeseries data.. no linking yet.
 
 
 ## 230829 HB4N CZI dev sync
