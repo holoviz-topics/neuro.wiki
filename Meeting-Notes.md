@@ -18,7 +18,15 @@ Simon:
 
 
 ## 230918 1:1 with Ian and Demetris re: Large Data Handling
-- 
+- no copy json zarr file of references single probe now works.
+  - There had been two issues, first was misnaming of fields that Demetris had identified.
+  - Second issue was about compression. To uncompress gzip apparently you need to specify zlib with numcodecs.
+- So now the zarr json ref file could be local and we could pull from the probe file on S3.
+- Ideally, we would go on to do a two probe zarr json ref file, essentially organizing the multiple nwb files into a single ref file, essentially stacking into a reference array and adding a new dim of 'probe' to the 'time' and 'channel' array dims.
+  - However, the original NWB LFP files are using different chunking from one probe file to the other (for reasons...?) and so these cannot be combined into a single virtual array in the zarr json ref file. You cannot create a chunked dask array where the chunks vary in a dimension other than their own.
+  - So either we go back to creating a full zarr copy of the data, or we live with one zarr json ref file per nwb probe file. Probably the latter, but we'd need to effectively iterate over that in our own code.. but maybe it's not so bad since a single session isn't going to have that many neuropixel probes (our test dataset has 6 probes).
+  - ** But this would be a point of valuable feedback for the allen institute when we establish communication.. they should align chunks
+
 
 
 ## 230905 HB4N CZI dev sync WIP.. DR will clean up notes soon
