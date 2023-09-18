@@ -1,11 +1,31 @@
+## 230919 HB4N CZI dev sync
+Mateusz
+- scale bar PR needs to be merged this week https://github.com/bokeh/bokeh/pull/13319
+  - could we break out the geographic projections aspect?
+
+- Who can review?
+  - box limits PR https://github.com/bokeh/bokeh/pull/13365\
+  - subcoord zoom PR https://github.com/bokeh/bokeh/pull/13345
+
+
+Maxime
+- subcoords PR needs to be merged this week https://github.com/holoviz/holoviews/pull/5840
+
+Simon: 
+- Plan for annotation UI elements
+- Styling the annotations
+- Annotating multiple plots that share a kdim
+
+
+
 ## 230905 HB4N CZI dev sync WIP.. DR will clean up notes soon
 Attendees: Mateusz, Jim, Demetris, Simon, Maxime, Ian 
-- Scale bar is very close being finished 
-- range tool implementing movement limits (ready for review?) 
-  - Figured out.. just need to figure out the implementation 
-- Zoom is WIP (wheel zoom tool), other problem is the configuration 
-- Holonote ... big rewrite last week. 
-  - Linked annotations for elements that don't share 
+- Scale bar is very close being finished, the main thing left is geographic projections
+- range tool implementing movement limits PR WIP
+- subplot zoom is WIP, still working on wheel zoom tool, other problem is the configuration/api for having a user specify which layer/tier the tool should be applied to. Thinking about having an arg to specify integer which would map to a tier of subplot nesting that this tool would apply to.
+  - Global zooming is still a valid thing to have, but somewhat overlaps in functionality if using a minimap. Ideally the zoom in the Y axis would snap to channels instead of showing half traces.. probably requires categorical axes.
+- Holonote ... big rewrite last week. Changing how the annotations work internally and this week starting to work on the features.
+  - Showed demo of creating linked annotations for elements that don't share a key dimension 
 - Next: testing, style annotations, mock-up UI 
   - idea: inline toolbar.. select 
   - need to support 
