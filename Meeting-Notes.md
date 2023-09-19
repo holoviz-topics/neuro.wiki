@@ -16,6 +16,9 @@ Simon:
 - Styling the annotations
 - Annotating multiple plots that share a kdim
 
+Ian:
+- 
+
 
 ## 230918 1:1 with Ian and Demetris re: Large Data Handling
 - no copy json zarr file of references single probe now works.
