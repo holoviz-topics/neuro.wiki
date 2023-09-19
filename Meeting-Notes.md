@@ -1,12 +1,14 @@
 ## 230919 HB4N CZI dev sync
 Mateusz
 - scale bar PR needs to be merged this week https://github.com/bokeh/bokeh/pull/13319
-  - could we break out the geographic projections aspect?
-
-- Who can review?
-  - box limits PR https://github.com/bokeh/bokeh/pull/13365\
-  - subcoord zoom PR https://github.com/bokeh/bokeh/pull/13345
-
+  - geographic projections and 2D will be in a future PR
+  - should be ready tomorrow for review
+- box limits PR https://github.com/bokeh/bokeh/pull/13365
+    - Ian did a quick review. 
+    - Just needs tests then should be done
+- subcoord zoom PR https://github.com/bokeh/bokeh/pull/13345
+    - Ian and Demetris have now reviewed. should be merged soon
+- Additional PR for minor rangetool issues is low priority for now and not very relevant to CZI because it's mostly for when bounds are not set
 
 Maxime
 - subcoords PR needs to be merged this week https://github.com/holoviz/holoviews/pull/5840
