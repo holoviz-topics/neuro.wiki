@@ -1,17 +1,28 @@
 ## 230919 HB4N CZI dev sync
+Maxime
+- separated the link to overlay into [new PR](https://github.com/holoviz/holoviews/pull/5881) and it has been merged
+- working on finishing the [subcoord PR](https://github.com/holoviz/holoviews/pull/5840)
+  - fixed being able to display a single element that had subcoord_y set
+  - When using the boolean with subcoordinate_y=True, the axes that are created are linear and centered on incrementing integers, e.g. the first subplot coord is centered on 0 and the next is centered on 1. So when you create the minimap, it has to match this axis, e.g. if you have 9 channels, the y axes will go from 0-8 (I think). 
+  - The other mode is to provide a range that has to be between 0 and 1. The axis you get from this is not the same as when using the boolean approach, but this should be fine for now.
+  - The auto labeling wasn't really working. After a discussion with Demetris, we decided to require a label for now. 
+  - At a later stage we will also address the `group` of the subplots.. which should allow for interactive scaling per group. (DR added [FR](https://github.com/holoviz/holoviews/issues/5901))
+  - Enabling subcoordinate_y should probably automatically add subplot-configured zoom tools (DR added [FR](https://github.com/holoviz/holoviews/issues/5902))
+  - TODO: merge PR and then follow up with another that adds the subcoordinate zooming work that mateusz is working on.
+
+
 Mateusz
+- subcoord zoom PR https://github.com/bokeh/bokeh/pull/13345
+  - Recommend setting the `renderers` explicitly because you have full control. When using auto renderers you have a mix of frame ranges and renderers and it gets complex in its behavior. 
+  - Ian and Demetris have now reviewed. should be merged soon
 - scale bar PR needs to be merged this week https://github.com/bokeh/bokeh/pull/13319
   - geographic projections and 2D will be in a future PR
   - should be ready tomorrow for review
 - box limits PR https://github.com/bokeh/bokeh/pull/13365
     - Ian did a quick review. 
     - Just needs tests then should be done
-- subcoord zoom PR https://github.com/bokeh/bokeh/pull/13345
-    - Ian and Demetris have now reviewed. should be merged soon
-- Additional PR for minor rangetool issues is low priority for now and not very relevant to CZI because it's mostly for when bounds are not set
 
-Maxime
-- subcoords PR needs to be merged this week https://github.com/holoviz/holoviews/pull/5840
+- Additional PR for minor rangetool issues is low priority for now and not very relevant to CZI because it's mostly for when bounds are not set
 
 Simon: 
 - Plan for annotation UI elements
@@ -20,6 +31,7 @@ Simon:
 
 Ian:
 - 
+
 
 
 ## 230918 1:1 with Ian and Demetris re: Large Data Handling
