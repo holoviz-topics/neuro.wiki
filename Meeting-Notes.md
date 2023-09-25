@@ -8,29 +8,49 @@ Maxime
   - The auto labeling wasn't really working. After a discussion with Demetris, we decided to require a label for now. 
   - At a later stage we will also address the `group` of the subplots.. which should allow for interactive scaling per group. (DR added [FR](https://github.com/holoviz/holoviews/issues/5901))
   - Enabling subcoordinate_y should probably automatically add subplot-configured zoom tools (DR added [FR](https://github.com/holoviz/holoviews/issues/5902))
+  - DR reviewed docs
+  - Simon will code review
   - TODO: merge PR and then follow up with another that adds the subcoordinate zooming work that mateusz is working on.
-
+- Demetris will provide Maxime for a couple sentences for a blogpost about CZI work.
 
 Mateusz
 - subcoord zoom PR https://github.com/bokeh/bokeh/pull/13345
   - Recommend setting the `renderers` explicitly because you have full control. When using auto renderers you have a mix of frame ranges and renderers and it gets complex in its behavior. 
   - Ian and Demetris have now reviewed. should be merged soon
-- scale bar PR needs to be merged this week https://github.com/bokeh/bokeh/pull/13319
-  - geographic projections and 2D will be in a future PR
-  - should be ready tomorrow for review
+  - Mateusz doesn't really like the current `level` integer API. He think it might be done better with a list of ranges. Might still try to do this as a fully explicit mode which avoids all the complexity currently involved in determining what should be zoomed. To be done in the future.
 - box limits PR https://github.com/bokeh/bokeh/pull/13365
-    - Ian did a quick review. 
-    - Just needs tests then should be done
-
+  - box annotation used as the overlay for the rangetool
+  - "Just needs tests then should be done"
+  - Ian did a quick review. Now merged
+- scale bar PR needs to be merged asap https://github.com/bokeh/bokeh/pull/13319
+  - geographic projections and 2D will be in a future PR
+  - "should be ready tomorrow for review". As of 230922, it is not ready for review. "There are some layout glitches and alignment issues I'm working on and I need to finish writing docstrings and add some more tests". The new target is Monday 25th.
 - Additional PR for minor rangetool issues is low priority for now and not very relevant to CZI because it's mostly for when bounds are not set
 
 Simon: 
-- Plan for annotation UI elements
-- Styling the annotations
-- Annotating multiple plots that share a kdim
+- The big new API PR has been merged. This particular PR should not be included in the interim report to CZI since more of the time spent on it was billed elsewhere. So DR will just mention the parts related to CZI work in the report. 
+- Working on a dashboard app for annotating
+- Next
+  - will work on incorporating vspans and hspans into annotator
+    - Mateusz said that hit testing is broken for strips
+  - Plan for annotation UI elements
+  - Styling the annotations
+- Next time ask about: Annotating multiple plots that share a kdim
 
-Ian:
-- 
+Ian: large data handling
+- single session, one main nwb file with spikes and metadata
+- multiple probes, each with their own LFP data file
+- We now have a way with kerchunk to access the lfp files without copying it all to zarr
+  - he was trying to do that so we could do multiple probes in a single reference file system
+    - we can't do that right now because the original nwb lfp probe files each have difference chunk sizes
+    - so we'll just have one reference set per probe and manage that internally.. which is fine because there are currently small numbers of probes for the Allen datasets (and each probe has a massive number of channels). But aligning the chunking strategy is a point of feedback that we could give to the Allen folks. 
+- one of the forms of data in the files is spike waveform data. Ian made a couple examples of plotting the waveforms using either the allensdk or just using h5py. Have now handed this over to Demetris. Unclear how the waveforms are being identified.. there's some integer mapping. Demetris will try to figure this out.
+- Plotting LFP data. how do we go from visualizing a small number of timeseries at once, to plotting a lot of curves. We didn't have support in datashader for xarray 2D array data, so he's working on that now. It doesn't use any of the approach for Bokeh subplots or HoloViews subcoordinate_y.. it's just mapping the rows of a 2D xarray to a normalized stacked view of timeseries.. So it's very divergent from all the other work and is just a experiment in using datashader before we start converting the different approaches. 
+
+
+
+
+
 
 
 
