@@ -1,3 +1,31 @@
+## 230926 HB4N CZI dev sync
+Attendees: Jim, Demetris, Ian, Simon, Mateusz, Maxime
+
+DR: TODO - figure out when we can start billing for the second CZI year. Check with numfocus if we can bill in the interim.
+
+Ian:
+- Extending datashader functionality to take in 2D xarray with a shared dimension and using bokeh to plot stacked timeseries 
+- Ian to open a WIP PR that DR can cite in the report.
+
+Simon:
+- Vectorized annotations in holonote. The particular work inside holonote will be billed to CZI and he has a PR. DR link to it in the report. - The vectorized annotations work in HoloViews is not to be billed to CZI.
+- reviewed Maxime's PR on subcoordinate_y
+Next up:
+- styling
+- UI elements (for eeg viewer). Very likely won't have time for it this week.
+- annotating for shared kdim is later, but on the roadmap.
+
+Mateusz:
+- Scale bar PR is finished. Ian reviewed. Mateusz needs to address the review.. mostly improving docstrings. WILL BE MERGED THIS WEEK 👍 
+- Subplot zoom.. still working on testing.. but should be fine to be merged this week.
+- box limits PR has been merged
+
+Maxime:
+- merged PR about Rangelinking to an overlay.
+- finished initial PR. DR just found two bugs.. one which Maxime has already fixed about being about to use annotations on the subplot overlay.
+- The other is more complex and impact being able to use `rasterize` on the minimap. It currently breaks. This touches DynamicMaps and is not easy to debug. 
+- DR will file issue on this rasterize issue so we can go ahead and merge the subcoordinate_y.
+
 ## 230919 HB4N CZI dev sync
 Maxime
 - separated the link to overlay into [new PR](https://github.com/holoviz/holoviews/pull/5881) and it has been merged
@@ -26,13 +54,15 @@ Mateusz
   - geographic projections and 2D will be in a future PR
   - "should be ready tomorrow for review". As of 230922, it is not ready for review. "There are some layout glitches and alignment issues I'm working on and I need to finish writing docstrings and add some more tests". The new target is Monday 25th.
 - Additional PR for minor rangetool issues is low priority for now and not very relevant to CZI because it's mostly for when bounds are not set
+- 
 
 Simon: 
 - The big new API PR has been merged. This particular PR should not be included in the interim report to CZI since more of the time spent on it was billed elsewhere. So DR will just mention the parts related to CZI work in the report. 
 - Working on a dashboard app for annotating
-- Next
-  - will work on incorporating vspans and hspans into annotator
+- Next:
+  - will work on incorporating vspans and hspans into annotator (CZI billing inside holonote). 
     - Mateusz said that hit testing is broken for strips
+  - DR will check on billing gap to CZI
   - Plan for annotation UI elements
   - Styling the annotations
 - Next time ask about: Annotating multiple plots that share a kdim
