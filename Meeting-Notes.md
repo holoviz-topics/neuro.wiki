@@ -24,7 +24,7 @@ Maxime:
 - merged PR about Rangelinking to an overlay.
 - finished initial PR. DR just found two bugs.. one which Maxime has already fixed about being about to use annotations on the subplot overlay.
 - The other is more complex and impact being able to use `rasterize` on the minimap. It currently breaks. This touches DynamicMaps and is not easy to debug. 
-- DR will file issue on this rasterize issue so we can go ahead and merge the subcoordinate_y.
+- DR will file issue on this rasterize issue so we can go ahead and merge the subcoordinate_y. (Update: [issue created](https://github.com/holoviz/holoviews/issues/5908))
 
 ## 230919 HB4N CZI dev sync
 Maxime
