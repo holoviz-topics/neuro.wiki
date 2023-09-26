@@ -8,7 +8,7 @@ Ian:
 - Ian to open a WIP PR that DR can cite in the report.
 
 Simon:
-- Vectorized annotations in holonote. The particular work inside holonote will be billed to CZI and he has a PR. DR link to it in the report. - The vectorized annotations work in HoloViews is not to be billed to CZI.
+- [Vectorized annotations](https://github.com/holoviz/holonote/pull/32) in holonote. The particular work inside holonote will be billed to CZI and he has a PR. DR link to it in the report. - The vectorized annotations work in HoloViews is not to be billed to CZI.
 - reviewed Maxime's PR on subcoordinate_y
 Next up:
 - styling
@@ -16,15 +16,15 @@ Next up:
 - annotating for shared kdim is later, but on the roadmap.
 
 Mateusz:
-- Scale bar PR is finished. Ian reviewed. Mateusz needs to address the review.. mostly improving docstrings. WILL BE MERGED THIS WEEK 👍 
-- Subplot zoom.. still working on testing.. but should be fine to be merged this week.
+- [Scale bar PR](https://github.com/bokeh/bokeh/pull/13319) is finished. Ian reviewed. Mateusz needs to address the review.. mostly improving docstrings. WILL BE MERGED THIS WEEK 👍 
+- [Subplot zoom](https://github.com/bokeh/bokeh/pull/13345).. still working on testing.. but should be fine to be merged this week.
 - box limits PR has been merged
 
 Maxime:
-- merged PR about Rangelinking to an overlay.
-- finished initial PR. DR just found two bugs.. one which Maxime has already fixed about being about to use annotations on the subplot overlay.
+- merged PR about [Rangelinking to an overlay](https://github.com/holoviz/holoviews/pull/5881).
+- finished initial [subcoordinate_y](https://github.com/holoviz/holoviews/pull/5840#issuecomment-1735606518) PR. DR just found two bugs.. one which Maxime has already fixed about being about to use annotations on the subplot overlay.
 - The other is more complex and impact being able to use `rasterize` on the minimap. It currently breaks. This touches DynamicMaps and is not easy to debug. 
-- DR will file issue on this rasterize issue so we can go ahead and merge the subcoordinate_y. (Update: [issue created](https://github.com/holoviz/holoviews/issues/5908))
+  - DR will file issue on this rasterize issue so we can go ahead and merge the subcoordinate_y. (Update: [issue created](https://github.com/holoviz/holoviews/issues/5908))
 
 ## 230919 HB4N CZI dev sync
 Maxime
