@@ -1,3 +1,36 @@
+## 231031 HB4N CZI R5 dev sync
+Attendees: Philipp, Demetris, Maxime, Ian, Simon
+
+Ian (departing):
+- [2D xarray stacked lines](https://github.com/holoviz/datashader/pull/1282)
+- large data handling example
+  - [notebook workflow](https://github.com/holoviz-topics/neuro/pull/81)
+- benchmarking
+  - [initial infra #62](https://github.com/holoviz-topics/neuro/pull/62)
+  - [zoom benchmark #73](https://github.com/holoviz-topics/neuro/pull/73)
+  - [HoloViz benchmark #74](https://github.com/holoviz-topics/neuro/pull/74)
+  - Bokeh messaging is still on [ianthomas23/log_render_count branch](https://github.com/bokeh/bokeh/tree/ianthomas23/log_render_count). We should try to get it merged into main to avoid future issues and having to rebase.
+  - Philipp will chat with Bryan about this
+
+Simon: Est Hours - Tasks for this Quarter:
+- 16 - Add batch selection by description [HoloNote #45](https://github.com/holoviz/holonote/issues/45)
+- 4 - Plot synchronized annotations across a HoloViews container [HoloNote #14](https://github.com/holoviz/holonote/issues/14)
+- 4 - Fix invert axis for image stack viewer bottom view [HoloViews #5801](https://github.com/holoviz/holoviews/issues/5801)
+- 8 - Add Bokeh ScaleBar support in [HoloViews #5948](https://github.com/holoviz/holoviews/issues/5948)
+- 24 (16 this quarter, 8 next quarter) - Chunk-aware minimap [HoloViews #5953](https://github.com/holoviz/holoviews/issues/5953)
+
+Maxime: Est Hours - Tasks for this Quarter:
+- 16 - Apply subcoordinate zoom by group: [HoloViews #5901](https://github.com/holoviz/holoviews/issues/5901)
+- 8 - Automatically add subplot-configured zoom tools when using subcoordinate_y: [HoloViews #5902]-(https://github.com/holoviz/holoviews/issues/5902)
+- 4 - Using rasterize on the source plot breaks the RangeToolLink: [HoloViews #5908](https://github.com/holoviz/holoviews/issues/5908)
+- 24 - Benchmark (and profile) HoloViz workflows (12 this quarter, 12 next)
+
+Demetris
+- Project planning for year 2
+- CZI R6 drafting and collaborators
+- cleaning up multitimeseries and imagestack workflows for maxime
+
+
 ## 230926 HB4N CZI dev sync
 Attendees: Jim, Demetris, Ian, Simon, Mateusz, Maxime
 
