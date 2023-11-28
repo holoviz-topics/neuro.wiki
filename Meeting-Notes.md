@@ -1,3 +1,30 @@
+## 231128 HB4N CZI R5 dev sync
+Attendees: Mateusz, Simon, Maxime, Demetris, Philipp
+
+Simon:
+- 4 - Plot synchronized annotations across a HoloViews container [HoloNote #14](https://github.com/holoviz/holonote/issues/14)
+ - merged
+- 4 - Fix invert axis for image stack viewer bottom view [HoloViews #5801](https://github.com/holoviz/holoviews/issues/5801)
+ - work in progress
+- 8 - Add Bokeh ScaleBar support in [HoloViews #5948](https://github.com/holoviz/holoviews/issues/5948)
+ - Simon will create a WIP PR
+- 24 (16 this quarter, 8 next quarter) - Chunk-aware minimap [HoloViews #5953](https://github.com/holoviz/holoviews/issues/5953)
+ - Not going to happen by EOY.. punt to Q1 2024. 
+
+Maxime:
+- 4 - Using rasterize on the source plot breaks the RangeToolLink: [HoloViews #5908](https://github.com/holoviz/holoviews/issues/5908)
+- 16 - Apply subcoordinate zoom by group: [HoloViews #5901](https://github.com/holoviz/holoviews/issues/5901)
+- 8 - Automatically add subplot-configured zoom tools when using subcoordinate_y: [HoloViews #5902]-(https://github.com/holoviz/holoviews/issues/5902)
+- 24 - Benchmark (and profile) HoloViz workflows (12 this quarter, 12 next)
+  - no progress (waiting on Demetris and the benchmark messaging PR in Bokeh)
+
+Mateusz:
+- https://github.com/bokeh/bokeh/issues/13483
+  - PR later today. Has a working branch
+- [Dispatch RangesUpdate events](https://github.com/bokeh/bokeh/issues/13507)
+  - Mateusz will comment this week
+
+
 ## 231114 HB4N CZI R5 dev sync
 Attendees: Mateusz, Simon, Maxime, Demetris, Philipp, Jim (part)
 
