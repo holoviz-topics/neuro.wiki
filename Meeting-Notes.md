@@ -1,3 +1,42 @@
+## 231205 HB4N CZI R5 dev sync
+Attendees: Mateusz, Simon, Maxime, Demetris, Philipp
+
+Maxime:
+- 4 - Using rasterize on the source plot breaks the RangeToolLink: [HoloViews #5908](https://github.com/holoviz/holoviews/issues/5908)
+  - DR will test tomorrow
+  - SH will review and merge later this week
+- 16 - Apply subcoordinate zoom by group: [HoloViews #5901](https://github.com/holoviz/holoviews/issues/5901)
+- 8 - Automatically add subplot-configured zoom tools when using subcoordinate_y: [HoloViews #5902]-(https://github.com/holoviz/holoviews/issues/5902)
+
+- 24 - Benchmark (and profile) HoloViz workflows (12 this quarter, 12 next)
+  - no progress (waiting on Demetris and the benchmark messaging PR in Bokeh)
+
+Simon:
+- 4 - Fix invert axis for image stack viewer bottom view [HoloViews #5801](https://github.com/holoviz/holoviews/issues/5801)
+ - work in progress
+- 8 - Add Bokeh ScaleBar support in [HoloViews #5948](https://github.com/holoviz/holoviews/issues/5948)
+ - https://github.com/holoviz/holoviews/pull/6002 
+ - .opts(scalebar=True, scale_opts={"background_fill_alpha": 1})
+ - SH meet with DR to talk about scalebars for subcoordY plots
+- 24 (16 this quarter, 8 next quarter) - Chunk-aware minimap [HoloViews #5953](https://github.com/holoviz/holoviews/issues/5953)
+ - Not going to happen by EOY.. punt to Q1 2024. 
+
+- Jim would like the minimap to act like a slider. Possible, but maybe needs better API/default.
+- Minimap could incorporate the box select to update the range
+
+Mateusz:
+- [RangeTool respect target max_interval](https://github.com/bokeh/bokeh/issues/13483)
+  - PR: https://github.com/bokeh/bokeh/pull/13561
+- [Dispatch RangesUpdate events](https://github.com/bokeh/bokeh/issues/13507)
+  - range updates don't have well-defined semantics
+  - range manager is not managing the range events
+  - inconsistently throttled
+  - MP will verify that RangeTool will emit RangeUpdate events
+  - MP will make PR for performant improvements 
+- https://github.com/bokeh/bokeh/pull/13562
+  - general performant improvements
+  - only a couple of hours needed
+
 ## 231128 HB4N CZI R5 dev sync
 Attendees: Mateusz, Simon, Maxime, Demetris, Philipp
 
@@ -23,6 +62,7 @@ Mateusz:
   - PR later today. Has a working branch
 - [Dispatch RangesUpdate events](https://github.com/bokeh/bokeh/issues/13507)
   - Mateusz will comment this week
+
 
 
 ## 231114 HB4N CZI R5 dev sync
