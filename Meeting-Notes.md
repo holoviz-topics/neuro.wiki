@@ -1,6 +1,10 @@
 ## 231205 HB4N CZI R5 dev sync
 Attendees: Mateusz, Simon, Maxime, Demetris, Philipp
 
+- Jim would like the minimap to act like a slider - more constrained, not zoomable, etc. This is currently possible, as shown by our multitimeseries workflow, but might need better API/default.
+- Minimap could incorporate box select as way to update the range.
+  - DR will try to see if this is already possible
+
 Maxime:
 - 4 - Using rasterize on the source plot breaks the RangeToolLink: [HoloViews #5908](https://github.com/holoviz/holoviews/issues/5908)
   - DR will test tomorrow
@@ -13,16 +17,13 @@ Maxime:
 
 Simon:
 - 4 - Fix invert axis for image stack viewer bottom view [HoloViews #5801](https://github.com/holoviz/holoviews/issues/5801)
- - work in progress
+  - work in progress
 - 8 - Add Bokeh ScaleBar support in [HoloViews #5948](https://github.com/holoviz/holoviews/issues/5948)
- - https://github.com/holoviz/holoviews/pull/6002 
- - .opts(scalebar=True, scale_opts={"background_fill_alpha": 1})
- - SH meet with DR to talk about scalebars for subcoordY plots
+  - https://github.com/holoviz/holoviews/pull/6002 
+  - .opts(scalebar=True, scale_opts={"background_fill_alpha": 1})
+  - SH met with DR to talk about scalebars for subcoordy plots
 - 24 (16 this quarter, 8 next quarter) - Chunk-aware minimap [HoloViews #5953](https://github.com/holoviz/holoviews/issues/5953)
- - Not going to happen by EOY.. punt to Q1 2024. 
-
-- Jim would like the minimap to act like a slider. Possible, but maybe needs better API/default.
-- Minimap could incorporate the box select to update the range
+  - Not going to happen by EOY.. punt to Q1 2024. 
 
 Mateusz:
 - [RangeTool respect target max_interval](https://github.com/bokeh/bokeh/issues/13483)
