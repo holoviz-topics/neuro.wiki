@@ -1,3 +1,47 @@
+## 231212 HB4N CZI R5 dev sync
+Attendees: Mateusz, Simon, Maxime, Demetris, Philipp
+
+Maxime:
+- 4 - Using rasterize on the source plot breaks the RangeToolLink: [HoloViews #5908](https://github.com/holoviz/holoviews/issues/5908)
+  - ready to merge [PR](https://github.com/holoviz/holoviews/pull/6003)? YES merged
+- 16 - Apply subcoordinate zoom by group: [HoloViews #5901](https://github.com/holoviz/holoviews/issues/5901)
+- 8 - Automatically add subplot-configured zoom tools when using subcoordinate_y: [HoloViews #5902]-(https://github.com/holoviz/holoviews/issues/5902). 
+  - Maxime with test Bokeh implementation and send Mateusz if buggy
+- 24 - Benchmark (and profile) HoloViz workflows (12 this quarter, 12 next)
+  - DR posted details in [log render count PR](https://github.com/bokeh/bokeh/pull/13503).. If I don't get a response today, I'll start with the Trace approach
+
+Simon:
+- 4 - Fix invert axis for image stack viewer bottom view [HoloViews #5801](https://github.com/holoviz/holoviews/issues/5801)
+  - no update. Hopefully will address this month
+- 8 - Add Bokeh ScaleBar support in [HoloViews #5948](https://github.com/holoviz/holoviews/issues/5948)
+  - https://github.com/holoviz/holoviews/pull/6002 
+  - .opts(scalebar=True, scale_opts={"background_fill_alpha": 1})
+  - SH met with DR to talk about scalebars for subcoordy plots
+  - this interacts with group-wise stacked timeseries
+  - There is already a mechanism for user to define their own unit and the order of magnitudes needed
+  - Mateusz will create an example for a user to set their own unit
+  - MP has PR (WIP) for toolbar for any UI component, might be a useful implementation rather than a panel widget. 
+- 24 (16 this quarter, 8 next quarter) - Chunk-aware minimap [HoloViews #5953](https://github.com/holoviz/holoviews/issues/5953)
+  - Not going to happen by EOY.. punt to Q1 2024. 
+- Viewport specific rendering HoloViews 6017
+  - requires RangeUpdate events fixed in Bokeh
+
+Mateusz:
+- [RangeTool respect target max_interval](https://github.com/bokeh/bokeh/issues/13483)
+  - PR: https://github.com/bokeh/bokeh/pull/13561
+  - only works for linear scales currently, sufficient for CZI but ideally would be more general.
+  - if only works for linear scales by EOD, then will go with that.
+- [Dispatch RangesUpdate events](https://github.com/bokeh/bokeh/issues/13507)
+  - top priority.. please set deadline.. EOW/EOM
+  - ensure that range updates are updated by the rangeupdatemechanism
+  - should the updates be throttled at the end of interaction or during?? If only end of interaction, that's fine. If configurable - better.
+  - Mateusz will update thread with plan
+- [Optimize code paths involving data array indices #13562](https://github.com/bokeh/bokeh/pull/13562)
+  - only a couple of hours needed
+  - deprioritized for now
+  - Please provide before/after benchmark example
+
+
 ## 231205 HB4N CZI R5 dev sync
 Attendees: Mateusz, Simon, Maxime, Demetris, Philipp
 
@@ -21,7 +65,7 @@ Simon:
 - 8 - Add Bokeh ScaleBar support in [HoloViews #5948](https://github.com/holoviz/holoviews/issues/5948)
   - https://github.com/holoviz/holoviews/pull/6002 
   - .opts(scalebar=True, scale_opts={"background_fill_alpha": 1})
-  - SH met with DR to talk about scalebars for subcoordy plots
+  - SH meet with DR to talk about scalebars for subcoordy plots
 - 24 (16 this quarter, 8 next quarter) - Chunk-aware minimap [HoloViews #5953](https://github.com/holoviz/holoviews/issues/5953)
   - Not going to happen by EOY.. punt to Q1 2024. 
 
