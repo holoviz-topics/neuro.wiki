@@ -23,7 +23,7 @@ Simon:
   - MP has PR (WIP) for toolbar for any UI component, might be a useful implementation rather than a panel widget. 
 - 24 (16 this quarter, 8 next quarter) - Chunk-aware minimap [HoloViews #5953](https://github.com/holoviz/holoviews/issues/5953)
   - Not going to happen by EOY.. punt to Q1 2024. 
-- Viewport specific rendering HoloViews 6017
+- Viewport specific rendering [HoloViews 6017](https://github.com/holoviz/holoviews/pull/6017)
   - requires RangeUpdate events fixed in Bokeh
 
 Mateusz:
