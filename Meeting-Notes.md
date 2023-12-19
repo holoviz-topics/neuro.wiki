@@ -2,8 +2,8 @@
 Attendees: Mateusz, Simon, Maxime, Demetris, Philipp
 
 Mateusz:
-- Example for a user to set their own unit with scale bars.. do you need me (DR) to create a Bokeh issue?
-  - No need for an issue.
+- How can a user to set their own custom unit with the scale bars?
+  - No need for a Bokeh issue.
   - Example won't be sufficient. MP will make a PR to improve on this.
 - [RangeTool respect target max_interval](https://github.com/bokeh/bokeh/issues/13483)
   - PR: https://github.com/bokeh/bokeh/pull/13561
