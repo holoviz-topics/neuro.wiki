@@ -1,3 +1,52 @@
+## 231219 HB4N CZI R5 dev sync
+Attendees: Mateusz, Simon, Maxime, Demetris, Philipp
+
+Mateusz:
+- Example for a user to set their own unit with scale bars.. do you need me (DR) to create a Bokeh issue?
+  - No need for an issue.
+  - Example won't be sufficient. MP will make a PR to improve on this.
+- [RangeTool respect target max_interval](https://github.com/bokeh/bokeh/issues/13483)
+  - PR: https://github.com/bokeh/bokeh/pull/13561
+  - only works for linear scales currently, sufficient for CZI but ideally would be more general.
+  - partially done. targeting this week for completing
+- [Dispatch RangesUpdate events](https://github.com/bokeh/bokeh/issues/13507)
+  - [PR](https://github.com/bokeh/bokeh/pull/13603)
+  - still open question about throttling.. probably out of scope for CZI R5
+- [Optimize code paths involving data array indices #13562](https://github.com/bokeh/bokeh/pull/13562)
+  - only a couple of hours needed
+  - deprioritized for now
+  - Please provide before/after benchmark example
+
+Simon:
+- 4 - Fix invert axis for image stack viewer bottom view [HoloViews #5801](https://github.com/holoviz/holoviews/issues/5801)
+  - no update. Hopefully will address this month
+  - deprioritized for now
+- 8 - Add Bokeh ScaleBar support in [HoloViews #5948](https://github.com/holoviz/holoviews/issues/5948)
+  - toggle the visibility 
+  - waiting on Mateusz for example on custom units
+  - Scope: Chart(?) elements, element2d, RGB/Image types, Timeseries/subcoordinate_y
+  - shooting for Q4 23
+- Viewport specific rendering [HoloViews 6017](https://github.com/holoviz/holoviews/pull/6017)
+  - shooting for Q4 23
+- 24 (16 this quarter, 8 next quarter) - Chunk-aware minimap [HoloViews #5953](https://github.com/holoviz/holoviews/issues/5953)
+  - Not going to happen by EOY.. punt to Q1 2024. 
+
+Maxime:
+- 8 - Automatically add subplot-configured zoom tools when using subcoordinate_y: [HoloViews #5902]-(https://github.com/holoviz/holoviews/issues/5902). 
+  - Maxime will test Bokeh implementation and send Mateusz if buggy
+  - Maxime will have a PR for review thisweek
+  - Maxime will work around https://github.com/bokeh/bokeh/issues/13600
+- 16 - Apply subcoordinate zoom by group: [HoloViews #5901](https://github.com/holoviz/holoviews/issues/5901)
+  - Maxime working on this tomorrow
+- Benchmarking: coordinate with DR early DR
+
+Demetris:
+- Met with Minian group; they submitted a CZI grant to help fund maintenance of their package. This would unblock us, but would happen in the summer 2024 at the earliest. Proceeding with more general imaging workflow tasks.
+- Just refreshed the image-stack workflow
+- Got the bokeh trace level logging to work with our benchmarking system, next step is to incorporate a full workflow.
+- Will now focus on improving project management and prioritizing goals for Q1
+- Will also start creating public facing resources based on what we have so far
+
 ## 231212 HB4N CZI R5 dev sync
 Attendees: Mateusz, Simon, Maxime, Demetris, Philipp
 
