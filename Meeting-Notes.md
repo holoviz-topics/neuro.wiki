@@ -1,3 +1,37 @@
+
+## 240109 HB4N CZI R5 dev sync
+Attendees: Mateusz, Maxime, Demetris, Philipp
+
+Mateusz:
+- [Custom units for scale bars](https://github.com/bokeh/bokeh/pull/13625)
+  - WIP
+  - Need to provide an example
+  - internal BokehJS issue
+- [max interval](https://github.com/bokeh/bokeh/issues/13483)
+  - Close to being done
+
+Maxime:
+  - Zoom tools automatically vertically scaled on subcoordinate_y overlays [#6051](https://github.com/holoviz/holoviews/pull/6051)
+    - JLS reviewed... ready for merge
+  - will start working on applying subcoordinate zoom by group this week
+  - [visualize large data stacked timeseries](https://github.com/holoviz/holoviews/issues/6058).. Philipp started addressing.. please review/support his progress
+
+Philipp:
+  - downsampling bottleneck: 90% of the time is spent slicing the range in the viewport.. exacerbated by having many traces
+    - solution: [slice once](https://github.com/holoviz/holoviews/pull/6061)... have a single wide pandas DF that you only need to slice once
+    - the resampling part is cheaper, but we should merge the [PR](https://github.com/holoviz/holoviews/pull/6059) optionally using tsdownsampler directly anyway
+  - 3 levels of optimizations:
+    - downsample op should check if data is shared, if so slice once and reuse
+    - slicing on an index is faster than on a col
+    - optimize the downsampling (more of an impact for scaling up the number of curves)
+
+Demetris
+  - [hard bounds PR](https://github.com/holoviz/holoviews/pull/6056)
+  - create a large image workflow
+  - public facing resources
+  - PM
+
+
 ## 231219 HB4N CZI R5 dev sync
 Attendees: Mateusz, Simon, Maxime, Demetris, Philipp
 
