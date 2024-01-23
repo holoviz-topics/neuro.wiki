@@ -1,3 +1,9 @@
+## 240122 HB4N CZI R5 dev sync
+
+Demetris
+- Populated the POC xarray-datatree task with use-cases and datasets. @PR, Is it ready for Andrew?
+- 
+
 ## 240116 HB4N CZI R5 dev sync
 Attendees: Mateusz, Demetris, Philipp, Simon
 
