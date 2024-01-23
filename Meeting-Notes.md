@@ -1,8 +1,37 @@
 ## 240122 HB4N CZI R5 dev sync
+Attendees: Mateusz, Demetris, Philipp, Simon, Maxime, Jim
+
+Mateusz:
+- 5: [Custom units for scale bars](https://github.com/bokeh/bokeh/pull/13625)
+  - only thing left is for docs
+- 2: [max interval](https://github.com/bokeh/bokeh/pull/13561)
+  - Philipp to review/approve
+
+Simon:
+- 30: [visualize large data stacked timeseries](https://github.com/holoviz/holoviews/issues/6058) (re-assigned from Maxime to Simon)
+  - 2: Viewport specific rendering [HoloViews 6017](https://github.com/holoviz/holoviews/pull/6017)
+    - Philipp and Simon still working on it
+  - [Pandas Index support](https://github.com/holoviz/holoviews/pull/6061) (handed over from Philipp)
+    - Simon hasn't started yet
+  - [Optimize downsample1d when data is shared between layers #6075](https://github.com/holoviz/holoviews/pull/6075)
+  - [tsdownsampling](https://github.com/holoviz/holoviews/pull/6059) (handed over from Philipp)
+    - already merged
+    - should we document this more? probably at the hvPlot level with the large timeseries stuff
+- HoloNote
+  - 8: Batch selection by description [HoloNote #45](https://github.com/holoviz/holonote/issues/45)
+    - might be done. simon will check
+  - (deprioritized, bill to another client) Edit range by manipulating rendered annotation element
+- 2: Add Bokeh ScaleBar support in [HoloViews #5948](https://github.com/holoviz/holoviews/pull/6002)
+- Expose max_interval and min_interval as options for Bokeh plots [#6060](https://github.com/holoviz/holoviews/issues/6060)
+
+Maxime:
+  - 8: Apply subcoordinate zoom by group: [HoloViews #5901](https://github.com/holoviz/holoviews/issues/5901)
+  - 12: [Benchmark](https://github.com/holoviz-topics/neuro/issues/90)
+  - Handling wide dataframes in hvPlot (ML will open issue)
 
 Demetris
 - Populated the POC xarray-datatree task with use-cases and datasets. @PR, Is it ready for Andrew?
-- 
+- Benchmarking materials prepared and handed over to Maxime
 
 ## 240116 HB4N CZI R5 dev sync
 Attendees: Mateusz, Demetris, Philipp, Simon
@@ -23,6 +52,11 @@ Simon:
   - Philipp will follow up
 - 8 - Batch selection by description [HoloNote #45](https://github.com/holoviz/holonote/issues/45)
 - Edit range by manipulating rendered annotation element
+
+
+Maxime:
+  - applying subcoordinate zoom by group this week
+- [visualize large data stacked timeseries](https://github.com/holoviz/holoviews/issues/6058).. Philipp started addressing.. please review/support his progress
 
 Philipp:
 - Multiindex support
