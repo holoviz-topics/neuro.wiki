@@ -9,17 +9,16 @@ Attendees: Mateusz, Demetris, Philipp, Simon
 
 Mateusz:
 - 5 - [Custom units for scale bars](https://github.com/bokeh/bokeh/pull/13625)
-  - was an example provided?
-  - 13625 PR example provided
+  - was an example provided? yes, in PR
   - Simon and DR will provide feedback
 - 2 - [max interval](https://github.com/bokeh/bokeh/pull/13561)
   - testing now, ready today
-- Scale bar visibility toggle (with JS).. will add an example in the PR
 
 Simon:
 - 2 - Add Bokeh ScaleBar support in [HoloViews #5948](https://github.com/holoviz/holoviews/pull/6002)
   - toggle the visibility with Bokeh toolbar element? Simon has a hack
   - waiting on Mateusz for example on custom units
+  - Mateusz will add example to visibility toggle (with JS) in the PR
 - 2 - Viewport specific rendering [HoloViews 6017](https://github.com/holoviz/holoviews/pull/6017)
   - Philipp will follow up
 - 8 - Batch selection by description [HoloNote #45](https://github.com/holoviz/holonote/issues/45)
@@ -32,10 +31,8 @@ Philipp:
 
 Demetris:
 - With Philipp, better specify the [datatree project](https://github.com/holoviz-topics/neuro/issues/87) for andrew 
-- Benchmarking.. meet with Maxime
-- Bokeh rangetool
-- add dependency field in project
-- 
+- Benchmarking.. prepare materials meet with Maxime for handover
+- add dependency field in project 
 
 
 
