@@ -1,3 +1,36 @@
+## 240130 HB4N CZI R5 dev sync
+Attendees: Mateusz, Demetris, Philipp, Simon, Maxime, Jim
+
+Mateusz:
+- 5: [Custom units for scale bars](https://github.com/bokeh/bokeh/pull/13625)
+  - ready for review
+- 2: [max interval](https://github.com/bokeh/bokeh/pull/13561)
+  - Merged
+
+Simon:
+- 30: [visualize large data stacked timeseries](https://github.com/holoviz/holoviews/issues/6058) (re-assigned from Maxime to Simon)
+  - 2: Viewport specific rendering [HoloViews 6017](https://github.com/holoviz/holoviews/pull/6017)
+    - READY TO MERGE :)
+  - [Pandas Index support](https://github.com/holoviz/holoviews/pull/6061)
+    - started yet? Nope
+  - [Optimize downsample1d when data is shared between layers #6075](https://github.com/holoviz/holoviews/pull/6075)
+    - Almost ready for merge, add test
+- 2: Add Bokeh ScaleBar support in [HoloViews #5948](https://github.com/holoviz/holoviews/pull/6002)
+  - Waiting on custom scale bar Bokeh PR
+- Expose max_interval and min_interval as options for Bokeh plots [#6060](https://github.com/holoviz/holoviews/issues/6060)
+  - requires [Panel supporting Bokeh 3.4](https://github.com/holoviz/panel/pull/6072)
+- 8: Batch selection by description [HoloNote #45](https://github.com/holoviz/holonote/issues/45)
+  - Has been checked if completed? Nope
+
+Maxime:
+- 8: Apply subcoordinate zoom by group: [HoloViews #5901](https://github.com/holoviz/holoviews/issues/5901)
+  - No PR yet, but with JLS suggested HoloViews op (non-default) to apply in-group norm
+- 12: [Benchmark](https://github.com/holoviz-topics/neuro/issues/90)
+  - no progress yet
+- Handling wide dataframes in hvPlot (ML will open issue)
+  - Not opened yet
+
+
 ## 240122 HB4N CZI R5 dev sync
 Attendees: Mateusz, Demetris, Philipp, Simon, Maxime, Jim
 
