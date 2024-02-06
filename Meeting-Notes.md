@@ -1,5 +1,5 @@
-## 240130 HB4N CZI R5 dev sync
-Attendees: Mateusz, Demetris, Philipp, Simon, Maxime, Jim
+## 240306 HB4N CZI R5 dev sync
+Attendees: Mateusz, Demetris, Philipp, Simon, Maxime
 
 Mateusz:
 - 5: [Custom units for scale bars](https://github.com/bokeh/bokeh/pull/13625)
@@ -8,7 +8,7 @@ Mateusz:
 
 Simon:
 - 30: [visualize large data stacked timeseries](https://github.com/holoviz/holoviews/issues/6058) (re-assigned from Maxime to Simon)
-  - 2: Viewport specific rendering [HoloViews 6017](https://github.com/holoviz/holoviews/pull/6017)
+  - 2: Viewport-specific rendering [HoloViews 6017](https://github.com/holoviz/holoviews/pull/6017)
     - Merged!
   - [Pandas Index support](https://github.com/holoviz/holoviews/pull/6061)
     - started yet? Nope
