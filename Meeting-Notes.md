@@ -3,6 +3,42 @@ Attendees: Mateusz, Demetris, Philipp, Simon, Maxime, Jim
 
 Mateusz:
 - 5: [Custom units for scale bars](https://github.com/bokeh/bokeh/pull/13625)
+  - Merged!
+  - Still needs docs.. will open a new PR
+
+Simon:
+- 30: [visualize large data stacked timeseries](https://github.com/holoviz/holoviews/issues/6058) (re-assigned from Maxime to Simon)
+  - 2: Viewport specific rendering [HoloViews 6017](https://github.com/holoviz/holoviews/pull/6017)
+    - Merged!
+  - [Pandas Index support](https://github.com/holoviz/holoviews/pull/6061)
+    - started yet? Nope
+  - [Optimize downsample1d when data is shared between layers #6075](https://github.com/holoviz/holoviews/pull/6075)
+    - Merged!
+- 2: Add Bokeh ScaleBar support in [HoloViews #5948](https://github.com/holoviz/holoviews/pull/6002)
+  - Now unblocked, but needs 3.4 (within a couple of weeks)
+- Expose max_interval and min_interval as options for Bokeh plots [#6060](https://github.com/holoviz/holoviews/issues/6060)
+  - Now unblocked, but requires [Panel supporting Bokeh 3.4](https://github.com/holoviz/panel/pull/6072)
+- 8: Batch selection by description [HoloNote #45](https://github.com/holoviz/holonote/issues/45)
+  - DR will try out the code to see if it meets requirements for neuro
+
+Maxime:
+- 8: Apply subcoordinate zoom by group: [HoloViews #5901](https://github.com/holoviz/holoviews/issues/5901)
+  - Will start again this week
+- 12: [Benchmark](https://github.com/holoviz-topics/neuro/issues/90)
+  - Started recently. Got rid of ASV in favor of pytest benchmark. Might have something this week for discussion.
+- Handling wide dataframes in hvPlot (ML will open issue)
+  - Not opened yet
+
+Andrew
+- [Multi-res Datatree](https://github.com/holoviz-topics/neuro/issues/87#issuecomment-1920285894)
+  - DR needs to respond 
+
+
+## 240130 HB4N CZI R5 dev sync
+Attendees: Mateusz, Demetris, Philipp, Simon, Maxime, Jim
+
+Mateusz:
+- 5: [Custom units for scale bars](https://github.com/bokeh/bokeh/pull/13625)
   - ready for review
 - 2: [max interval](https://github.com/bokeh/bokeh/pull/13561)
   - Merged
