@@ -30,11 +30,19 @@ Maxime:
 - Handling wide dataframes in hvPlot (ML will open issue)
   - WIP. unclear what to write.
   - We think what happens now is that hvPlot resets the index in a few places, which makes the data quite a bit larger. So the task is to avoid resetting the index. The operation for downsampling now in HoloViews is dependent on the index being the same for many timeseries columns. 
+  - See issue https://github.com/holoviz/holoviews/issues/6058 for context
 
 Andrew
 - [Multi-res Datatree](https://github.com/holoviz-topics/neuro/issues/87#issuecomment-1920285894)
-  - Will plot stacked timeseries next
+  - Need to ask Philipp about persist
+  - Priorities discussed. DR posted to get Philipp'd thoughts
 
+Demetris
+  - Project management, hours accounting
+  - Providing feedback on 
+  - Looking at holonote for batch processing
+  - waveform workflow
+  - public facing docs
 
 ## 240313 HB4N CZI R5 dev sync
 Attendees: Mateusz, Demetris, Philipp, Simon
