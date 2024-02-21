@@ -39,7 +39,7 @@ Andrew
 
 Demetris
   - Project management, hours accounting
-  - Providing feedback on 
+  - Providing feedback on PRs
   - Looking at holonote for batch processing
   - waveform workflow
   - public facing docs
