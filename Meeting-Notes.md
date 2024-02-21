@@ -1,3 +1,41 @@
+## 240320 HB4N CZI R5 dev sync
+Attendees: Mateusz, Demetris, Andrew, Simon
+
+Simon:
+- 30: [visualize large data stacked timeseries](https://github.com/holoviz/holoviews/issues/6058) (re-assigned from Maxime to Simon)
+  - [Pandas Index support](https://github.com/holoviz/holoviews/pull/6061)
+    - WIP.. Made some progress. Looking into the data model.
+- 2: Add Bokeh ScaleBar support in [HoloViews #5948](https://github.com/holoviz/holoviews/pull/6002)
+  - Now unblocked, with 3.4 dev/alpha release. Will start work again on this soon
+- Expose max_interval and min_interval as options for Bokeh plots [#6060](https://github.com/holoviz/holoviews/issues/6060)
+  - Now unblocked, with 3.4 dev/alpha release. Will start work again on this soon
+- 8: Batch selection by description [HoloNote #45](https://github.com/holoviz/holonote/issues/45)
+  - DR will try out the code to see if it meets requirements for neuro. 
+
+Mateusz:
+- 5: [Custom units for scale bars](https://github.com/bokeh/bokeh/pull/13625)
+  - Still needs docs. Will create a PR for this during the upcoming rc stage of Bokeg 3.4
+- [Optimize code paths involving data array indices #13562](https://github.com/bokeh/bokeh/pull/13562)
+  - Started some work on this but unlikely to itself provide massive performance improvements because the current tests aren't really for interactivity and definitely not at the point of stress testing with massive amounts of data.
+
+Maxime:
+- 8: Apply subcoordinate zoom by group: [[HoloViews #5901](https://github.com/holoviz/holoviews/issues/5901)](https://github.com/holoviz/holoviews/pull/6122)
+  - Ready for feedback
+- Add operation for group-wise normalisation [#6124](https://github.com/holoviz/holoviews/pull/6124)
+  - normalizing the data
+  - probably should just be adjusting the y range of the subcoordinate axis instead
+  - Number of lines should be the bottleneck (elements being applied to), not the length of the curves.
+- 12: [Benchmark](https://github.com/holoviz-topics/neuro/issues/90)
+  - Will restart work on benchmarking this week.
+- Handling wide dataframes in hvPlot (ML will open issue)
+  - WIP. unclear what to write.
+  - We think what happens now is that hvPlot resets the index in a few places, which makes the data quite a bit larger. So the task is to avoid resetting the index. The operation for downsampling now in HoloViews is dependent on the index being the same for many timeseries columns. 
+
+Andrew
+- [Multi-res Datatree](https://github.com/holoviz-topics/neuro/issues/87#issuecomment-1920285894)
+  - Will plot stacked timeseries next
+
+
 ## 240313 HB4N CZI R5 dev sync
 Attendees: Mateusz, Demetris, Philipp, Simon
 
