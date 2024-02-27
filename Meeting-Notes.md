@@ -1,5 +1,46 @@
-## 240320 HB4N CZI R5 dev sync
-Attendees: Mateusz, Demetris, Andrew, Simon
+## 240227 HB4N CZI R5 dev sync
+Attendees: Mateusz, Demetris, Andrew, Simon, Maxime, Philipp
+Simon:
+- 30: [visualize large data stacked timeseries](https://github.com/holoviz/holoviews/issues/6058)
+  - [Pandas Index support](https://github.com/holoviz/holoviews/pull/6061)
+    - 
+- 2: Add Bokeh ScaleBar support in [HoloViews #5948](https://github.com/holoviz/holoviews/pull/6002)
+  - 
+- Expose max_interval and min_interval as options for Bokeh plots [#6060](https://github.com/holoviz/holoviews/issues/6060)
+  - WIP PR: https://github.com/holoviz/holoviews/pull/6134
+- 8: Batch selection by description [HoloNote #45](https://github.com/holoviz/holonote/issues/45)
+  - DR WIP to see if it meets requirements for neuro.
+
+
+Mateusz:
+- 5: [Custom units for scale bars](https://github.com/bokeh/bokeh/pull/13625)
+  - Still needs docs
+- [Optimize code paths involving data array indices #13562](https://github.com/bokeh/bokeh/pull/13562)
+  - benchmark before/after for UI interactivity on larger data?
+
+
+Maxime:
+- 8: Apply subcoordinate zoom by group: [[HoloViews #5901](https://github.com/holoviz/holoviews/issues/5901)](https://github.com/holoviz/holoviews/pull/6122)
+  - DR left feedback
+- Add operation for group-wise normalisation [#6124](https://github.com/holoviz/holoviews/pull/6124)
+  - try to avoid changing the data itself
+- 12: [Benchmark](https://github.com/holoviz-topics/neuro/issues/90)
+  - started?
+- Handling wide dataframes in hvPlot (ML will open issue)
+  - issue created?
+
+Andrew
+- [Multi-res Datatree](https://github.com/holoviz-topics/neuro/issues/87#issuecomment-1920285894)
+  - spike to Philipp about persist?
+
+Demetris
+  - WIP holonote for batch processing
+  - WIP Updated waveform workflow to align with hvPlot large timeseries work
+  - Important for subcoordy - Adding group and label args to hover tooltips if supplied (avoids having to pass a custom tooltip)
+
+
+## 240220 HB4N CZI R5 dev sync
+Attendees: Mateusz, Demetris, Andrew, Simon, Maxime
 
 Simon:
 - 30: [visualize large data stacked timeseries](https://github.com/holoviz/holoviews/issues/6058) (re-assigned from Maxime to Simon)
@@ -44,7 +85,7 @@ Demetris
   - waveform workflow
   - public facing docs
 
-## 240313 HB4N CZI R5 dev sync
+## 240213 HB4N CZI R5 dev sync
 Attendees: Mateusz, Demetris, Philipp, Simon
 
 Mateusz:
@@ -68,7 +109,7 @@ Andrew
 - [Multi-res Datatree](https://github.com/holoviz-topics/neuro/issues/87#issuecomment-1920285894)
   - Will plot stacked timeseries next
 
-## 240306 HB4N CZI R5 dev sync
+## 240206 HB4N CZI R5 dev sync
 Attendees: Mateusz, Demetris, Philipp, Simon, Maxime
 
 Mateusz:
