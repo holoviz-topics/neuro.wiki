@@ -1,3 +1,6 @@
+Next meeting:
+- simon: https://github.com/holoviz/holoviews/issues/6010
+
 ## 240227 HB4N CZI R5 dev sync
 Attendees: Mateusz, Demetris, Andrew, Simon, Maxime, Philipp, Jim 
 
