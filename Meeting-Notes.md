@@ -38,8 +38,15 @@ Maxime:
   - DR left feedback
 - Add operation for group-wise normalisation [#6124](https://github.com/holoviz/holoviews/pull/6124)
   - try to avoid changing the data itself
+  - Will investigate soon.
 - 12: [Benchmark](https://github.com/holoviz-topics/neuro/issues/90)
-  - started?
+  - Working on it now. questioning whether things should be locked. deprioritize locking for now.
+  - Utilizing pytest
+  - Pytest benchmark, defining the parameter space is easy
+  - Process for comparing two different commit:
+     - Define multiple environments in the same folder
+     - Orchestrator that will create multiple environments
+     - Merge the results
 - Handling wide dataframes in hvPlot (ML will open issue)
   - issue created?
 
