@@ -1,5 +1,52 @@
-Next meeting:
-- simon: https://github.com/holoviz/holoviews/issues/6010
+## 240305 HB4N CZI R5 dev sync
+Attendees: Mateusz, Demetris, Andrew, Maxime, Philipp, Simon 
+
+Maxime:
+- 12: [Benchmark](https://github.com/holoviz-topics/neuro/issues/90)
+  - Will push a draft PR this week
+  - Will use pytest-benchmark
+  - Will still use playwright
+- 8: Apply subcoordinate zoom by group: [[HoloViews #5901](https://github.com/holoviz/holoviews/issues/5901)](https://github.com/holoviz/holoviews/pull/6122)
+  - no progress last week
+- Add operation for group-wise normalisation [#6124](https://github.com/holoviz/holoviews/pull/6124)
+  - JLS suggested not using operation
+  - 
+- Handling wide dataframes in hvPlot
+  - opened [issue](https://github.com/holoviz/hvplot/issues/1292)
+
+Simon:
+- y-range issue when [combining RangeToolLink, subcoordinate_y, and DynamicMap](https://github.com/holoviz/holoviews/issues/6010)
+  - related or the same issue: https://github.com/holoviz/holoviews/issues/6136
+  - Spoke with Philipp.. unclear about path forward
+  - easiest would be to link axes but we don't have raster approach for cat and cont comb axes
+- 30: [visualize large data stacked timeseries](https://github.com/holoviz/holoviews/issues/6058)
+  - [Pandas Index support](https://github.com/holoviz/holoviews/pull/6061)
+  - no progress. 60-70% complete. depends on priorities
+- 2: Add Bokeh ScaleBar support in [HoloViews #5948](https://github.com/holoviz/holoviews/pull/6002)
+  - no progress
+- Expose max_interval and min_interval as options for Bokeh plots [#6060](https://github.com/holoviz/holoviews/issues/6060)
+  - WIP PR: https://github.com/holoviz/holoviews/pull/6134
+  - Simon opened [Bokeh issue](https://github.com/bokeh/bokeh/issues/13725)
+  - Waiting on Bokeh 3.4.1 (or maybe 3.4)
+- 8: Batch selection by description [HoloNote #45](https://github.com/holoviz/holonote/issues/45)
+  - DR WIP to see if it meets requirements for neuro
+- File an issue about why NdOverlay doesn't work for the multitimeseries workflow (NdOverlay of curves * HoloNote annotations + minimap)
+  - assign to Philipp
+
+Mateusz:
+- 5: [Custom units for scale bars](https://github.com/bokeh/bokeh/pull/13625)
+  - needs docs. PR tomorrow
+
+Andrew
+- [Multi-res Datatree](https://github.com/holoviz-topics/neuro/issues/87#issuecomment-1920285894)
+  - using plotsize stream
+  - Philipp is investigating dmap triggering issues
+
+Demetris
+- Provided summary of progress and plans for Bokeh blog post
+- Filed issue on Bokeh for cursor-position aware zoom tool.
+- Created MRE for y-range minimap w/subcoords issue
+
 
 ## 240227 HB4N CZI R5 dev sync
 Attendees: Mateusz, Demetris, Andrew, Simon, Maxime, Philipp, Jim 
