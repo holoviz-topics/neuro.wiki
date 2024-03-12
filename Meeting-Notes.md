@@ -1,3 +1,53 @@
+## 240312 HB4N CZI R5 dev sync
+Attendees: Mateusz, Demetris, Maxime, Philipp, Simon
+
+Demetris:
+- Reviewing Andrew's progress on Multi-time-scale
+- Started working on the Holonote app to apply operations to entire categories
+- Initialized the [Multi-scale issue](https://github.com/holoviz-topics/neuro/issues/92). Need to respond to Davis. 
+- TODO: Align issues with minimap and y-range with subcoords and dmap
+  - Simon is assigned to https://github.com/holoviz/holoviews/issues/6010
+  - Maxime is assigned to https://github.com/holoviz/holoviews/issues/6136
+  - Later March more availability
+
+Simon:
+- y-range issue when [combining RangeToolLink, subcoordinate_y, and DynamicMap](https://github.com/holoviz/holoviews/issues/6010)
+  - no progress
+- 30: [visualize large data stacked timeseries](https://github.com/holoviz/holoviews/issues/6058)
+  - no progress
+- 2: Add Bokeh ScaleBar support in [HoloViews #5948](https://github.com/holoviz/holoviews/pull/6002)
+  - no progress
+- Expose max_interval and min_interval as options for Bokeh plots [#6060](https://github.com/holoviz/holoviews/issues/6060)
+  - no progress
+- 8: Batch selection by description [HoloNote #45](https://github.com/holoviz/holonote/issues/45)
+  - waiting on DR WIP
+- Resolve NdOverlay vs Overlay the multitimeseries workflow (NdOverlay/Overlay of curves * HoloNote annotations + minimap)
+  - Spoke with Philipp
+  - Will need a longer session with Philipp
+- TODO: Create new issue/PR for default limits for subcoords
+
+Maxime:
+- Unsure how to use subcoordinate y-range from RangeXY stream [#6136](https://github.com/holoviz/holoviews/issues/6136)
+  - Wait for https://github.com/holoviz/holoviews/issues/6010
+- 12: [Benchmark](https://github.com/holoviz-topics/neuro/issues/90)
+  - pytest-benchmark has no teardown so it's not feasible to have repeated measurements
+  - will pursue ASV approach
+- 8: [Apply subcoordinate zoom by group](https://github.com/holoviz/holoviews/pull/6122)
+  - raises error if partial subcoord elements (ready for review)
+- Add operation for group-wise normalisation [#6124](https://github.com/holoviz/holoviews/pull/6124)
+  - spoke with JLS. will create an operation to set the range on the y dim. This week.
+- For Q2: [Handling wide dataframes in hvPlot](https://github.com/holoviz/hvplot/issues/1292)
+
+Mateusz:
+- [Docs for custom scale bars](https://github.com/bokeh/bokeh/pull/13753)
+  - Needs review (Demetris, Simon)
+
+Andrew
+- [Multi-res Datatree](https://github.com/holoviz-topics/neuro/issues/87)
+  - on init, it executes the DynamicMap three times before settling. No ideas yet.
+  - Need a path forward for: Unrelated updates in overlay with dmap triggers computation of another dmap [#6135](https://github.com/holoviz/holoviews/issues/6135)
+
+
 ## 240305 HB4N CZI R5 dev sync
 Attendees: Mateusz, Demetris, Andrew, Maxime, Philipp, Simon 
 
