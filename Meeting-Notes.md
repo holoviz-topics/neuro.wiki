@@ -1,3 +1,22 @@
+## 260312 HB4N CZI R5 dev sync
+Attendees: Demetris, Philipp, Simon, Andrew, Jim
+
+Demetris
+- [Large Image Volume workflow](https://github.com/holoviz-topics/neuro/issues/92)
+  - Neuroglancer Panel App
+  - Hopefully can get merged into Neuroglancer. Requested [here](https://github.com/google/neuroglancer/issues/554). Should I push for this in some other way?
+- TODO: Review/Prioritize tasks and priorities for Q2
+
+Andrew
+- [Multi-res Datatree](https://github.com/holoviz-topics/neuro/issues/87)
+  - on init, it executes the DynamicMap three times before settling. No ideas yet.
+  - Need a path forward for: Unrelated updates in overlay with dmap triggers computation of another dmap [#6135](https://github.com/holoviz/holoviews/issues/6135)
+  - Status on using generalization of carbonplan ndpyramid without custom adaptation?
+    - TODO: Andrew create a PR in ndpyramid for pyramid_downsample
+  - Performance improvements are waiting on Simon's [Index support PR](https://github.com/holoviz/holoviews/pull/6061) and Maxime for fixes to [subcoordinate y-range from RangeXY stream](https://github.com/holoviz/holoviews/issues/6136)
+
+
+
 ## 240312 HB4N CZI R5 dev sync
 Attendees: Mateusz, Demetris, Maxime, Philipp, Simon
 
