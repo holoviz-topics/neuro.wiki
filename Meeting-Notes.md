@@ -1,3 +1,24 @@
+## 260402 HB4N CZI R5 dev sync
+Attendees: Demetris, Philipp, Simon, Andrew, Mateusz
+
+Demetris
+- large image volume improvements
+- In process of planning Q2
+- We need an April sprint focused on Multi-Channel Timeseries performance (and features/bugs). Start next week and run for 2-3 weeks? Output -> Public facing holoviz-example-format demo with 
+- Backlog
+  - subcoordinate_y by group
+  - subcoordinate_y y-ranges (probably also solves subcoordinate_y + dmap + minimap)
+  - subcoordinate_y groupwise normalization
+  - scale bar support in holoviews
+  - max extents support in holoviews
+  - annotations
+  - pandas indexing
+  - multi-resolution approach (datatree, ndpyramid)
+  - benchmarking
+- Dropped [chunk-aware minimap](https://github.com/holoviz/holoviews/issues/5953) in favor or xarray datatree work
+
+
+
 ## 260312 HB4N CZI R5 dev sync
 Attendees: Demetris, Philipp, Simon, Andrew, Jim
 
