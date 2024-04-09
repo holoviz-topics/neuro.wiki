@@ -1,4 +1,46 @@
-## 260402 HB4N CZI R5 dev sync
+## 260409 HB4N CZI R5 dev sync
+Attendees: Demetris, Philipp, Simon, Andrew, Mateusz
+
+April 'Sprint' Tasks: https://github.com/orgs/holoviz-topics/projects/1/views/9
+
+Everyone:
+- Contribute to API discussion on the Multi-Chan Timeseries Example (link to be shared)
+- Code review
+- Track hours per task and report at end of April (so we can evaluate the initial estimates)
+
+Mateusz:
+- hover-dependent wheelzoom on specific subplot (tested using grouped version of [subcoordinates zoom example](https://docs.bokeh.org/en/latest/docs/examples/interaction/tools/subcoordinates_zoom.html))
+- Improvements for RangeTool (boxselect range, [invert highlight, hover-scroll range, handlebars])
+  - hover scroll range relevant PR: https://github.com/bokeh/bokeh/pull/13815
+  - invert: https://github.com/bokeh/bokeh/pull/13810
+
+Demetris:
+- Author narrative text, final code blocks for workflow
+- Apply navigable hard bounds for largest of data+padding, x/ylims, dim ranges
+- Working with Simon to produce a minimal Range Annotation feature
+
+Andrew:
+- large, multi-time-res code blocks
+- custom hover tooltips in HoloViews
+
+Simon:
+- Pandas index handling in HoloViews (test with medium size (~2GB) subcoordinate_y example)
+- Scale Bars in HoloViews (tested with multi-group, custom unit subcoordinate_y example)
+- Working with Demetris to produce a minimal Range Annotation feature
+
+Maxime:
+- Subcoord_y group-wise normalization and zoom
+- Misc subcoord_y issues (reverse elements, ylim)
+- Benchmarking (latency to display, interaction update) of small, medium, large multi-chan timeseries workflows
+- expose subcoord_y in hvPlot
+
+Philipp:
+- Code review (e.g. https://github.com/holoviz/holoviews/pull/6061)
+- Grab label/group for each subcoordinate_y plot from the NdOverlay key
+- Fix subcoord_y + dmap + rangetool
+
+
+## 240402 HB4N CZI R5 dev sync
 Attendees: Demetris, Philipp, Simon, Andrew, Mateusz
 
 Demetris
@@ -19,7 +61,7 @@ Demetris
 
 
 
-## 260312 HB4N CZI R5 dev sync
+## 240312 HB4N CZI R5 dev sync
 Attendees: Demetris, Philipp, Simon, Andrew, Jim
 
 Demetris
