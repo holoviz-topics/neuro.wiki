@@ -1,3 +1,12 @@
+Next:
+
+Demetris
+- [HoloViews apply hard bounds](https://github.com/holoviz/holoviews/pull/6056)
+  - ready for review
+- [hvPlot downsample algos](https://github.com/holoviz/hvplot/pull/1314)
+ 
+
+
 ## 260409 HB4N CZI R5 dev sync
 Attendees: Demetris, Philipp, Simon, Andrew, Mateusz
 
