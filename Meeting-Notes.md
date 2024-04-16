@@ -1,10 +1,62 @@
-Next:
+## 260416 HB4N CZI R5 dev sync
 
 Demetris
 - [HoloViews apply hard bounds](https://github.com/holoviz/holoviews/pull/6056)
-  - ready for review
+  - reviewed by Simon, Philipp, will merge soon
 - [hvPlot downsample algos](https://github.com/holoviz/hvplot/pull/1314)
- 
+  - reviewed by Maxime, merged
+- Author narrative text, final code blocks for workflow
+  - next up
+- Working with Simon to produce a minimal Range Annotation feature
+  - next up
+
+Maxime:
+- Subcoord_y group-wise normalization and zoom
+  - ready for review (by Philipp)
+- zoom by group
+  - ready for review (by Philipp)
+- ylim + subcoordy (WIP)
+  - merge after zoom by group
+- reverse elements
+  - merged
+- Benchmarking (latency to display, interaction update) of small, medium, large multi-chan timeseries workflows
+  - next up
+- expose subcoord_y in hvPlot
+  - later
+
+Philipp:
+- Code review (e.g. https://github.com/holoviz/holoviews/pull/6061)
+- Grab label/group for each subcoordinate_y plot from the NdOverlay key
+- Fix subcoord_y + dmap + rangetool
+
+Andrew:
+- large, multi-time-res code blocks
+- custom hover tooltips in HoloViews
+ - reviewed by Simon
+ - will merge
+
+Simon:
+- Pandas index handling in HoloViews (test with medium size (~2GB) subcoordinate_y example)
+  - ready for review (by Philipp)
+  - TODO: Demetris will test with czi examples when merged
+  - TODO: Maxime test with hvplot examples
+  - TODO: Simon/Andrew test with holoviews, geoviews examples
+- Scale Bars in HoloViews (tested with multi-group, custom unit subcoordinate_y example)
+  - WIP
+  - tests
+- minmax interval
+  - TODO: Philipp to take a look at #6134
+- Working with Demetris to produce a minimal Range Annotation feature
+
+Mateusz:
+- hover-dependent wheelzoom on specific subplot (tested using grouped version of [subcoordinates zoom example](https://docs.bokeh.org/en/latest/docs/examples/interaction/tools/subcoordinates_zoom.html))
+  - early PR filed. There's nothing like nearest line for hit testing.. could also employ 
+  - next step: work on the API
+- Improvements for RangeTool (boxselect range, [invert highlight, hover-scroll range, handlebars])
+  - hover scroll range relevant PR: https://github.com/bokeh/bokeh/pull/13815
+  - invert: https://github.com/bokeh/bokeh/pull/13810 Merged
+  - handles: https://github.com/bokeh/bokeh/pull/13279
+  - rangetool like boxselect: WIP
 
 
 ## 260409 HB4N CZI R5 dev sync
@@ -25,8 +77,10 @@ Mateusz:
 
 Demetris:
 - Author narrative text, final code blocks for workflow
-- Apply navigable hard bounds for largest of data+padding, x/ylims, dim ranges
 - Working with Simon to produce a minimal Range Annotation feature
+- Apply navigable hard bounds for largest of data+padding, x/ylims, dim ranges
+- hvplot downsample options
+
 
 Andrew:
 - large, multi-time-res code blocks
@@ -70,7 +124,7 @@ Demetris
 
 
 
-## 240312 HB4N CZI R5 dev sync
+## 240319 HB4N CZI R5 dev sync
 Attendees: Demetris, Philipp, Simon, Andrew, Jim
 
 Demetris
