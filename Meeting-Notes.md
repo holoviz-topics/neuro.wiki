@@ -1,4 +1,74 @@
-## 260416 HB4N CZI R5 dev sync
+## 240423 HB4N CZI R5 dev sync
+Attendees: Demetris, Philipp, Andrew, Simon, Maxime, Mateusz, Jim
+
+Demetris
+- [HoloViews apply hard bounds](https://github.com/holoviz/holoviews/pull/6056)
+  - final edits, added docs, tests
+  - merged!
+  - TODO: check again with subcoord y given #6124
+- hvPlot allow downsample algo as input [PR](https://github.com/holoviz/hvplot/pull/1314)
+  - merged
+- Contributed to HoloNote overlay [PR](https://github.com/holoviz/holonote/pull/98#pullrequestreview-2011887988)
+  - merged
+- Filed bokeh issue about maintain_focus note working [13827](https://github.com/bokeh/bokeh/issues/13827)
+  - assign to Mateusz?
+- Created mockup of 1D annotator GUI for holonote [#99](https://github.com/holoviz/holonote/issues/99)
+- Collected a set of holonote/panel issues, discussed with Simon
+  - e.g. panel overflow [#6757](https://github.com/holoviz/panel/issues/6757)
+- Primary focus this week is on user facing docs
+
+Simon
+- Pandas index handling in HoloViews (test with medium size (~2GB) subcoordinate_y example)
+  - Philipp will share result
+- Scale Bars in HoloViews (tested with multi-group, custom unit subcoordinate_y example)
+  - WIP, tests needed
+- Create new Annotate1D GUI [#99](https://github.com/holoviz/holonote/issues/99)
+  - [Add 1D gui interface #100](https://github.com/holoviz/holonote/pull/100)
+  - adds colors to visibility widget, and memorizes color per category
+- HoloNote overlay and retaining opts [PR](https://github.com/holoviz/holonote/pull/98#pullrequestreview-2011887988)
+  - merged
+- [minmax interval](https://github.com/holoviz/holoviews/pull/6134)
+  - Philipp review? not yet.. need small improvements, examples
+- Just released HoloViews dev 1.19.21a1
+  - People can test popups and pandas indexing
+
+Maxime:
+- Subcoord_y group-wise normalization and zoom
+  - merged (subcoordinate_group_ranges)
+  - consider adding minimal docs or example to docstring
+- zoom by group
+  - merged.. will be improved when Bokeh supports contextual zooming
+- ylim + subcoordy
+  - merged
+  - TODO: Maxime open issue to track overlay/level zoom tools
+  - TODO: Maxime open issue for different icons for per-level zoom
+- Benchmarking (latency to display, interaction update) of small, medium, large multi-chan timeseries workflows
+  - WIP
+- expose subcoord_y in hvPlot
+  - later
+
+Philipp:
+- Code review (e.g. https://github.com/holoviz/holoviews/pull/6061)
+- Grab label/group for each subcoordinate_y plot from the NdOverlay key
+- Fix subcoord_y + dmap + rangetool
+- No updates
+
+Andrew:
+- large, multi-time-res code blocks
+  - waiting on (subcoord_y + dmap + rangetool)
+- custom hover tooltips in HoloViews
+ - merged
+
+Mateusz:
+- hover-dependent wheelzoom on specific subplot (tested using grouped version of [subcoordinates zoom example](https://docs.bokeh.org/en/latest/docs/examples/interaction/tools/subcoordinates_zoom.html))
+  - still WIP
+- Improvements for RangeTool (boxselect range, [invert highlight, hover-scroll range, handlebars])
+  - hover scroll range relevant PR: https://github.com/bokeh/bokeh/pull/13815
+  - handles: https://github.com/bokeh/bokeh/pull/13279. UPDATE: working on a more narrowly scoped PR (this week)
+  - rangetool like boxselect: WIP
+
+
+## 240416 HB4N CZI R5 dev sync
 
 Demetris
 - [HoloViews apply hard bounds](https://github.com/holoviz/holoviews/pull/6056)
@@ -38,9 +108,9 @@ Andrew:
 Simon:
 - Pandas index handling in HoloViews (test with medium size (~2GB) subcoordinate_y example)
   - ready for review (by Philipp)
-  - TODO: Demetris will test with czi examples when merged
-  - TODO: Maxime test with hvplot examples
-  - TODO: Simon/Andrew test with holoviews, geoviews examples
+  - Demetris will test with czi examples when merged
+  - Maxime test with hvplot examples
+  - Simon/Andrew test with holoviews, geoviews examples
 - Scale Bars in HoloViews (tested with multi-group, custom unit subcoordinate_y example)
   - WIP
   - tests
@@ -59,7 +129,7 @@ Mateusz:
   - rangetool like boxselect: WIP
 
 
-## 260409 HB4N CZI R5 dev sync
+## 240409 HB4N CZI R5 dev sync
 Attendees: Demetris, Philipp, Simon, Andrew, Mateusz
 
 April 'Sprint' Tasks: https://github.com/orgs/holoviz-topics/projects/1/views/9
