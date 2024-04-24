@@ -10,7 +10,7 @@ Demetris
   - merged
 - Contributed to HoloNote overlay [PR](https://github.com/holoviz/holonote/pull/98#pullrequestreview-2011887988)
   - merged
-- Filed bokeh issue about maintain_focus note working [13827](https://github.com/bokeh/bokeh/issues/13827)
+- Filed bokeh issue about maintain_focus not working [13827](https://github.com/bokeh/bokeh/issues/13827)
   - assign to Mateusz?
 - Created mockup of 1D annotator GUI for holonote [#99](https://github.com/holoviz/holonote/issues/99)
 - Collected a set of holonote/panel issues, discussed with Simon
