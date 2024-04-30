@@ -1,3 +1,53 @@
+## 240430 HB4N CZI R5 dev sync
+Attendees: Demetris, Philipp, Andrew, Simon, Maxime, Mateusz, Jim
+
+Demetris
+- Working on public docs - to be made into HoloViz example Series of workflows, also a blog post
+  - Need to finish adding narrative text
+  - File various issues
+
+Simon
+- scale bar
+  - WIP
+- holonote 1D GUI
+  - WIP
+- minmax
+  - almost done
+
+Philipp
+- Take advantage of indexing optimization for wide dataframes with col per chan
+
+Maxime
+- Subcoord_y group-wise normalization
+  - merged
+  - TODO: add minimal docs or example to docstring
+- zoom by group
+  - merged
+  - TODO: improve when Bokeh supports contextual zooming
+- ylim + subcoordy
+  - merged
+  - TODO: Maxime open issue to track overlay/level zoom tools
+  - TODO: Maxime open issue for different icons for per-level zoom
+- Benchmarking (latency to display, interaction update) of small, medium, large multi-chan timeseries workflows
+  - no
+- expose subcoord_y in hvPlot
+  - no
+
+Mateusz
+- cursor-aware zoom tool
+  - WIP
+- box-like range selection in rangetool
+  - [WIP PR](https://github.com/bokeh/bokeh/pull/13855)
+  - configurable tap gesture
+- NEXT: 
+  - Look into maintain_focus issue: https://github.com/bokeh/bokeh/issues/13827
+- habndles PR incoming
+
+Andrew
+- Carbon plan released 0.2.0 with Andrew change to ndpyramid 
+- NEXT: review Demetris' large workflow notebook when it's ready for review
+- Streaming?
+
 ## 240423 HB4N CZI R5 dev sync
 Attendees: Demetris, Philipp, Andrew, Simon, Maxime, Mateusz, Jim
 
