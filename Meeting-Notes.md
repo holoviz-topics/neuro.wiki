@@ -1,3 +1,126 @@
+## 240528 HB4N CZI R5 dev sync
+Attendees: Demetris, Philipp, Andrew, Simon, Maxime, Mateusz, Jim
+
+Mateusz
+- [cursor-aware zoom tool](https://github.com/bokeh/bokeh/pull/13826)
+  - now optionally works on a group of renderers
+  - TODO: Ready for review. Simon, Maxime, Demetris
+- Box-like range selection in rangetool
+  - Final review of naming convention. done. to be merged.
+- [Box Handles PR](https://github.com/bokeh/bokeh/pull/13906)
+- Next: Maintain_focus issue: https://github.com/bokeh/bokeh/issues/13827
+- grouping tools in toolbar upcoming
+
+Philipp
+- Planning to finish up the [NDOverlay key for subcoord_y](https://github.com/holoviz/holoviews/pull/6209) tomorrow.
+  - Maxime is depending on this to get index support into hvPlot
+  - Still need to figure out how to support the grouping
+- Still working on taking advantage of indexing optimization for wide dataframes with col per chan
+  - TODO: For wide DF, Maxime will try to use the col name as the ['channel'] dim name and the label is the implied common vdim ['amplitude'].
+    - This should avoid having to make copies of the DF and allow for using the single-slice downsampling operations
+- subcoord-y + dmap + rangetoolink ([6010](https://github.com/holoviz/holoviews/issues/6010), [6136](https://github.com/holoviz/holoviews/issues/6136))
+  - no progress
+
+Maxime
+- Subcoord_y group-wise [normalization docs](https://github.com/holoviz/holoviews/pull/6243)
+  - TODO: Demetris review Maxime's PR
+- zoom by subcoord y group
+  - original PR merged
+  - opened issue (where) to customize zoom icons
+  - Mateusz is working on something to group tools which may be relevant (no PR yet)
+  - TODO: improve further when Bokeh supports [contextual zooming](https://github.com/bokeh/bokeh/pull/13826)
+- subcoord_y in hvPlot
+  - wip
+  - TODO: For wide DF, Maxime will try to use the col name as the ['channel'] dim name and the label is the implied common vdim ['amplitude'].
+    - This should avoid having to make copies of the DF and allow for using the single-slice downsampling operations
+- opened issue about creating ridge plot with hvPlot (out of CZI scope for now)
+- Benchmarking (latency to display, interaction update) of small, medium, large multi-chan timeseries workflows
+  - experimenting with ASV
+  - will open a new repo for benchmarking in holoviz-dev 
+
+Simon
+- scale bar
+  - Will include it into HoloViews 1.19
+  - Add toolbar to hide visibility, tests, logic, docs
+- [holonote 1D GUI](https://github.com/holoviz/holonote/pull/106)
+  - Last week: draft PR of tabulator sub widget
+  - TODO: Demetris to play around with it**
+- Reviewing Bokeh PRs
+
+Andrew
+- data pyramid approach
+  - Had Added a downscaling factor dependency on the channel number
+    - DR found it wasn't working for many channels
+  - Cannot load subset of channels because subcoord-y complicates the translation of viewport y range to channel 
+    - probably fine for now because often users would be slicing only in time anyway..
+  - Found some potential optimizations along with Philipp after the meeting. Confirmed bottleneck was the rendering, not loading.
+    - Will continue testing and optimizing the speed.
+  - Will need to sync with Philipp on https://github.com/holoviz/holoviews/pull/6247
+    - Mateusz: 'hold render' will manually control for batch rendering. Document hold may not be ideal because it will hold everything.
+    - TODO: Andrew investigate manual hold render.
+
+
+
+## 240521 HB4N CZI R5 dev sync
+Attendees: Demetris, Philipp, Andrew, Simon, Maxime, Mateusz, Jim
+
+Philipp
+- Planning to finish up the [NDOverlay key for subcoord_y](https://github.com/holoviz/holoviews/pull/6209) tomorrow.
+  - Maxime is depending on this to get index support into hvPlot
+  - Still need to figure out how to support the grouping
+- Still working on taking advantage of indexing optimization for wide dataframes with col per chan
+  - TODO: For wide DF, Maxime will try to use the col name as the ['channel'] dim name and the label is the implied common vdim ['amplitude'].
+    - This should avoid having to make copies of the DF and allow for using the single-slice downsampling operations
+- subcoord-y + dmap + rangetoolink ([6010](https://github.com/holoviz/holoviews/issues/6010), [6136](https://github.com/holoviz/holoviews/issues/6136))
+  - no progress
+
+Maxime
+- Subcoord_y group-wise [normalization docs](https://github.com/holoviz/holoviews/pull/6243)
+  - TODO: Demetris review Maxime's PR
+- zoom by subcoord y group
+  - original PR merged
+  - opened issue (where) to customize zoom icons
+  - Mateusz is working on something to group tools which may be relevant (no PR yet)
+  - TODO: improve further when Bokeh supports [contextual zooming](https://github.com/bokeh/bokeh/pull/13826)
+- subcoord_y in hvPlot
+  - wip
+- opened issue about creating ridge plot with hvPlot (out of CZI scope for now)
+- Benchmarking (latency to display, interaction update) of small, medium, large multi-chan timeseries workflows
+  - will work on this, this week
+
+Mateusz
+- [cursor-aware zoom tool]((https://github.com/bokeh/bokeh/pull/13826))
+  - Finishing up this week!
+  - Philipp added [clarification](https://github.com/bokeh/bokeh/issues/13728#issuecomment-2122968458) about the requirement for ANY intersection of a collection of renderers, which is not yet supported.
+- Box-like range selection in rangetool
+  - [WIP PR](https://github.com/bokeh/bokeh/pull/13855)
+  - configurable tap gesture is novel concept and opens up a lot of possibilities
+  - Final review needed?
+- PR for Handles for the rangetool is upcoming
+- NEXT: 
+  - Look into maintain_focus issue: https://github.com/bokeh/bokeh/issues/13827
+
+Demetris:
+- Working on public docs - to be made into HoloViz example Series of workflows, also a blog post
+  - revised to focus on the medium-sized workflow
+
+Simon
+- scale bar
+  - no progress
+- holonote 1D GUI
+  - WIP, scoped out the tabulator sub widget into PR
+- minmax
+  - merged
+
+Andrew
+- data pyramid approach
+  - Had Added a downscaling factor dependency on the channel number
+    - DR found it wasn't working for many channels
+  - Cannot load subset of channels because subcoord-y complicates the translation of viewport y range to channel 
+    - probably fine for now because often users would be slicing only in time anyway..
+  - Found some potential optimizations along with Philipp after the meeting. Confirmed bottleneck was the rendering, not loading.
+    - Will continue testing and optimizing the speed.
+
 ## 240430 HB4N CZI R5 dev sync
 Attendees: Demetris, Philipp, Andrew, Simon, Maxime, Mateusz, Jim
 
