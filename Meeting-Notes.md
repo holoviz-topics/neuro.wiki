@@ -1,9 +1,9 @@
 ## 240604
 
 Mateusz
-- Group hover tools
-- Maintain focus
-- Scale bar on subplot
+- [Group hover tools](https://github.com/bokeh/bokeh/issues/5497)
+- [Maintain focus](https://github.com/bokeh/bokeh/issues/13827)
+- [Scale bar on subplot](https://github.com/bokeh/bokeh/issues/13921)
 
 ## 240528 HB4N CZI R5 dev sync
 Attendees: Demetris, Philipp, Andrew, Simon, Maxime, Mateusz, Jim
