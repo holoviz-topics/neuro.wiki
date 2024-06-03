@@ -1,3 +1,10 @@
+## 240604
+
+Mateusz
+- Group hover tools
+- Maintain focus
+- Scale bar on subplot
+
 ## 240528 HB4N CZI R5 dev sync
 Attendees: Demetris, Philipp, Andrew, Simon, Maxime, Mateusz, Jim
 
