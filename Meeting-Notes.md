@@ -1,9 +1,57 @@
-## 240604
+## 240604 HB4N CZI R5 dev sync
+Attendees: Demetris, Philipp, Andrew, Simon, Maxime, Mateusz
+
+Andrew
+- Tested out Philipp's y-range PR 
+  - TODO: Philipp and Andrew sync on zoom in issue..
+- data pyramid approach
+  - Will need to sync with Philipp on https://github.com/holoviz/holoviews/pull/6247
+    - Posted a video with manual holding the render
+    - TODO: check if still only works in standalone app, not notebook
+    - TODO: Demetris check the video and updated approach 
+ 
+Maxime
+- Subcoord_y group-wise [normalization docs](https://github.com/holoviz/holoviews/pull/6243)
+  - Demetris reviewed and contributed
+  - Merged
+- zoom by subcoord y group
+  - reviewing [contextual zooming](https://github.com/bokeh/bokeh/pull/13826)
+  - testing out a proxies approach to merge into groups
+    - Mateusz: proxy approach won't work.. 
+- subcoord_y in hvPlot
+  - Seems to work https://github.com/holoviz/hvplot/pull/1350
+  - But when printing the ndoverlay, the vdim is not a value label.. it's the label of the last element in the ndoverlay
+- Benchmarking (latency to display, interaction update) of small, medium, large multi-chan timeseries workflows
+  - nothing yet
+
+Simon
+- scale bar
+  - Will include it into HoloViews 1.19
+  - Demetris contributed to docs
+- [holonote 1D GUI](https://github.com/holoviz/holonote/pull/106)
+  - Demetris reviewed and added suggestions
+  - TODO: check that additions sync
+
+Philipp
+- [NDOverlay key for subcoord_y](https://github.com/holoviz/holoviews/pull/6209) tomorrow
+  - Need to add tests
+- subcoord-y + dmap + rangetoolink ([6010](https://github.com/holoviz/holoviews/issues/6010), [6136](https://github.com/holoviz/holoviews/issues/6136))
+  - opened PR
+  - will sync with Andrew
+  - Demetris will take a look https://github.com/holoviz/holoviews/pull/6256
 
 Mateusz
+- TODO: look at Maxime's code posted on slack
 - [Group hover tools](https://github.com/bokeh/bokeh/issues/5497)
+  - WIP
 - [Maintain focus](https://github.com/bokeh/bokeh/issues/13827)
+  - Will look at
 - [Scale bar on subplot](https://github.com/bokeh/bokeh/issues/13921)
+- [cursor-aware zoom tool](https://github.com/bokeh/bokeh/pull/13826)
+  - TODO: Ready for review. Simon, Maxime, Demetris
+- [Box Handles PR](https://github.com/bokeh/bokeh/pull/13906)
+ - Ready for review
+
 
 ## 240528 HB4N CZI R5 dev sync
 Attendees: Demetris, Philipp, Andrew, Simon, Maxime, Mateusz, Jim
