@@ -1,10 +1,73 @@
+## 240618 HB4N CZI R5 dev sync
+Attendees: Demetris, Philipp, Simon, Maxime, Jim
+
+Mateusz
+- [cursor-aware zoom tool](https://github.com/bokeh/bokeh/pull/13826)
+  - merged
+- [Box Handles PR](https://github.com/bokeh/bokeh/pull/13906)
+ - Ready for review
+- [Group hover tools](https://github.com/bokeh/bokeh/issues/5497)
+  - PR?
+- [Maintain focus](https://github.com/bokeh/bokeh/issues/13827)
+  - ?
+- [Scale bar on subplot](https://github.com/bokeh/bokeh/issues/13921)
+  - ?
+- Bokeh 3.6 target date?
+
+Demetris
+- Presented Multi-chan timeseries (med and large version) and neuroglancer workflows at CZI meeting
+- Tested new HoloViews and filed some issues/feedback
+- Tested data pyramid in both standalone and notebook
+- Updated repo Readme
+- Reviewing PRs
+- TODO: continue testing [start_gesture](https://github.com/bokeh/bokeh/pull/13855) for Bokeh Range Tool, and open issue in HoloViews to support tap behavior by default for source plots for RangeToolLink
+- TODO: Work on remaining public docs workflows
+- TODO: Scope remaining tasks and hours for Q3, including a sprint
+- TODO: Demetris test larger datasets on medium approach to multi-chan ts workflow approach
+
+Andrew
+- data pyramid
+  - Original [hold render PR](https://github.com/holoviz/holoviews/pull/6247) superseded by [6265] (https://github.com/holoviz/holoviews/pull/6265)
+  - Zoom issue resolved
+
+Philipp
+- New [hold render PR](https://github.com/holoviz/holoviews/pull/6265) merged. Useful for any overlay, especially subcoord_y with many lines.
+- Made Dim.label the source of truth for dim identity PR [6262](https://github.com/holoviz/holoviews/pull/6262)
+- Reviewed hvPlot wide datasets [1350](https://github.com/holoviz/hvplot/pull/1350)
+- subcoord-y + dmap + rangetoolink ([6010](https://github.com/holoviz/holoviews/issues/6010), [6136](https://github.com/holoviz/holoviews/issues/6136))
+  - [PR merged](Ensure Range streams and RangeToolLink respect subcoordinate axis range #6256)
+- [NDOverlay key for subcoord_y](https://github.com/holoviz/holoviews/pull/6209)
+  - Merged but issues remain (****TODO: Demetris test if still an issue)
+- subcoordinate_group PR https://github.com/holoviz/holoviews/pull/6270
+  - Shelved
+
+Maxime
+- zoom by subcoord_y group
+  - [hit-tested group-wise wheel zoom PR](https://github.com/holoviz/holoviews/pull/6277) WIP
+  - browser-memory limited zooming latency
+  - ready for review (wait for Bokeh 3.5 release)
+- zoom tool icon
+- [hvPlot handling of wide datasets (subcoord_y)](https://github.com/holoviz/hvplot/pull/1350)
+  - Ready to merge. Yes, very soon. Also, related to pinning HoloViews.
+- Benchmarking (latency to display, interaction update) of small, medium, large multi-chan timeseries workflows
+  - Nothing to report
+- on radar, low priority: custom zoom tool ixons https://github.com/holoviz/holoviews/issues/6241
+- hvPlot Subcoordinate_y: https://github.com/holoviz/hvplot/issues/1160, https://github.com/holoviz/hvplot/issues/1342
+
+Simon
+- Reviewed Bokeh [13826](https://github.com/bokeh/bokeh/pull/13826)
+- [holonote 1D GUI](https://github.com/holoviz/holonote/issues/99)
+  - [Tabulator App](https://github.com/holoviz/holonote/pull/106)
+
+
+
 ## 240604 HB4N CZI R5 dev sync
 Attendees: Demetris, Philipp, Andrew, Simon, Maxime, Mateusz
 
 Andrew
 - Tested out Philipp's y-range PR 
   - TODO: Philipp and Andrew sync on zoom in issue..
-- data pyramid approach
+- Data pyramid approach
   - Will need to sync with Philipp on https://github.com/holoviz/holoviews/pull/6247
     - Posted a video with manual holding the render
     - TODO: check if still only works in standalone app, not notebook
