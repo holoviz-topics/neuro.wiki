@@ -1,8 +1,8 @@
 ## 240625 HB4N CZI R5 dev sync
 
-### Remaining Initiative Tasks
+### Remaining Initiatives
 
-#### Deliverable 3 - Multi-Chan Timeseries
+#### **Deliverable 3 - Multi-Chan Timeseries**
 - Multi-chan TS in hvPlot
   - `subcoordinate_y` into hvPlot API [hvPlot #1160](https://github.com/holoviz/hvplot/issues/1160)
   - remove calls to `.reset_index` [hvPlot #1292](https://github.com/holoviz/hvplot/issues/1292)
@@ -21,7 +21,7 @@
 - Hit-tested group-wise zoom tool
   - Support hit-tested group-wise wheel zoom renderers for subcoordinate_y [HoloViews #6268](https://github.com/holoviz/holoviews/issues/6268) (Maxime)
 
-#### Deliverable 4 - Large Images (including deep image stacks)
+#### **Deliverable 4 - Large Images (including deep image stacks)**
 
 - Efficiently navigating deep image stack
   - Old but relevant discussion/issue [Datashader #478](https://github.com/holoviz/datashader/issues/478)
@@ -29,7 +29,7 @@
 Lower priority:
 - Share specific axes across plots [HoloViews 5801](https://github.com/holoviz/holoviews/issues/5801)
 
-#### Deliverable 5 - Range Annotations (holonote and scale bars)
+#### **Deliverable 5 - Range Annotations (holonote and scale bars)**
 
 - 1D Annotation GUI [Holonote #99](https://github.com/holoviz/holonote/issues/99)
   - [Tabulator widget #106](https://github.com/holoviz/holonote/pull/106)
@@ -39,14 +39,24 @@ Lower priority:
   - Attach ScaleBar to subcoordinate axis [HoloViews #6292](https://github.com/holoviz/holoviews/issues/6292)
   - Attach scalebar to subplot range [Bokeh 13921](https://github.com/bokeh/bokeh/issues/13921)
 
+#### **Deliverable 6-7 - Streaming**
+  - streaming times series workflow extension (D6)
+  - streaming images with overlays workflow (D7)
+  - Stream-following reset after pan and then reset (tool)
+
+#### **Deliverable 8 - Public-facing docs**
+  - Many waveform snippets (DR)
+  - multi-chan timeseries (DR)
+  - deep image stack (DR)
+  - large image navigation (neuroglancer nb) (DR)
+  - spike raster (DR)
+  - streaming timeseries, streaming images with overlays (DR)
 
 
-
-### Individual tasks and updates:
+### Other updates:
 
 Maxime
 - Pause billing on the benchmarking initiative [neuro #90](https://github.com/holoviz-topics/neuro/issues/90)
-- Support hit-tested group-wise wheel zoom renderers for subcoordinate_y [HoloViews #6268](https://github.com/holoviz/holoviews/issues/6268)
 
 
 
