@@ -9,16 +9,13 @@
     - "Unlikely to make a big impact on its own"
   - _map_data being called too often [Bokeh #4967](https://github.com/bokeh/bokeh/issues/4967)
 
-- Benchmarking tools (Pause billing?)
+- Benchmarking (Pause billing?)
 
 #### **Deliverable 3 - Multi-Chan Timeseries**
 - Multi-chan TS in hvPlot
   - `subcoordinate_y` into hvPlot API [hvPlot #1160](https://github.com/holoviz/hvplot/issues/1160)
   - remove calls to `.reset_index` [hvPlot #1292](https://github.com/holoviz/hvplot/issues/1292)
   - Optimize handling of wide datasets [hvPlot #1350](https://github.com/holoviz/hvplot/pull/1350)
-
-- Scale bar for multi-group subcoordinate_y plot
-  - Attach ScaleBar to subplot range. [Bokeh #13921](https://github.com/bokeh/bokeh/issues/13921)
 
 - Zoom enhancements for subcoordinate-Y plots
   - Lack of range expansion when there remains unbounded directions, even when maintain_focus=False [Bokeh #13827](https://github.com/bokeh/bokeh/issues/13827)
@@ -33,8 +30,7 @@
 - Efficiently navigating deep image stack
   - Old but relevant discussion/issue [Datashader #478](https://github.com/holoviz/datashader/issues/478)
 
-Lower priority:
-- Share specific axes across plots [HoloViews 5801](https://github.com/holoviz/holoviews/issues/5801)
+- Specify shared axes across plots [HoloViews 5801](https://github.com/holoviz/holoviews/issues/5801)
 
 #### **Deliverable 5 - Range Annotations (holonote and scale bars)**
 
