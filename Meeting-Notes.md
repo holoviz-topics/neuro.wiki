@@ -1,6 +1,8 @@
 ## 240625 HB4N CZI R5 dev sync
 
-Remaining initiatives
+### Remaining Initiative Tasks
+
+#### Deliverable 3 - Multi-Chan Timeseries
 - Multi-chan TS in hvPlot
   - `subcoordinate_y` into hvPlot API [hvPlot #1160](https://github.com/holoviz/hvplot/issues/1160)
   - remove calls to `.reset_index` [hvPlot #1292](https://github.com/holoviz/hvplot/issues/1292)
@@ -10,10 +12,41 @@ Remaining initiatives
     - "Unlikely to make a big impact on its own"
   - _map_data being called too often [Bokeh #4967](https://github.com/bokeh/bokeh/issues/4967)
 
+- Scale bar for multi-group subcoordinate_y plot
+  - Attach ScaleBar to subplot range. [Bokeh #13921](https://github.com/bokeh/bokeh/issues/13921)
 
+- Zoom out in expandable (non-constrained) Range direction
+  - Lack of range expansion when there remains unbounded directions, even when maintain_focus=False [Bokeh #13827](https://github.com/bokeh/bokeh/issues/13827)
+
+- Hit-tested group-wise zoom tool
+  - Support hit-tested group-wise wheel zoom renderers for subcoordinate_y [HoloViews #6268](https://github.com/holoviz/holoviews/issues/6268) (Maxime)
+
+#### Deliverable 4 - Large Images (including deep image stacks)
+
+- Efficiently navigating deep image stack
+  - Old but relevant discussion/issue [Datashader #478](https://github.com/holoviz/datashader/issues/478)
+
+Lower priority:
+- Share specific axes across plots [HoloViews 5801](https://github.com/holoviz/holoviews/issues/5801)
+
+#### Deliverable 5 - Range Annotations (holonote and scale bars)
+
+- 1D Annotation GUI [Holonote #99](https://github.com/holoviz/holonote/issues/99)
+  - [Tabulator widget #106](https://github.com/holoviz/holonote/pull/106)
+  - Batch select and link to action (e.g. rename category, delete entire category)
+
+- Scale Bars on subplots
+  - Attach ScaleBar to subcoordinate axis [HoloViews #6292](https://github.com/holoviz/holoviews/issues/6292)
+  - Attach scalebar to subplot range [Bokeh 13921](https://github.com/bokeh/bokeh/issues/13921)
+
+
+
+
+### Individual tasks and updates:
 
 Maxime
-- Pause billing on the benchmarking initiative
+- Pause billing on the benchmarking initiative [neuro #90](https://github.com/holoviz-topics/neuro/issues/90)
+- Support hit-tested group-wise wheel zoom renderers for subcoordinate_y [HoloViews #6268](https://github.com/holoviz/holoviews/issues/6268)
 
 
 
