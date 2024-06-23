@@ -5,6 +5,12 @@ Remaining initiatives
   - `subcoordinate_y` into hvPlot API [hvPlot #1160](https://github.com/holoviz/hvplot/issues/1160)
   - remove calls to `.reset_index` [hvPlot #1292](https://github.com/holoviz/hvplot/issues/1292)
 
+- Bokeh performance improvements (DROP?)
+  - Optimize code paths involving data array indices [Bokeh 13562[(https://github.com/bokeh/bokeh/pull/13562)
+    - "Unlikely to make a big impact on its own"
+  - _map_data being called too often [Bokeh #4967](https://github.com/bokeh/bokeh/issues/4967)
+
+
 
 Maxime
 - Pause billing on the benchmarking initiative
