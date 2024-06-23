@@ -2,24 +2,31 @@
 
 ### Remaining Initiatives
 
-#### **Deliverable 3 - Multi-Chan Timeseries**
-- Multi-chan TS in hvPlot
-  - `subcoordinate_y` into hvPlot API [hvPlot #1160](https://github.com/holoviz/hvplot/issues/1160)
-  - remove calls to `.reset_index` [hvPlot #1292](https://github.com/holoviz/hvplot/issues/1292)
+#### Deliverables 1-2 - Bokeh Performance and Benchmarking
 
-- Bokeh performance improvements (DROP?)
+- Bokeh performance improvements (Pause billing?)
   - Optimize code paths involving data array indices [Bokeh 13562[(https://github.com/bokeh/bokeh/pull/13562)
     - "Unlikely to make a big impact on its own"
   - _map_data being called too often [Bokeh #4967](https://github.com/bokeh/bokeh/issues/4967)
 
+- Benchmarking tools (Pause billing?)
+
+#### **Deliverable 3 - Multi-Chan Timeseries**
+- Multi-chan TS in hvPlot
+  - `subcoordinate_y` into hvPlot API [hvPlot #1160](https://github.com/holoviz/hvplot/issues/1160)
+  - remove calls to `.reset_index` [hvPlot #1292](https://github.com/holoviz/hvplot/issues/1292)
+  - Optimize handling of wide datasets [hvPlot #1350](https://github.com/holoviz/hvplot/pull/1350)
+
 - Scale bar for multi-group subcoordinate_y plot
   - Attach ScaleBar to subplot range. [Bokeh #13921](https://github.com/bokeh/bokeh/issues/13921)
 
-- Zoom out in expandable (non-constrained) Range direction
+- Zoom enhancements for subcoordinate-Y plots
   - Lack of range expansion when there remains unbounded directions, even when maintain_focus=False [Bokeh #13827](https://github.com/bokeh/bokeh/issues/13827)
-
-- Hit-tested group-wise zoom tool
   - Support hit-tested group-wise wheel zoom renderers for subcoordinate_y [HoloViews #6268](https://github.com/holoviz/holoviews/issues/6268) (Maxime)
+  - Customize zoom icons for subcoordinate-y plots [HoloViews #6241](https://github.com/holoviz/holoviews/issues/6241)
+
+- Hover tooltips
+  - Group or hide hover tools in Bokeh toolbar [HoloViews #6252](https://github.com/holoviz/holoviews/issues/6252)
 
 #### **Deliverable 4 - Large Images (including deep image stacks)**
 
@@ -51,12 +58,14 @@ Lower priority:
   - large image navigation (neuroglancer nb) (DR)
   - spike raster (DR)
   - streaming timeseries, streaming images with overlays (DR)
+  - Public-facing website (DR and ML - Improve Examples website with page for Neuro category)
 
 
 ### Other updates:
 
 Maxime
 - Pause billing on the benchmarking initiative [neuro #90](https://github.com/holoviz-topics/neuro/issues/90)
+- Public-facing website (DR and ML - Improve Examples website with page for Neuro category)
 
 
 
