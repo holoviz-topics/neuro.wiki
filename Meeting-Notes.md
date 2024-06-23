@@ -1,3 +1,18 @@
+## 240625 HB4N CZI R5 dev sync
+
+Remaining initiatives
+- Multi-chan TS in hvPlot
+  - `subcoordinate_y` into hvPlot API [hvPlot #1160](https://github.com/holoviz/hvplot/issues/1160)
+  - remove calls to `.reset_index` [hvPlot #1292](https://github.com/holoviz/hvplot/issues/1292)
+
+
+Maxime
+- Pause billing on the benchmarking initiative
+
+
+
+
+
 ## 240618 HB4N CZI R5 dev sync
 Attendees: Demetris, Philipp, Simon, Maxime, Jim
 
