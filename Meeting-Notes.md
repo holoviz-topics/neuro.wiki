@@ -1,4 +1,5 @@
 ## 240625 HB4N CZI R5 dev sync
+Attendees: Demetris, Philipp, Simon
 
 ### Remaining Initiatives
 
@@ -8,7 +9,6 @@
   - Optimize code paths involving data array indices [Bokeh 13562[(https://github.com/bokeh/bokeh/pull/13562)
     - "Unlikely to make a big impact on its own"
   - _map_data being called too often [Bokeh #4967](https://github.com/bokeh/bokeh/issues/4967)
-
 - Benchmarking (Pause billing?)
 
 #### **Deliverable 3 - Multi-Chan Timeseries**
@@ -24,6 +24,7 @@
 
 - Hover tooltips
   - Group or hide hover tools in Bokeh toolbar [HoloViews #6252](https://github.com/holoviz/holoviews/issues/6252)
+    - Simon started playing with this (applying group_tools on overlays) but didn't seem to work yet.
 
 #### **Deliverable 4 - Large Images (including deep image stacks)**
 
@@ -77,7 +78,6 @@ Simon
     - Target deadline?
 - 2D annotation: work with Demetris to scope remaining issues and workflow
 
-
 Mateusz
 - [Box Handles PR](https://github.com/bokeh/bokeh/pull/13906)
  - Merged
@@ -95,9 +95,10 @@ Demetris
 - Working on remaining public docs workflows
   - Deep image stack needs attention  https://github.com/holoviz-topics/neuro/pull/98
 - TODO: Demetris test larger datasets on medium approach to multi-chan ts workflow approach
+- TODO: solicit feedback from collaborators
 
 Philipp
-
+- Might work on (Stream-following reset) (and/or Simon)
 
 
 ## 240618 HB4N CZI R5 dev sync
