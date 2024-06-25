@@ -38,6 +38,8 @@
   - [Tabulator widget #106](https://github.com/holoviz/holonote/pull/106)
   - Batch select and link to action (e.g. rename category, delete entire category)
 
+- 2D Annotation
+
 - Scale Bars on subplots
   - Attach ScaleBar to subcoordinate axis [HoloViews #6292](https://github.com/holoviz/holoviews/issues/6292)
   - Attach scalebar to subplot range [Bokeh 13921](https://github.com/bokeh/bokeh/issues/13921)
