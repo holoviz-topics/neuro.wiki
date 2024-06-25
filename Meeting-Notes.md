@@ -62,10 +62,41 @@
 ### Other updates:
 
 Maxime
+- zoom by subcoord_y group. [hit-tested group-wise wheel zoom PR](https://github.com/holoviz/holoviews/pull/6277) WIP
+  - ready for review (waiting for Bokeh 3.5 release)
+- [hvPlot handling of wide datasets (subcoord_y)](https://github.com/holoviz/hvplot/pull/1350)
+  - Ready to merge?
+- on radar, low priority: custom zoom tool ixons https://github.com/holoviz/holoviews/issues/6241
+- hvPlot Subcoordinate_y: https://github.com/holoviz/hvplot/issues/1160, https://github.com/holoviz/hvplot/issues/1342
 - Pause billing on the benchmarking initiative [neuro #90](https://github.com/holoviz-topics/neuro/issues/90)
-- Public-facing website (DR and ML - Improve Examples website with page for Neuro category)
+- Maybe some time helping with public-facing website (DR and ML - Improve Examples website with page for Neuro category)
+
+Simon
+- [holonote 1D GUI](https://github.com/holoviz/holonote/issues/99)
+  - [Tabulator App](https://github.com/holoviz/holonote/pull/106)
+    - Target deadline?
+- 2D annotation: work with Demetris to scope remaining issues and workflow
 
 
+Mateusz
+- [Box Handles PR](https://github.com/bokeh/bokeh/pull/13906)
+ - Merged
+- [Group hover tools](https://github.com/bokeh/bokeh/issues/5497)
+  - ?
+- [Maintain focus](https://github.com/bokeh/bokeh/issues/13827)
+  - ?
+- [Scale bar on subplot](https://github.com/bokeh/bokeh/issues/13921)
+  - ?
+
+Demetris
+- Scoping remaining tasks
+- Tested [start_gesture](https://github.com/bokeh/bokeh/pull/13855) for Bokeh Range Tool
+- TODO: open issue in HoloViews to support tap behavior by default for source plots for RangeToolLink
+- Working on remaining public docs workflows
+  - Deep image stack needs attention  https://github.com/holoviz-topics/neuro/pull/98
+- TODO: Demetris test larger datasets on medium approach to multi-chan ts workflow approach
+
+Philipp
 
 
 
