@@ -19,6 +19,10 @@ Attendees: Demetris, Maxime, Simon, Andrew, Mateusz
   - Attach scalebar to subplot range [Bokeh 13921](https://github.com/bokeh/bokeh/issues/13921)
 - Zoom enhancements for subcoordinate-Y plots
   - Lack of range expansion when there remains unbounded directions, even when maintain_focus=False [Bokeh #13827](https://github.com/bokeh/bokeh/issues/13827)
+- Bokeh performance improvement (OSS time - Do not bill to CZI)
+  - Optimize code paths involving data array indices [Bokeh 13562](https://github.com/bokeh/bokeh/pull/13562)
+"Unlikely to make a big impact on its own" - Mateusz
+  - _map_data being called too often [Bokeh #4967](https://github.com/bokeh/bokeh/issues/4967)
 
 #### Simon
 - HoloNote Annotions
