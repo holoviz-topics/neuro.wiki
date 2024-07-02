@@ -34,6 +34,8 @@ Attendees: Demetris, Maxime, Simon, Andrew, Mateusz
   - Attach ScaleBar to subcoordinate axis [HoloViews #6292](https://github.com/holoviz/holoviews/issues/6292)
 
 #### Demetris
+- Rough benchmarking
+  - Getting a couple before/after estimated numbers to report
 - HoloNote Annotions
   - handle empty PR
   - visibility GUI from empty with groupby PR
@@ -47,6 +49,11 @@ Attendees: Demetris, Maxime, Simon, Andrew, Mateusz
   - spike raster
   - streaming timeseries, streaming images with overlays
   - Public-facing website (DR and ML - Improve Examples website with page for Neuro category)
+- PM 
+  - File issues
+  - update project board and hours spreadsheet
+  - Collaborator comms
+  - Start Collect content for final report 
 
 #### Philipp
 - Streaming
