@@ -1,3 +1,53 @@
+## 240702 HB4N CZI R5 dev sync
+Attendees: Demetris, Maxime, Simon, Andrew, Mateusz
+
+### July priorities:
+#### Maxime:
+- Zoom enhancements for subcoordinate-Y plots
+  - zoom by subcoord_y group. [hit-tested group-wise wheel zoom PR](https://github.com/holoviz/holoviews/pull/6277) WIP
+    - ready for review (waiting for Bokeh 3.5 release)
+- Multi-chan TS in hvPlot
+    - Optimize handling of wide datasets [hvPlot #1350](https://github.com/holoviz/hvplot/pull/1350)
+      - Ready to merge?
+    - `subcoordinate_y` into hvPlot API [hvPlot #1160](https://github.com/holoviz/hvplot/issues/1160) , https://github.com/holoviz/hvplot/issues/1342
+    - remove calls to `.reset_index` [hvPlot #1292](https://github.com/holoviz/hvplot/issues/1292)
+- Docs:
+  - Public-facing website (DR and ML - Improve Examples website with page for Neuro category)
+
+#### Mateusz:
+- Scale Bars on subplots
+  - Attach scalebar to subplot range [Bokeh 13921](https://github.com/bokeh/bokeh/issues/13921)
+- Zoom enhancements for subcoordinate-Y plots
+  - Lack of range expansion when there remains unbounded directions, even when maintain_focus=False [Bokeh #13827](https://github.com/bokeh/bokeh/issues/13827)
+
+#### Simon
+- HoloNote Annotions
+  - 1D Annotation GUI [Holonote #99](https://github.com/holoviz/holonote/issues/99)
+    - [Tabulator widget #106](https://github.com/holoviz/holonote/pull/106)
+    - Batch select and link to action (e.g. rename category, delete entire category)
+  - 2D Annotation
+- Scale Bars on subplots
+  - Attach ScaleBar to subcoordinate axis [HoloViews #6292](https://github.com/holoviz/holoviews/issues/6292)
+
+#### Demetris
+- HoloNote Annotions
+  - handle empty PR
+  - visibility GUI from empty with groupby PR
+- Streaming
+  - baseline workflow
+- Public facing docs
+  - Many waveform snippets
+  - multi-chan timeseries
+  - deep image stack
+  - large image navigation (neuroglancer nb)
+  - spike raster
+  - streaming timeseries, streaming images with overlays
+  - Public-facing website (DR and ML - Improve Examples website with page for Neuro category)
+
+#### Philipp
+- Streaming
+  - Stream-following reset after pan and then reset
+
 ## 240625 HB4N CZI R5 dev sync
 Attendees: Demetris, Philipp, Simon
 
@@ -5,11 +55,11 @@ Attendees: Demetris, Philipp, Simon
 
 #### Deliverables 1-2 - Bokeh Performance and Benchmarking
 
-- Bokeh performance improvements (Pause billing?)
+- Bokeh performance improvements (Pause billing)
   - Optimize code paths involving data array indices [Bokeh 13562[(https://github.com/bokeh/bokeh/pull/13562)
     - "Unlikely to make a big impact on its own"
   - _map_data being called too often [Bokeh #4967](https://github.com/bokeh/bokeh/issues/4967)
-- Benchmarking (Pause billing?)
+- Benchmarking (Pause billing)
 
 #### **Deliverable 3 - Multi-Chan Timeseries**
 - Multi-chan TS in hvPlot
