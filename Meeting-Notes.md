@@ -1,5 +1,5 @@
 ## 240702 HB4N CZI R5 dev sync
-Attendees: Demetris, Maxime, Simon, Andrew, Mateusz
+Attendees: Demetris, Maxime, Simon
 
 ### July priorities:
 #### Maxime:
@@ -33,6 +33,10 @@ Attendees: Demetris, Maxime, Simon, Andrew, Mateusz
 - Scale Bars on subplots
   - Attach ScaleBar to subcoordinate axis [HoloViews #6292](https://github.com/holoviz/holoviews/issues/6292)
 
+#### Philipp
+- Streaming
+  - Stream-following reset after pan and then reset
+
 #### Demetris
 - Rough benchmarking
   - Getting a couple before/after estimated numbers to report
@@ -54,10 +58,6 @@ Attendees: Demetris, Maxime, Simon, Andrew, Mateusz
   - update project board and hours spreadsheet
   - Collaborator comms
   - Start Collect content for final report 
-
-#### Philipp
-- Streaming
-  - Stream-following reset after pan and then reset
 
 ## 240625 HB4N CZI R5 dev sync
 Attendees: Demetris, Philipp, Simon
