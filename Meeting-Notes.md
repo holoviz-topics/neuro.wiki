@@ -2,14 +2,17 @@
 Attendees: Demetris, Philipp, Mateusz
 
 #### Philipp
-- Streaming
-  - Stream-following reset after pan and then reset
+- Streaming performance
+  - MERGED: De-parameterize the options Keywords objects [HoloViews #6314](https://github.com/holoviz/holoviews/pull/6314)
+  - MERGED: Freeze models while updating plot(s) [HoloViews #6315](https://github.com/holoviz/holoviews/pull/6315)
+- Streaming timeseries
+  - WIP: Stream-following behavior [HoloViews #5318](https://github.com/holoviz/holoviews/pull/6318)
 
 #### Mateusz:
 - Scale Bars on subplots
-  - Attach scalebar to subplot range [Bokeh 13921](https://github.com/bokeh/bokeh/issues/13921)
+  - STATUS?: Attach scalebar to subplot range [Bokeh 13921](https://github.com/bokeh/bokeh/issues/13921)
 - Zoom enhancements for subcoordinate-Y plots
-  - Lack of range expansion when there remains unbounded directions, even when maintain_focus=False [Bokeh #13827](https://github.com/bokeh/bokeh/issues/13827)
+  - STATUS?: Lack of range expansion when there remains unbounded directions, even when maintain_focus=False [Bokeh #13827](https://github.com/bokeh/bokeh/issues/13827)
 - Bokeh performance improvement (**Do not bill to CZI**)
   - Optimize code paths involving data array indices [Bokeh 13562](https://github.com/bokeh/bokeh/pull/13562)
 "Unlikely to make a big impact on its own" - Mateusz
@@ -17,26 +20,24 @@ Attendees: Demetris, Philipp, Mateusz
 
 #### Maxime:
 - Zoom enhancements for subcoordinate-Y plots
-  - zoom by subcoord_y group. [hit-tested group-wise wheel zoom PR](https://github.com/holoviz/holoviews/pull/6277)
-    - ready for review???
+  - WAITING ON REVIEW?: zoom by subcoord_y group. [hit-tested group-wise wheel zoom PR](https://github.com/holoviz/holoviews/pull/6277)
 - Multi-chan TS in hvPlot
-    - Optimize handling of wide datasets [hvPlot #1350](https://github.com/holoviz/hvplot/pull/1350)
-      - Ready to merge?
-    - `subcoordinate_y` into hvPlot API [hvPlot #1160](https://github.com/holoviz/hvplot/issues/1160) , https://github.com/holoviz/hvplot/issues/1342
-    - remove calls to `.reset_index` [hvPlot #1292](https://github.com/holoviz/hvplot/issues/1292)
-       - WIP
+    - MERGE?: Optimize handling of wide datasets [hvPlot #1350](https://github.com/holoviz/hvplot/pull/1350)
+    - STATUS?: `subcoordinate_y` into hvPlot API [hvPlot #1160](https://github.com/holoviz/hvplot/issues/1160) https://github.com/holoviz/hvplot/issues/1342
+    - WIP: remove calls to `.reset_index` [hvPlot #1292](https://github.com/holoviz/hvplot/issues/1292)
 - Docs:
-  - Public-facing website (DR and ML - Improve Examples website with page for Neuro category)
+  - TODO: Public-facing website (DR and ML - Improve Examples website with page for Neuro category)
 
 #### Simon
 - HoloNote Annotions
-  - 1D Annotation GUI [Holonote #99](https://github.com/holoviz/holonote/issues/99)
-    - [Tabulator widget #106](https://github.com/holoviz/holonote/pull/106)
+  - WIP: 1D Annotation GUI [Holonote #99](https://github.com/holoviz/holonote/issues/99)
+    - MERGED: [Tabulator widget #106](https://github.com/holoviz/holonote/pull/106)
       - initial PR merged. Will make further improvements in another PR:
-        - Batch select and link to action (e.g. rename category, delete entire category)
+        - e.g. Batch select and link to action (e.g. rename category, delete entire category)
   - 2D Annotation
+    - TODO: DR keep testing 2D annotator and file bugs issues for Simon
 - Scale Bars on subplots
-  - Attach ScaleBar to subcoordinate axis [HoloViews #6292](https://github.com/holoviz/holoviews/issues/6292)
+  - BLOCKED: Attach ScaleBar to subcoordinate axis [HoloViews #6292](https://github.com/holoviz/holoviews/issues/6292)
     - Waiting on [Bokeh 13921](https://github.com/bokeh/bokeh/issues/13921)
 
 #### Demetris
@@ -46,6 +47,7 @@ Attendees: Demetris, Philipp, Mateusz
   - MERGED: handle empty indicator when groupby is set [HoloNote #118](https://github.com/holoviz/holonote/pull/118): MERGED
   - WIP: visibility GUI sync updates PR
   - TODO: file issue about remaining AnnotationTable GUI requirements
+  - TODO: DR keep testing 2D annotator and file bugs issues for Simon
 - Streaming
   - DONE: baseline workflow [Neuro #100](https://github.com/holoviz-topics/neuro/pull/100)
 - Public facing docs
@@ -60,7 +62,6 @@ Attendees: Demetris, Philipp, Mateusz
   - File issues
   - update project board and hours spreadsheet
   - Collaborator comms
-  - Start Collect content for final report 
 
 
 ## 240702 HB4N CZI R5 dev sync
