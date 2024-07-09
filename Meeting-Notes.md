@@ -1,3 +1,68 @@
+## 240709 HB4N CZI R5 dev sync
+Attendees: Demetris, Philipp, Mateusz
+
+#### Philipp
+- Streaming
+  - Stream-following reset after pan and then reset
+
+#### Mateusz:
+- Scale Bars on subplots
+  - Attach scalebar to subplot range [Bokeh 13921](https://github.com/bokeh/bokeh/issues/13921)
+- Zoom enhancements for subcoordinate-Y plots
+  - Lack of range expansion when there remains unbounded directions, even when maintain_focus=False [Bokeh #13827](https://github.com/bokeh/bokeh/issues/13827)
+- Bokeh performance improvement (**Do not bill to CZI**)
+  - Optimize code paths involving data array indices [Bokeh 13562](https://github.com/bokeh/bokeh/pull/13562)
+"Unlikely to make a big impact on its own" - Mateusz
+  - _map_data being called too often [Bokeh #4967](https://github.com/bokeh/bokeh/issues/4967)
+
+#### Maxime:
+- Zoom enhancements for subcoordinate-Y plots
+  - zoom by subcoord_y group. [hit-tested group-wise wheel zoom PR](https://github.com/holoviz/holoviews/pull/6277)
+    - ready for review???
+- Multi-chan TS in hvPlot
+    - Optimize handling of wide datasets [hvPlot #1350](https://github.com/holoviz/hvplot/pull/1350)
+      - Ready to merge?
+    - `subcoordinate_y` into hvPlot API [hvPlot #1160](https://github.com/holoviz/hvplot/issues/1160) , https://github.com/holoviz/hvplot/issues/1342
+    - remove calls to `.reset_index` [hvPlot #1292](https://github.com/holoviz/hvplot/issues/1292)
+       - WIP
+- Docs:
+  - Public-facing website (DR and ML - Improve Examples website with page for Neuro category)
+
+#### Simon
+- HoloNote Annotions
+  - 1D Annotation GUI [Holonote #99](https://github.com/holoviz/holonote/issues/99)
+    - [Tabulator widget #106](https://github.com/holoviz/holonote/pull/106)
+      - initial PR merged. Will make further improvements in another PR:
+        - Batch select and link to action (e.g. rename category, delete entire category)
+  - 2D Annotation
+- Scale Bars on subplots
+  - Attach ScaleBar to subcoordinate axis [HoloViews #6292](https://github.com/holoviz/holoviews/issues/6292)
+    - Waiting on [Bokeh 13921](https://github.com/bokeh/bokeh/issues/13921)
+
+#### Demetris
+- Rough benchmarking
+  - TODO: [Neuro #99](https://github.com/holoviz-topics/neuro/issues/99) Getting a couple before/after estimated numbers to report
+- HoloNote Annotions
+  - MERGED: handle empty indicator when groupby is set [HoloNote #118](https://github.com/holoviz/holonote/pull/118): MERGED
+  - WIP: visibility GUI sync updates PR
+  - TODO: file issue about remaining AnnotationTable GUI requirements
+- Streaming
+  - DONE: baseline workflow [Neuro #100](https://github.com/holoviz-topics/neuro/pull/100)
+- Public facing docs
+  - Many waveform snippets
+  - multi-chan timeseries
+  - deep image stack
+  - large image navigation (neuroglancer nb)
+  - spike raster
+  - streaming timeseries, streaming images with overlays
+  - Public-facing website (DR and ML - Improve Examples website with page for Neuro category)
+- PM 
+  - File issues
+  - update project board and hours spreadsheet
+  - Collaborator comms
+  - Start Collect content for final report 
+
+
 ## 240702 HB4N CZI R5 dev sync
 Attendees: Demetris, Maxime, Simon
 
