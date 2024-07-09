@@ -4,19 +4,35 @@ Attendees: Demetris, Philipp, Mateusz
 #### Philipp
 - Streaming performance
   - MERGED: De-parameterize the options Keywords objects [HoloViews #6314](https://github.com/holoviz/holoviews/pull/6314)
+    - Parameterized objects are expensive to create at scale and with many nesting levels
   - MERGED: Freeze models while updating plot(s) [HoloViews #6315](https://github.com/holoviz/holoviews/pull/6315)
+    - 5-10 % speedup
 - Streaming timeseries
   - WIP: Stream-following behavior [HoloViews #5318](https://github.com/holoviz/holoviews/pull/6318)
+    - TODO: address 'backtracking' glitches. Communicate an example with Mateusz to inspect.
+      - Not much temporal event management in Bokeh. if data changes then state destroyed and rebuilt currently.
+      - race condition when streaming data. When I continuously stream and then trigger some action that causes a redraw it seems to cause weird backtracking issue. I suspect it’s this sequence of events causing it:
+1. Stream events are sent continuously and an event arrives and the CDS data is updated
+2. At the same time a user triggers a redraw on the frontend, e.g. they reset the plot or resize the window
+3. This user actions triggers a redraw, which uses the updated full data
+4. The stream event is processed and the new data is drawn again even though the previous redraw already included the new data
+      - Is that at all plausible? In any case I think it is a Bokeh issue.
 
 #### Mateusz:
 - Scale Bars on subplots
-  - STATUS?: Attach scalebar to subplot range [Bokeh 13921](https://github.com/bokeh/bokeh/issues/13921)
+  - EARLY WIP: Attach scalebar to subplot range [Bokeh 13921](https://github.com/bokeh/bokeh/issues/13921)
+    - more to share next week
 - Zoom enhancements for subcoordinate-Y plots
-  - STATUS?: Lack of range expansion when there remains unbounded directions, even when maintain_focus=False [Bokeh #13827](https://github.com/bokeh/bokeh/issues/13827)
+  - INVESTIGATING: Lack of range expansion when there remains unbounded directions, even when maintain_focus=False [Bokeh #13827]
+    - some duplication of work going on. 
+(https://github.com/bokeh/bokeh/issues/13827)
 - Bokeh performance improvement (**Do not bill to CZI**)
   - Optimize code paths involving data array indices [Bokeh 13562](https://github.com/bokeh/bokeh/pull/13562)
 "Unlikely to make a big impact on its own" - Mateusz
   - _map_data being called too often [Bokeh #4967](https://github.com/bokeh/bokeh/issues/4967)
+    - could be potentially a big performance improvement but would be too big task so paused on CZI billing for now
+- Streaming
+  - TODO: play with Philipp's streaming example to inspect event timing and 'backtracking' glitch
 
 #### Maxime:
 - Zoom enhancements for subcoordinate-Y plots
