@@ -1,5 +1,49 @@
+## 240716 HB4N CZI R5 dev sync
+Attendees: Demetris, Philipp, Mateusz, Maxime
+
+
+#### Mateusz:
+- Scale Bars on subplots
+  - EARLY WIP: Attach scalebar to subplot range [Bokeh 13921](https://github.com/bokeh/bokeh/issues/13921)
+    - more to share next week
+- Zoom enhancements for subcoordinate-Y plots
+  - INVESTIGATING: Lack of range expansion when there remains unbounded directions, even when maintain_focus=False [Bokeh #13827](https://github.com/bokeh/bokeh/issues/13827)
+    - some duplication of work going on.
+- Streaming
+  - TODO: play with Philipp's streaming example to inspect event timing and 'backtracking' glitch
+
+#### Philipp
+- Streaming performance
+  - WIP: Stream-following behavior [HoloViews #5318](https://github.com/holoviz/holoviews/pull/6318)
+    - TODO: address 'backtracking' glitches. Communicate an example with Mateusz to inspect.
+
+#### Maxime:
+- Zoom enhancements for subcoordinate-Y plots
+  - WAITING ON REVIEW?: zoom by subcoord_y group. [hit-tested group-wise wheel zoom PR](https://github.com/holoviz/holoviews/pull/6277)
+- Multi-chan TS in hvPlot
+    - MERGE?: Optimize handling of wide datasets [hvPlot #1350](https://github.com/holoviz/hvplot/pull/1350)
+    - STATUS?: `subcoordinate_y` into hvPlot API [hvPlot #1160](https://github.com/holoviz/hvplot/issues/1160) https://github.com/holoviz/hvplot/issues/1342
+    - WIP: remove calls to `.reset_index` [hvPlot #1292](https://github.com/holoviz/hvplot/issues/1292)
+- Docs:
+  - TODO: Public-facing website (DR and ML - Improve Examples website with page for Neuro category)
+
+#### Demetris
+- Rough benchmarking
+  - TODO: [Neuro #99](https://github.com/holoviz-topics/neuro/issues/99) Getting a couple before/after estimated numbers to report
+- HoloNote Annotions
+  - WIP: visibility GUI sync updates HoloNote [#123](https://github.com/holoviz/holonote/pull/123)
+  - TODO: file issue about remaining AnnotationTable GUI requirements
+  - TODO: DR keep testing 2D annotator and file bugs issues for Simon
+- WIP: Public facing docs
+
+
+
+
 ## 240709 HB4N CZI R5 dev sync
 Attendees: Demetris, Philipp, Mateusz
+- Streaming timeseries
+  - WIP: Stream-following behavior [HoloViews #5318](https://github.com/holoviz/holoviews/pull/6318)
+    - TODO: address 'backtracking' glitches. Communicate an example with Mateusz to inspect.
 
 #### Philipp
 - Streaming performance
@@ -23,9 +67,8 @@ Attendees: Demetris, Philipp, Mateusz
   - EARLY WIP: Attach scalebar to subplot range [Bokeh 13921](https://github.com/bokeh/bokeh/issues/13921)
     - more to share next week
 - Zoom enhancements for subcoordinate-Y plots
-  - INVESTIGATING: Lack of range expansion when there remains unbounded directions, even when maintain_focus=False [Bokeh #13827]
-    - some duplication of work going on. 
-(https://github.com/bokeh/bokeh/issues/13827)
+  - INVESTIGATING: Lack of range expansion when there remains unbounded directions, even when maintain_focus=False [Bokeh #13827](https://github.com/bokeh/bokeh/issues/13827)
+    - some duplication of work going on.
 - Bokeh performance improvement (**Do not bill to CZI**)
   - Optimize code paths involving data array indices [Bokeh 13562](https://github.com/bokeh/bokeh/pull/13562)
 "Unlikely to make a big impact on its own" - Mateusz
