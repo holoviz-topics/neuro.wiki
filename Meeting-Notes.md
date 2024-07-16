@@ -1,29 +1,32 @@
 ## 240716 HB4N CZI R5 dev sync
-Attendees: Demetris, Philipp, Mateusz, Maxime
-
+Attendees: Demetris, Philipp, Mateusz
 
 #### Mateusz:
 - Scale Bars on subplots
   - EARLY WIP: Attach scalebar to subplot range [Bokeh 13921](https://github.com/bokeh/bokeh/issues/13921)
-    - more to share next week
+    - Some progress. source as subcoord range is working but positioning is remaining issue. 
 - Zoom enhancements for subcoordinate-Y plots
   - INVESTIGATING: Lack of range expansion when there remains unbounded directions, even when maintain_focus=False [Bokeh #13827](https://github.com/bokeh/bokeh/issues/13827)
-    - some duplication of work going on.
+    - still investigating, will provide update next week
 - Streaming
-  - TODO: play with Philipp's streaming example to inspect event timing and 'backtracking' glitch
-
+  - TODO: (next) play with Philipp's streaming example to inspect event timing and 'backtracking' glitch
+  
 #### Philipp
 - Streaming performance
   - WIP: Stream-following behavior [HoloViews #5318](https://github.com/holoviz/holoviews/pull/6318)
-    - TODO: address 'backtracking' glitches. Communicate an example with Mateusz to inspect.
+    - TODO: (waiting on Mateusz) address 'backtracking' glitches.
+    - TODO: recompute range based on every new data point
 
 #### Maxime:
 - Zoom enhancements for subcoordinate-Y plots
-  - WAITING ON REVIEW?: zoom by subcoord_y group. [hit-tested group-wise wheel zoom PR](https://github.com/holoviz/holoviews/pull/6277)
+  - WAITING FOR REVIEW: zoom by subcoord_y group. [hit-tested group-wise wheel zoom PR](https://github.com/holoviz/holoviews/pull/6277)
+    - TODO (DR): Review
 - Multi-chan TS in hvPlot
-    - MERGE?: Optimize handling of wide datasets [hvPlot #1350](https://github.com/holoviz/hvplot/pull/1350)
+    - WIP: Optimize handling of wide datasets [hvPlot #1350](https://github.com/holoviz/hvplot/pull/1350)
+      - ready this week for review
     - STATUS?: `subcoordinate_y` into hvPlot API [hvPlot #1160](https://github.com/holoviz/hvplot/issues/1160) https://github.com/holoviz/hvplot/issues/1342
     - WIP: remove calls to `.reset_index` [hvPlot #1292](https://github.com/holoviz/hvplot/issues/1292)
+      - ready this week for review
 - Docs:
   - TODO: Public-facing website (DR and ML - Improve Examples website with page for Neuro category)
 
@@ -35,8 +38,7 @@ Attendees: Demetris, Philipp, Mateusz, Maxime
   - TODO: file issue about remaining AnnotationTable GUI requirements
   - TODO: DR keep testing 2D annotator and file bugs issues for Simon
 - WIP: Public facing docs
-
-
+- TODO: REVIEW zoom by subcoord_y group. [hit-tested group-wise wheel zoom PR](https://github.com/holoviz/holoviews/pull/6277)
 
 
 ## 240709 HB4N CZI R5 dev sync
