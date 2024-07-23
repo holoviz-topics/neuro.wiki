@@ -1,3 +1,55 @@
+## 240723 HB4N CZI R5 dev sync
+Attendees: Demetris, Philipp, Mateusz, Maxime, Jim
+
+#### Mateusz:
+- Scale Bars on subplots
+  - EARLY WIP: Attach scalebar to subplot range [Bokeh 13921](https://github.com/bokeh/bokeh/issues/13921)
+    - WIP branch exists, no PR yet
+- Zoom enhancements for subcoordinate-Y plots
+  - INVESTIGATING: Lack of range expansion when there remains unbounded directions, even when maintain_focus=False [Bokeh #13827](https://github.com/bokeh/bokeh/issues/13827)
+    - working branch exists, will create a PR soon
+- Streaming
+  - DONE: (next) play with Philipp's streaming example to inspect event timing and 'backtracking' glitch
+    - reporting findings on internal Bokeh slack
+    - on the python side, not bokehjs. Maybe Panel.
+  
+#### Philipp
+- Streaming performance
+  - WIP: Stream-following behavior [HoloViews #5318](https://github.com/holoviz/holoviews/pull/6318)
+    - merge PR?
+    - TODO: Address 'backtracking' glitches.
+    - TODO: Recompute range based on every new data point
+    - TODO: file issue for backtracking glitch and link it in existing PR
+
+#### Maxime:
+- Zoom enhancements for subcoordinate-Y plots
+  - WAITING FOR REVIEW: zoom by subcoord_y group. [hit-tested group-wise wheel zoom PR](https://github.com/holoviz/holoviews/pull/6277)
+    - Almost ready to merge, just need to fix a couple tests
+- Multi-chan TS in hvPlot
+    - MERGED: Optimize handling of wide datasets [hvPlot #1350](https://github.com/holoviz/hvplot/pull/1350)
+      - still needs to call reset index in some places, like for dask
+      - just pushed a dev release
+    - WIP: `subcoordinate_y` into hvPlot API [hvPlot #1160](https://github.com/holoviz/hvplot/issues/1160) https://github.com/holoviz/hvplot/issues/1342
+      - Will ask for review soon, just adding tests. 
+    - WIP: remove calls to `.reset_index` [hvPlot #1292](https://github.com/holoviz/hvplot/issues/1292)
+      - Can be closed.
+- Docs:
+  - TODO: Public-facing website (DR and ML - Improve Examples website with page for Neuro category). 
+     - Start discussion this Thursday?
+
+#### Demetris
+- Rough benchmarking
+  - TODO: [Neuro #99](https://github.com/holoviz-topics/neuro/issues/99) Getting a couple before/after estimated numbers to report
+- HoloNote Annotions
+  - Review: visibility GUI sync updates HoloNote [#123](https://github.com/holoviz/holonote/pull/123)
+  - TODO: file issue about remaining AnnotationTable GUI requirements
+  - TODO: DR keep testing 2D annotator and file bugs issues for Simon
+- WIP: Public facing docs
+  - Deep image stack - annotations now trigger subcoord y timeseries.. but remaking entire timeseries plot on every event.
+
+
+
+
 ## 240716 HB4N CZI R5 dev sync
 Attendees: Demetris, Philipp, Mateusz
 
