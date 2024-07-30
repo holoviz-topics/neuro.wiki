@@ -1,3 +1,48 @@
+## 240730 HB4N CZI R5 dev sync
+Attendees: Demetris, Philipp, Mateusz, Jim
+
+#### Maxime:
+- Zoom enhancements for subcoordinate-Y plots
+  - READY TO MERGE!: zoom by subcoord_y group. [hit-tested group-wise wheel zoom PR](https://github.com/holoviz/holoviews/pull/6277)
+- Multi-chan TS in hvPlot
+    - MERGED: Optimize handling of wide datasets [hvPlot #1350](https://github.com/holoviz/hvplot/pull/1350)
+    - READY FOR REVIEW: `subcoordinate_y` into hvPlot API [hvPlot #1379](https://github.com/holoviz/hvplot/pull/1379)
+      - TODO: Demetris check is sufficient for CZI use case
+
+#### Mateusz:
+- Scale Bars on subplots
+  - PR CREATED: Attach scalebar to subplot range [Bokeh 13921](https://github.com/bokeh/bokeh/issues/13921)
+    - Still working on location and length specification
+- Zoom enhancements for subcoordinate-Y plots
+  - MERGED: Improve respect for maintain_focus = False when zooming [Bokeh #14000](https://github.com/bokeh/bokeh/pull/14000)
+    - might need follow up, but good enough for now!
+
+#### Simon
+- Scale Bars on subplots
+  - TODO: Attach ScaleBar to subcoordinate axis [HoloViews #6292](https://github.com/holoviz/holoviews/issues/6292)
+    - Based on [Bokeh 13921](https://github.com/bokeh/bokeh/issues/13921)
+- HoloNote Annotions
+  - WIP: 1D Annotation GUI [Holonote #99](https://github.com/holoviz/holonote/issues/99)
+    - REVIEW: visibility GUI sync updates HoloNote [#123](https://github.com/holoviz/holonote/pull/123)
+    - Batch select and link to action (e.g. rename category, delete entire category) https://github.com/holoviz/holonote/issues/129
+
+#### Philipp
+- Streaming performance
+  - WIP: Stream-following behavior [HoloViews #5318](https://github.com/holoviz/holoviews/pull/6318)
+    - TODO: file issue for backtracking glitch and link it in existing PR
+    - TODO: Recompute range based on every new data point
+
+#### Demetris
+- WIP: Public facing docs
+  - Created examples website categories and will now update dedicated 'Neuroscience' page with CZI examples
+- Rough benchmarking
+  - TODO: [Neuro #99](https://github.com/holoviz-topics/neuro/issues/99) Getting a couple before/after estimated numbers to report
+- HoloNote Annotions
+  - DONE: Finish adding tests and mark for ready for review to HoloNote visibility GUI sync PR
+  - DONE: Fix handling of no init data, color specified condition for vis gui PR
+
+
+
 ## 240723 HB4N CZI R5 dev sync
 Attendees: Demetris, Philipp, Mateusz, Maxime, Jim
 
