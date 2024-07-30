@@ -15,7 +15,6 @@ Attendees: Demetris, Philipp, Mateusz, Jim
     - Still working on location and length specification
 - Zoom enhancements for subcoordinate-Y plots
   - MERGED: Improve respect for maintain_focus = False when zooming [Bokeh #14000](https://github.com/bokeh/bokeh/pull/14000)
-    - might need follow up, but good enough for now!
 
 #### Simon
 - Scale Bars on subplots
