@@ -1,5 +1,50 @@
+## 240806 HB4N CZI R5 dev sync
+Attendees: Demetris, Philipp, Mateusz, Simon
+
+Moving forward, will schedule meetings as needed
+
+#### Maxime:
+- Zoom enhancements for subcoordinate-Y plots
+  - MERGED: zoom by subcoord_y group. [hit-tested group-wise wheel zoom PR](https://github.com/holoviz/holoviews/pull/6277)
+- Multi-chan TS in hvPlot
+    - MERGED: Optimize handling of wide datasets [hvPlot #1350](https://github.com/holoviz/hvplot/pull/1350)
+    - MERGED: `subcoordinate_y` into hvPlot API [hvPlot #1379](https://github.com/holoviz/hvplot/pull/1379)
+
+#### Mateusz:
+- Scale Bars on subplots
+  - READY FOR (API/Functionality) REVIEW: Attach scalebar to subplot range [Bokeh 13921](https://github.com/bokeh/bokeh/issues/13921)
+    - data coordinate location and length specification
+
+#### Simon
+- Review Bokeh 13921
+- Scale Bars on subplots
+  - TODO: Attach ScaleBar to subcoordinate axis [HoloViews #6292](https://github.com/holoviz/holoviews/issues/6292)
+  - paused for ~2 weeks given dev releases
+- HoloNote Annotations
+  - WIP: 1D Annotation GUI [Holonote #99](https://github.com/holoviz/holonote/issues/99)
+    - Batch select and link to action (e.g. rename category, delete entire category) https://github.com/holoviz/holonote/issues/129
+      - long(er) term roadmap item. Check-in ~4 weeks.
+
+#### Philipp
+- Streaming performance
+  - WIP: Stream-following behavior [HoloViews #5318](https://github.com/holoviz/holoviews/pull/6318)
+    - TODO: file issue for backtracking glitch and link it in existing PR
+    - TODO: Recompute range based on every new data point
+  - no progress
+
+#### Demetris
+- WIP: Public-facing docs
+  - Host datasets on HoloViz S3
+  - Create PRs for examples.holoviz repo
+- Rough benchmarking
+  - TODO: [Neuro #99](https://github.com/holoviz-topics/neuro/issues/99) Getting a couple before/after estimated numbers to report
+- Annotations
+  - TODO: check holonote gui on multiple browsers
+  - TODO: Add warnings to users <Bokeh 3.5 for new holoviews rangetool styling
+
+
 ## 240730 HB4N CZI R5 dev sync
-Attendees: Demetris, Philipp, Mateusz, Jim
+Attendees: Demetris, Philipp, Mateusz, Jim, Simon
 
 #### Maxime:
 - Zoom enhancements for subcoordinate-Y plots
